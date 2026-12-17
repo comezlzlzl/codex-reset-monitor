@@ -13,17 +13,17 @@
     "thsottiaux": {
       "username": "thsottiaux",
       "userId": "1953337039510003712",
-      "sinceId": "2133473420990136781",
-      "lastCheckedAt": "2026-12-17T19:06:38.110Z",
-      "lastSuccessAt": "2026-12-17T19:06:38.110Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 26,
+      "sinceId": "2133642033437065443",
+      "lastCheckedAt": "2026-12-17T22:47:26.713Z",
+      "lastSuccessAt": "2026-12-17T22:47:26.713Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 27,
       "latestObservedPost": {
-        "id": "2133473420990136781",
-        "canonicalId": "2133473420990136781",
-        "text": "@bcherny Maybe we should all take 2 months off",
-        "createdAt": "2026-12-17T08:04:36.000Z",
-        "url": "https://x.com/thsottiaux/status/2133473420990136781",
+        "id": "2133642033437065443",
+        "canonicalId": "2133642033437065443",
+        "text": "Send this to your admin",
+        "createdAt": "2026-12-17T19:14:36.000Z",
+        "url": "https://x.com/thsottiaux/status/2133642033437065443",
         "media": []
       }
     },
@@ -31,8 +31,8 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2133344816138510499",
-      "lastCheckedAt": "2026-12-17T19:06:42.585Z",
-      "lastSuccessAt": "2026-12-17T19:06:42.585Z",
+      "lastCheckedAt": "2026-12-17T22:47:28.569Z",
+      "lastSuccessAt": "2026-12-17T22:47:28.569Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 15,
       "latestObservedPost": {
@@ -48,8 +48,8 @@
       "username": "gdb",
       "userId": "162124540",
       "sinceId": "2133388226903843134",
-      "lastCheckedAt": "2026-12-17T19:06:43.395Z",
-      "lastSuccessAt": "2026-12-17T19:06:43.395Z",
+      "lastCheckedAt": "2026-12-17T22:47:29.747Z",
+      "lastSuccessAt": "2026-12-17T22:47:29.747Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 19,
       "latestObservedPost": {
@@ -64,42 +64,34 @@
     "openai": {
       "username": "OpenAI",
       "userId": "4398626122",
-      "sinceId": "2132963443158511930",
-      "lastCheckedAt": "2026-12-17T19:06:45.249Z",
-      "lastSuccessAt": "2026-12-17T19:06:45.249Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 15,
+      "sinceId": "2133672576673026071",
+      "lastCheckedAt": "2026-12-17T22:47:31.589Z",
+      "lastSuccessAt": "2026-12-17T22:47:31.589Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 16,
       "latestObservedPost": {
-        "id": "2132963443158511930",
-        "canonicalId": "2132963443158511930",
-        "text": "GPT-6 Cyber reliably achieved code execution on an NGINX test server under heavy load by adapting the exploit as it ran. The original script failed under the same conditions.\n\nWe describe a new exploitation technique called dynamic weird machine programming, where a model customizes an exploit for a live target as it assesses its runtime state. This means an attacker may no longer need to create a single exploit that works across every configuration.\n\nKnowing how reliably a bug can be exploited across real deployments helps defenders decide what to patch first. We use a rough equation to estimate impact: how reliably the exploit works × how many systems are exposed × how important those systems are.\n\nIf AI makes exploits faster to adapt, attackers may be able to reach more systems sooner. Defenders can use the same capabilities to test which of their systems are exposed and prioritize fixes.\n\nWe outline what the NGINX test taught us about assessing real-world risk and how we helped address the vulnerability: https://t.co/wkwXckNGVt",
-        "createdAt": "2026-12-15T22:18:08.000Z",
-        "url": "https://x.com/OpenAI/status/2132963443158511930",
-        "media": [
-          {
-            "mediaKey": "2132960471305113600",
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/HZnMP2wXUAA4cVe.jpg?name=orig",
-            "previewImageUrl": null,
-            "altText": null
-          }
-        ]
+        "id": "2133672576673026071",
+        "canonicalId": "2133672576673026071",
+        "text": "We’re publishing our first Public Benefit Impact Report that shows how we’re working toward our mission of ensuring AGI benefits all of humanity. \n\nIt describes progress against four objectives:\n- Advance the AI frontier for humanity\n- Broadly distribute AI’s benefits\n- Protect people and preserve human control\n- Grow responsibly\n\nWe’re releasing this report annually and continuing to evolve how we measure and communicate our impact.\n\nhttps://t.co/hTpwB1qdQy",
+        "createdAt": "2026-12-17T21:15:58.000Z",
+        "url": "https://x.com/OpenAI/status/2133672576673026071",
+        "media": []
       }
     },
     "_mohansolo": {
       "username": "_mohansolo",
       "userId": "1086145626633494528",
-      "sinceId": "2133323003337527576",
-      "lastCheckedAt": "2026-12-17T19:06:46.761Z",
-      "lastSuccessAt": "2026-12-17T19:06:46.761Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 20,
+      "sinceId": "2133676280998662653",
+      "lastCheckedAt": "2026-12-17T22:47:32.793Z",
+      "lastSuccessAt": "2026-12-17T22:47:32.793Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 21,
       "latestObservedPost": {
-        "id": "2133323003337527576",
-        "canonicalId": "2133323003337527576",
-        "text": "@beffjezos 🫡",
-        "createdAt": "2026-12-16T22:06:53.000Z",
-        "url": "https://x.com/_mohansolo/status/2133323003337527576",
+        "id": "2133676280998662653",
+        "canonicalId": "2133676280998662653",
+        "text": "@shengzheyao Nicely done!",
+        "createdAt": "2026-12-17T21:30:41.000Z",
+        "url": "https://x.com/_mohansolo/status/2133676280998662653",
         "media": []
       }
     }
@@ -202,7 +194,10 @@
     "2133467480266011127": "e19e70418b0a8f55baa54b1392a965e9a343121d09366b93b4e2eb1f0b7d5beb",
     "2133468075425227139": "45d9de6431b1d54ddc44dc1f5f4d167fb2c002f51a5fa70f44b44ceadd436027",
     "2133468245072163001": "c1ca6d22adc2c9098903719a31bbe50e1e47360f471dfbad9156d327fefc47fc",
-    "2133473420990136781": "334c365505385f4406e49e3e2c5f842ea93488e2ae9b9f7fb0d010db4056840c"
+    "2133473420990136781": "334c365505385f4406e49e3e2c5f842ea93488e2ae9b9f7fb0d010db4056840c",
+    "2133642033437065443": "bf5d9f6999f547ada66b3e5cb4196f627a769acee71c6878bacd6a9727b7ef92",
+    "2133672576673026071": "e6f4647dd5af0e671fa42e380a07ce8758bcedfb916b81ce8ce06ea5a0ef9133",
+    "2133676280998662653": "3fcd2ef28edd39b3d1e889521b2fc9d000cadb4b8ad40f8e655627ce59280a57"
   },
   "eventParserVersion": 5
 }

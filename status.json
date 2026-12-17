@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T19:06:46.764Z",
+  "updatedAt": "2026-12-17T22:47:32.796Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-17T19:06:46.761Z",
-    "lastSuccessAt": "2026-12-17T19:06:46.761Z",
+    "lastCheckedAt": "2026-12-17T22:47:32.793Z",
+    "lastSuccessAt": "2026-12-17T22:47:32.793Z",
     "lastRunStatus": "checked-5-accounts"
   },
   "latestObservedPost": {
-    "id": "2133473420990136781",
-    "text": "@bcherny Maybe we should all take 2 months off",
-    "url": "https://x.com/thsottiaux/status/2133473420990136781",
-    "postCreatedAt": "2026-12-17T08:04:36.000Z"
+    "id": "2133676280998662653",
+    "text": "@shengzheyao Nicely done!",
+    "url": "https://x.com/_mohansolo/status/2133676280998662653",
+    "postCreatedAt": "2026-12-17T21:30:41.000Z"
   },
   "latest": {
     "reset": null,
