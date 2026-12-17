@@ -13,17 +13,17 @@
     "thsottiaux": {
       "username": "thsottiaux",
       "userId": "1953337039510003712",
-      "sinceId": "2133345435494523380",
-      "lastCheckedAt": "2026-12-17T01:13:09.226Z",
-      "lastSuccessAt": "2026-12-17T01:13:09.226Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 20,
+      "sinceId": "2133437198343274887",
+      "lastCheckedAt": "2026-12-17T06:59:51.677Z",
+      "lastSuccessAt": "2026-12-17T06:59:51.677Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 21,
       "latestObservedPost": {
-        "id": "2133345435494523380",
-        "canonicalId": "2133345435494523380",
-        "text": "@amorriscode Welcome back",
-        "createdAt": "2026-12-16T23:36:02.000Z",
-        "url": "https://x.com/thsottiaux/status/2133345435494523380",
+        "id": "2133437198343274887",
+        "canonicalId": "2133437198343274887",
+        "text": "@simonbs How about we merge all the input boxes in the universe together",
+        "createdAt": "2026-12-17T05:40:40.000Z",
+        "url": "https://x.com/thsottiaux/status/2133437198343274887",
         "media": []
       }
     },
@@ -31,8 +31,8 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2133344816138510499",
-      "lastCheckedAt": "2026-12-17T01:13:10.004Z",
-      "lastSuccessAt": "2026-12-17T01:13:10.004Z",
+      "lastCheckedAt": "2026-12-17T06:59:52.365Z",
+      "lastSuccessAt": "2026-12-17T06:59:52.365Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 15,
       "latestObservedPost": {
@@ -47,17 +47,17 @@
     "gdb": {
       "username": "gdb",
       "userId": "162124540",
-      "sinceId": "2133327061813186900",
-      "lastCheckedAt": "2026-12-17T01:13:10.851Z",
-      "lastSuccessAt": "2026-12-17T01:13:10.851Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 18,
+      "sinceId": "2133388226903843134",
+      "lastCheckedAt": "2026-12-17T06:59:53.884Z",
+      "lastSuccessAt": "2026-12-17T06:59:53.884Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 19,
       "latestObservedPost": {
-        "id": "2133327061813186900",
-        "canonicalId": "2133327061813186900",
-        "text": "gpt-6.3 astra is incredibly good at economically useful tasks",
-        "createdAt": "2026-12-16T22:23:01.000Z",
-        "url": "https://x.com/gdb/status/2133327061813186900",
+        "id": "2133388226903843134",
+        "canonicalId": "2133388226903843134",
+        "text": "there was a time where we typed the code by hand, imagining every character and using our actual fingers",
+        "createdAt": "2026-12-17T02:26:04.000Z",
+        "url": "https://x.com/gdb/status/2133388226903843134",
         "media": []
       }
     },
@@ -65,8 +65,8 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2132963443158511930",
-      "lastCheckedAt": "2026-12-17T01:13:11.927Z",
-      "lastSuccessAt": "2026-12-17T01:13:11.927Z",
+      "lastCheckedAt": "2026-12-17T06:59:54.408Z",
+      "lastSuccessAt": "2026-12-17T06:59:54.408Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 15,
       "latestObservedPost": {
@@ -90,8 +90,8 @@
       "username": "_mohansolo",
       "userId": "1086145626633494528",
       "sinceId": "2133323003337527576",
-      "lastCheckedAt": "2026-12-17T01:13:12.595Z",
-      "lastSuccessAt": "2026-12-17T01:13:12.595Z",
+      "lastCheckedAt": "2026-12-17T06:59:55.035Z",
+      "lastSuccessAt": "2026-12-17T06:59:55.035Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 20,
       "latestObservedPost": {
@@ -195,7 +195,9 @@
     "2133087727503770062": "88a0aab568a67dd4d8d3af200301e95a04cbf22b2a11121e7596ed0cfa4f21f6",
     "2133087778598694929": "9029aaf73218dd1396ea610a9dd49341f8f09aed34b1713394607c97055bcbb2",
     "2133108786542113201": "a64a0b2b045262572506f49026b17f0025d9f00694ecc7a88a97e5fb076fa199",
-    "2133323003337527576": "dcf6cb7d5da2e46b479c794f224498a1ee042cc978fbf84784dcc7fbb6098e15"
+    "2133323003337527576": "dcf6cb7d5da2e46b479c794f224498a1ee042cc978fbf84784dcc7fbb6098e15",
+    "2133437198343274887": "834182f5fa1276c4212bca46ed26107184b3925cb482b9e34844317281c600dd",
+    "2133388226903843134": "f68360ab74adf3559094978db4c07766b3cec713530d17c865846f74171eea6f"
   },
   "eventParserVersion": 5
 }

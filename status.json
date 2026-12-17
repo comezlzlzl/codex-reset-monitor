@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T01:13:12.602Z",
+  "updatedAt": "2026-12-17T06:59:55.056Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-17T01:13:12.595Z",
-    "lastSuccessAt": "2026-12-17T01:13:12.595Z",
+    "lastCheckedAt": "2026-12-17T06:59:55.035Z",
+    "lastSuccessAt": "2026-12-17T06:59:55.035Z",
     "lastRunStatus": "checked-5-accounts"
   },
   "latestObservedPost": {
-    "id": "2133345435494523380",
-    "text": "@amorriscode Welcome back",
-    "url": "https://x.com/thsottiaux/status/2133345435494523380",
-    "postCreatedAt": "2026-12-16T23:36:02.000Z"
+    "id": "2133437198343274887",
+    "text": "@simonbs How about we merge all the input boxes in the universe together",
+    "url": "https://x.com/thsottiaux/status/2133437198343274887",
+    "postCreatedAt": "2026-12-17T05:40:40.000Z"
   },
   "latest": {
     "reset": null,
