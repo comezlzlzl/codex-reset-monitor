@@ -2,6 +2,11 @@ name: Monitor X for reset
 
 on:
   workflow_dispatch:
+    inputs:
+      wechat_test:
+        description: "Send a one-off test message to WeChat (requires SERVERCHAN_SENDKEY)"
+        type: boolean
+        default: false
   schedule:
     - cron: "2,7,12,17,22,27,32,37,42,47,52,57 * * * *"
 
@@ -37,6 +42,7 @@ jobs:
       WEBHOOK_URLS: ${{ secrets.WEBHOOK_URLS }}
       WEBHOOK_SECRET: ${{ secrets.WEBHOOK_SECRET }}
       SERVERCHAN_SENDKEY: ${{ secrets.SERVERCHAN_SENDKEY }}
+      WECHAT_TEST: ${{ inputs.wechat_test }}
       RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
       EMAIL_FROM: ${{ secrets.EMAIL_FROM }}
       EMAIL_TO: ${{ secrets.EMAIL_TO }}
