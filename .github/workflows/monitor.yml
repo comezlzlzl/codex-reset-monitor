@@ -81,7 +81,8 @@ jobs:
           fi
           git config user.name "reset-signal[bot]"
           git config user.email "reset-signal[bot]@users.noreply.github.com"
-          git add state.json status.json feed.xml wechat-sent.json
+          git add state.json status.json feed.xml
+          if [ -f wechat-sent.json ]; then git add wechat-sent.json; fi
           git commit -m "chore: update monitor runtime state"
           git pull --rebase origin monitor-state
           git push origin HEAD:monitor-state
