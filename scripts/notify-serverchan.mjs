@@ -14,6 +14,34 @@ if (!key) {
   process.exit(0);
 }
 
+async function push(title, desp) {
+  const body = new URLSearchParams({ title, desp });
+  let response;
+  try {
+    response = await fetch(`https://sctapi.ftqq.com/${key}.send`, {
+      method: "POST",
+      headers: { "Content-Type": "application/x-www-form-urlencoded" },
+      body,
+      signal: AbortSignal.timeout(20_000),
+    });
+  } catch (error) {
+    throw new Error(`Server酱 request failed: ${error instanceof Error ? error.message : error}`);
+  }
+  if (!response.ok) throw new Error(`Server酱 HTTP ${response.status}`);
+  const result = await response.json().catch(() => ({}));
+  if (result.code !== 0) throw new Error(`Server酱 rejected push: code ${result.code}`);
+}
+
+if (process.env.WECHAT_TEST === "true") {
+  await push(
+    "✅ 重置监控已接通",
+    "### 测试消息\n\nCodex / Antigravity 重置公告监控已配置成功。\n\n" +
+      "当 @thsottiaux 或 @_mohansolo 发布重置公告时，这条通道会推送提醒。",
+  );
+  console.log("WeChat test message sent.");
+  process.exit(0);
+}
+
 const decode = (s) => s
   .replaceAll("&lt;", "<")
   .replaceAll("&gt;", ">")
@@ -77,21 +105,7 @@ for (const item of fresh) {
     `**原帖**：[打开 X 帖子](${item.link})`,
   ].join("\n");
 
-  const body = new URLSearchParams({ title, desp });
-  let response;
-  try {
-    response = await fetch(`https://sctapi.ftqq.com/${key}.send`, {
-      method: "POST",
-      headers: { "Content-Type": "application/x-www-form-urlencoded" },
-      body,
-      signal: AbortSignal.timeout(20_000),
-    });
-  } catch (error) {
-    throw new Error(`Server酱 request failed: ${error instanceof Error ? error.message : error}`);
-  }
-  if (!response.ok) throw new Error(`Server酱 HTTP ${response.status}`);
-  const result = await response.json().catch(() => ({}));
-  if (result.code !== 0) throw new Error(`Server酱 rejected push: code ${result.code}`);
+  await push(title, desp);
   sent.push(item.guid);
   await writeFile(sentPath, JSON.stringify(sent.slice(-200), null, 2) + "\n");
   console.log(`Pushed to WeChat: ${item.title} (${item.link})`);
