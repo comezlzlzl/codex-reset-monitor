@@ -13,17 +13,17 @@
     "thsottiaux": {
       "username": "thsottiaux",
       "userId": "1953337039510003712",
-      "sinceId": "2133437198343274887",
-      "lastCheckedAt": "2026-12-17T06:59:51.677Z",
-      "lastSuccessAt": "2026-12-17T06:59:51.677Z",
-      "lastRunStatus": "checked-1-posts",
-      "postsScanned": 21,
+      "sinceId": "2133473420990136781",
+      "lastCheckedAt": "2026-12-17T14:12:36.607Z",
+      "lastSuccessAt": "2026-12-17T14:12:36.607Z",
+      "lastRunStatus": "checked-5-posts",
+      "postsScanned": 26,
       "latestObservedPost": {
-        "id": "2133437198343274887",
-        "canonicalId": "2133437198343274887",
-        "text": "@simonbs How about we merge all the input boxes in the universe together",
-        "createdAt": "2026-12-17T05:40:40.000Z",
-        "url": "https://x.com/thsottiaux/status/2133437198343274887",
+        "id": "2133473420990136781",
+        "canonicalId": "2133473420990136781",
+        "text": "@bcherny Maybe we should all take 2 months off",
+        "createdAt": "2026-12-17T08:04:36.000Z",
+        "url": "https://x.com/thsottiaux/status/2133473420990136781",
         "media": []
       }
     },
@@ -31,8 +31,8 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2133344816138510499",
-      "lastCheckedAt": "2026-12-17T06:59:52.365Z",
-      "lastSuccessAt": "2026-12-17T06:59:52.365Z",
+      "lastCheckedAt": "2026-12-17T14:12:37.461Z",
+      "lastSuccessAt": "2026-12-17T14:12:37.461Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 15,
       "latestObservedPost": {
@@ -48,9 +48,9 @@
       "username": "gdb",
       "userId": "162124540",
       "sinceId": "2133388226903843134",
-      "lastCheckedAt": "2026-12-17T06:59:53.884Z",
-      "lastSuccessAt": "2026-12-17T06:59:53.884Z",
-      "lastRunStatus": "checked-1-posts",
+      "lastCheckedAt": "2026-12-17T14:12:38.256Z",
+      "lastSuccessAt": "2026-12-17T14:12:38.256Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 19,
       "latestObservedPost": {
         "id": "2133388226903843134",
@@ -65,8 +65,8 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2132963443158511930",
-      "lastCheckedAt": "2026-12-17T06:59:54.408Z",
-      "lastSuccessAt": "2026-12-17T06:59:54.408Z",
+      "lastCheckedAt": "2026-12-17T14:12:38.862Z",
+      "lastSuccessAt": "2026-12-17T14:12:38.862Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 15,
       "latestObservedPost": {
@@ -90,8 +90,8 @@
       "username": "_mohansolo",
       "userId": "1086145626633494528",
       "sinceId": "2133323003337527576",
-      "lastCheckedAt": "2026-12-17T06:59:55.035Z",
-      "lastSuccessAt": "2026-12-17T06:59:55.035Z",
+      "lastCheckedAt": "2026-12-17T14:12:39.652Z",
+      "lastSuccessAt": "2026-12-17T14:12:39.652Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 20,
       "latestObservedPost": {
@@ -197,7 +197,12 @@
     "2133108786542113201": "a64a0b2b045262572506f49026b17f0025d9f00694ecc7a88a97e5fb076fa199",
     "2133323003337527576": "dcf6cb7d5da2e46b479c794f224498a1ee042cc978fbf84784dcc7fbb6098e15",
     "2133437198343274887": "834182f5fa1276c4212bca46ed26107184b3925cb482b9e34844317281c600dd",
-    "2133388226903843134": "f68360ab74adf3559094978db4c07766b3cec713530d17c865846f74171eea6f"
+    "2133388226903843134": "f68360ab74adf3559094978db4c07766b3cec713530d17c865846f74171eea6f",
+    "2133466801183076782": "d362f2e5fa9b4a413bd909d76f84d6a1bf1ef2e2e50228f3bfb4cd2ba128925a",
+    "2133467480266011127": "e19e70418b0a8f55baa54b1392a965e9a343121d09366b93b4e2eb1f0b7d5beb",
+    "2133468075425227139": "45d9de6431b1d54ddc44dc1f5f4d167fb2c002f51a5fa70f44b44ceadd436027",
+    "2133468245072163001": "c1ca6d22adc2c9098903719a31bbe50e1e47360f471dfbad9156d327fefc47fc",
+    "2133473420990136781": "334c365505385f4406e49e3e2c5f842ea93488e2ae9b9f7fb0d010db4056840c"
   },
   "eventParserVersion": 5
 }
