@@ -13,34 +13,34 @@
     "thsottiaux": {
       "username": "thsottiaux",
       "userId": "1953337039510003712",
-      "sinceId": "2133642033437065443",
-      "lastCheckedAt": "2026-12-17T22:47:26.713Z",
-      "lastSuccessAt": "2026-12-17T22:47:26.713Z",
+      "sinceId": "2133735828254077216",
+      "lastCheckedAt": "2026-12-18T01:49:50.932Z",
+      "lastSuccessAt": "2026-12-18T01:49:50.932Z",
       "lastRunStatus": "checked-1-posts",
-      "postsScanned": 27,
+      "postsScanned": 28,
       "latestObservedPost": {
-        "id": "2133642033437065443",
-        "canonicalId": "2133642033437065443",
-        "text": "Send this to your admin",
-        "createdAt": "2026-12-17T19:14:36.000Z",
-        "url": "https://x.com/thsottiaux/status/2133642033437065443",
+        "id": "2133735828254077216",
+        "canonicalId": "2133735828254077216",
+        "text": "So many tokens, such little time",
+        "createdAt": "2026-12-18T01:27:19.000Z",
+        "url": "https://x.com/thsottiaux/status/2133735828254077216",
         "media": []
       }
     },
     "sama": {
       "username": "sama",
       "userId": "1605",
-      "sinceId": "2133344816138510499",
-      "lastCheckedAt": "2026-12-17T22:47:28.569Z",
-      "lastSuccessAt": "2026-12-17T22:47:28.569Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 15,
+      "sinceId": "2133734715400016060",
+      "lastCheckedAt": "2026-12-18T01:49:53.079Z",
+      "lastSuccessAt": "2026-12-18T01:49:53.079Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 16,
       "latestObservedPost": {
-        "id": "2133344816138510499",
-        "canonicalId": "2133344816138510499",
-        "text": "@scaling01 i am in a holiday mood\n\nwhat would you like",
-        "createdAt": "2026-12-16T23:33:34.000Z",
-        "url": "https://x.com/sama/status/2133344816138510499",
+        "id": "2133734715400016060",
+        "canonicalId": "2133734715400016060",
+        "text": "@Bencera very cool to see",
+        "createdAt": "2026-12-18T01:22:53.000Z",
+        "url": "https://x.com/sama/status/2133734715400016060",
         "media": []
       }
     },
@@ -48,8 +48,8 @@
       "username": "gdb",
       "userId": "162124540",
       "sinceId": "2133388226903843134",
-      "lastCheckedAt": "2026-12-17T22:47:29.747Z",
-      "lastSuccessAt": "2026-12-17T22:47:29.747Z",
+      "lastCheckedAt": "2026-12-18T01:49:53.751Z",
+      "lastSuccessAt": "2026-12-18T01:49:53.751Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 19,
       "latestObservedPost": {
@@ -65,9 +65,9 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2133672576673026071",
-      "lastCheckedAt": "2026-12-17T22:47:31.589Z",
-      "lastSuccessAt": "2026-12-17T22:47:31.589Z",
-      "lastRunStatus": "checked-1-posts",
+      "lastCheckedAt": "2026-12-18T01:49:54.835Z",
+      "lastSuccessAt": "2026-12-18T01:49:54.835Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 16,
       "latestObservedPost": {
         "id": "2133672576673026071",
@@ -81,17 +81,17 @@
     "_mohansolo": {
       "username": "_mohansolo",
       "userId": "1086145626633494528",
-      "sinceId": "2133676280998662653",
-      "lastCheckedAt": "2026-12-17T22:47:32.793Z",
-      "lastSuccessAt": "2026-12-17T22:47:32.793Z",
-      "lastRunStatus": "checked-1-posts",
-      "postsScanned": 21,
+      "sinceId": "2133733989647356242",
+      "lastCheckedAt": "2026-12-18T01:49:56.400Z",
+      "lastSuccessAt": "2026-12-18T01:49:56.400Z",
+      "lastRunStatus": "checked-2-posts",
+      "postsScanned": 23,
       "latestObservedPost": {
-        "id": "2133676280998662653",
-        "canonicalId": "2133676280998662653",
-        "text": "@shengzheyao Nicely done!",
-        "createdAt": "2026-12-17T21:30:41.000Z",
-        "url": "https://x.com/_mohansolo/status/2133676280998662653",
+        "id": "2133733989647356242",
+        "canonicalId": "2133733989647356242",
+        "text": "@AviSchiffmann No whipping but appreciate it ❤️",
+        "createdAt": "2026-12-18T01:20:00.000Z",
+        "url": "https://x.com/_mohansolo/status/2133733989647356242",
         "media": []
       }
     }
@@ -197,7 +197,11 @@
     "2133473420990136781": "334c365505385f4406e49e3e2c5f842ea93488e2ae9b9f7fb0d010db4056840c",
     "2133642033437065443": "bf5d9f6999f547ada66b3e5cb4196f627a769acee71c6878bacd6a9727b7ef92",
     "2133672576673026071": "e6f4647dd5af0e671fa42e380a07ce8758bcedfb916b81ce8ce06ea5a0ef9133",
-    "2133676280998662653": "3fcd2ef28edd39b3d1e889521b2fc9d000cadb4b8ad40f8e655627ce59280a57"
+    "2133676280998662653": "3fcd2ef28edd39b3d1e889521b2fc9d000cadb4b8ad40f8e655627ce59280a57",
+    "2133735828254077216": "2122248eb8f56d25878ef1619738b3540aee7d72e5195cc45d4516976569aa51",
+    "2133734715400016060": "ce8288f029c8760bd01825d28e26e3035dda01da8a3f88b4d954ac9a34351091",
+    "2133729176876458262": "c16dd3bac8c06078e0a7077b438207071dd78ca44eb0d46556979c429d316f53",
+    "2133733989647356242": "db5dc01c139ce3582263bb6e55cd1ab43cf3380d48c99f56df8e910cebea05e8"
   },
   "eventParserVersion": 5
 }
