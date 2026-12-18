@@ -13,17 +13,17 @@
     "thsottiaux": {
       "username": "thsottiaux",
       "userId": "1953337039510003712",
-      "sinceId": "2133735828254077216",
-      "lastCheckedAt": "2026-12-18T14:20:07.254Z",
-      "lastSuccessAt": "2026-12-18T14:20:07.254Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 28,
+      "sinceId": "2134015428137558171",
+      "lastCheckedAt": "2026-12-18T22:45:56.560Z",
+      "lastSuccessAt": "2026-12-18T22:45:56.560Z",
+      "lastRunStatus": "checked-6-posts",
+      "postsScanned": 34,
       "latestObservedPost": {
-        "id": "2133735828254077216",
-        "canonicalId": "2133735828254077216",
-        "text": "So many tokens, such little time",
-        "createdAt": "2026-12-18T01:27:19.000Z",
-        "url": "https://x.com/thsottiaux/status/2133735828254077216",
+        "id": "2134015428137558171",
+        "canonicalId": "2134015428137558171",
+        "text": "@AdamHoltererer Persistent is persistent. Mild shock.",
+        "createdAt": "2026-12-18T19:58:20.000Z",
+        "url": "https://x.com/thsottiaux/status/2134015428137558171",
         "media": []
       }
     },
@@ -31,8 +31,8 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2133734715400016060",
-      "lastCheckedAt": "2026-12-18T19:07:34.744Z",
-      "lastSuccessAt": "2026-12-18T19:07:34.744Z",
+      "lastCheckedAt": "2026-12-18T22:45:57.780Z",
+      "lastSuccessAt": "2026-12-18T22:45:57.780Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 16,
       "latestObservedPost": {
@@ -50,7 +50,7 @@
       "sinceId": "2133993424911282209",
       "lastCheckedAt": "2026-12-18T19:07:37.199Z",
       "lastSuccessAt": "2026-12-18T19:07:37.199Z",
-      "lastRunStatus": "checked-1-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 20,
       "latestObservedPost": {
         "id": "2133993424911282209",
@@ -67,7 +67,7 @@
       "sinceId": "2133960987606991335",
       "lastCheckedAt": "2026-12-18T19:07:39.753Z",
       "lastSuccessAt": "2026-12-18T19:07:39.753Z",
-      "lastRunStatus": "checked-3-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 19,
       "latestObservedPost": {
         "id": "2133960987606991335",
@@ -82,9 +82,9 @@
       "username": "_mohansolo",
       "userId": "1086145626633494528",
       "sinceId": "2134000597322084441",
-      "lastCheckedAt": "2026-12-18T19:07:43.815Z",
-      "lastSuccessAt": "2026-12-18T19:07:43.815Z",
-      "lastRunStatus": "checked-3-posts",
+      "lastCheckedAt": "2026-12-18T22:46:05.966Z",
+      "lastSuccessAt": "2026-12-18T22:46:05.966Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 26,
       "latestObservedPost": {
         "id": "2134000597322084441",
@@ -96,7 +96,7 @@
       }
     }
   },
-  "lastRunStatus": "degraded-4-of-5-accounts",
+  "lastRunStatus": "degraded-3-of-5-accounts",
   "matches": [],
   "outbox": [],
   "seen": {
@@ -208,7 +208,13 @@
     "2133960987606991335": "bdd5efe2d8a7e8ef15a81b612dc148d5fcd8958286ac0c5ce6e8ce6b4928de73",
     "2133981701261189459": "38ddd04f05b195ccfd3cc5cd53560df33f0192df203dc46e363a0a1b0b363f8a",
     "2133984622380032035": "86491818a3aecda7c9607eea84f1ed8226dbfeedab2a257a766ab6097891ea7c",
-    "2134000597322084441": "512a281873e617f62b68df40414e6c0e50b1ff7536d3736cfe0f7839eb6ae053"
+    "2134000597322084441": "512a281873e617f62b68df40414e6c0e50b1ff7536d3736cfe0f7839eb6ae053",
+    "2134008577266188647": "23416aaa4655738d9f0da7d1373623f3dd4ff91e830df43e9c8f8cec7b6985d5",
+    "2134009075126161575": "60da76f90edabc0a7bdb28a4ad1acd53c98e339b12f007f1f857d75c292f6517",
+    "2134009320413020164": "3ba30f17bbf10dc5bf01cdd0d97888f36d35a4f9e258e5140792d9d0802c958f",
+    "2134010976093561292": "44987700a299571d888fa806913b4ce44fc1d787d9be36fd158f884d4c3b6b54",
+    "2134014569794417020": "f3ae366474d66b800c36cdb63315fd68b4c80a5b24c3d819993f89351c7320ff",
+    "2134015428137558171": "d1ce382edca1419319cff6bbd524247c0da23f4c79e85cb4701bab25bacbb488"
   },
   "eventParserVersion": 5
 }
