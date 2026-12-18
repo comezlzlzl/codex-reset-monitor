@@ -16,7 +16,7 @@
       "sinceId": "2133735828254077216",
       "lastCheckedAt": "2026-12-18T14:20:07.254Z",
       "lastSuccessAt": "2026-12-18T14:20:07.254Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 28,
       "latestObservedPost": {
         "id": "2133735828254077216",
@@ -31,8 +31,8 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2133734715400016060",
-      "lastCheckedAt": "2026-12-18T14:20:09.011Z",
-      "lastSuccessAt": "2026-12-18T14:20:09.011Z",
+      "lastCheckedAt": "2026-12-18T19:07:34.744Z",
+      "lastSuccessAt": "2026-12-18T19:07:34.744Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 16,
       "latestObservedPost": {
@@ -47,56 +47,56 @@
     "gdb": {
       "username": "gdb",
       "userId": "162124540",
-      "sinceId": "2133388226903843134",
-      "lastCheckedAt": "2026-12-18T14:20:10.188Z",
-      "lastSuccessAt": "2026-12-18T14:20:10.188Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 19,
+      "sinceId": "2133993424911282209",
+      "lastCheckedAt": "2026-12-18T19:07:37.199Z",
+      "lastSuccessAt": "2026-12-18T19:07:37.199Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 20,
       "latestObservedPost": {
-        "id": "2133388226903843134",
-        "canonicalId": "2133388226903843134",
-        "text": "there was a time where we typed the code by hand, imagining every character and using our actual fingers",
-        "createdAt": "2026-12-17T02:26:04.000Z",
-        "url": "https://x.com/gdb/status/2133388226903843134",
+        "id": "2133993424911282209",
+        "canonicalId": "2133993424911282209",
+        "text": "it's really magical being able to talk with your AI over realtime video, try it in chatgpt:",
+        "createdAt": "2026-12-18T18:30:54.000Z",
+        "url": "https://x.com/gdb/status/2133993424911282209",
         "media": []
       }
     },
     "openai": {
       "username": "OpenAI",
       "userId": "4398626122",
-      "sinceId": "2133672576673026071",
-      "lastCheckedAt": "2026-12-18T14:20:11.149Z",
-      "lastSuccessAt": "2026-12-18T14:20:11.149Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 16,
+      "sinceId": "2133960987606991335",
+      "lastCheckedAt": "2026-12-18T19:07:39.753Z",
+      "lastSuccessAt": "2026-12-18T19:07:39.753Z",
+      "lastRunStatus": "checked-3-posts",
+      "postsScanned": 19,
       "latestObservedPost": {
-        "id": "2133672576673026071",
-        "canonicalId": "2133672576673026071",
-        "text": "We’re publishing our first Public Benefit Impact Report that shows how we’re working toward our mission of ensuring AGI benefits all of humanity. \n\nIt describes progress against four objectives:\n- Advance the AI frontier for humanity\n- Broadly distribute AI’s benefits\n- Protect people and preserve human control\n- Grow responsibly\n\nWe’re releasing this report annually and continuing to evolve how we measure and communicate our impact.\n\nhttps://t.co/hTpwB1qdQy",
-        "createdAt": "2026-12-17T21:15:58.000Z",
-        "url": "https://x.com/OpenAI/status/2133672576673026071",
+        "id": "2133960987606991335",
+        "canonicalId": "2133960987606991335",
+        "text": "For Plus, Pro, Business, and Enterprise users, GPT-Live-1.2 is now the default model for voice conversations in ChatGPT and Codex, and powers voice calls with your dot. Free and Go users get GPT-Live-1.2 Quip in ChatGPT.\n\nLive video and screen sharing are available to Plus, Pro, Business, and Enterprise users in the ChatGPT app for iOS and Android.\n\nDevelopers can build with GPT-Live-1.2, including full-duplex video, in the OpenAI API.\n\nhttps://t.co/yxeFEKZcGW",
+        "createdAt": "2026-12-18T16:22:01.000Z",
+        "url": "https://x.com/OpenAI/status/2133960987606991335",
         "media": []
       }
     },
     "_mohansolo": {
       "username": "_mohansolo",
       "userId": "1086145626633494528",
-      "sinceId": "2133733989647356242",
-      "lastCheckedAt": "2026-12-18T14:20:12.084Z",
-      "lastSuccessAt": "2026-12-18T14:20:12.084Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 23,
+      "sinceId": "2134000597322084441",
+      "lastCheckedAt": "2026-12-18T19:07:43.815Z",
+      "lastSuccessAt": "2026-12-18T19:07:43.815Z",
+      "lastRunStatus": "checked-3-posts",
+      "postsScanned": 26,
       "latestObservedPost": {
-        "id": "2133733989647356242",
-        "canonicalId": "2133733989647356242",
-        "text": "@AviSchiffmann No whipping but appreciate it ❤️",
-        "createdAt": "2026-12-18T01:20:00.000Z",
-        "url": "https://x.com/_mohansolo/status/2133733989647356242",
+        "id": "2134000597322084441",
+        "canonicalId": "2134000597322084441",
+        "text": "@dhh @cgarciae88 🥹",
+        "createdAt": "2026-12-18T18:59:24.000Z",
+        "url": "https://x.com/_mohansolo/status/2134000597322084441",
         "media": []
       }
     }
   },
-  "lastRunStatus": "checked-5-accounts",
+  "lastRunStatus": "degraded-4-of-5-accounts",
   "matches": [],
   "outbox": [],
   "seen": {
@@ -201,7 +201,14 @@
     "2133735828254077216": "2122248eb8f56d25878ef1619738b3540aee7d72e5195cc45d4516976569aa51",
     "2133734715400016060": "ce8288f029c8760bd01825d28e26e3035dda01da8a3f88b4d954ac9a34351091",
     "2133729176876458262": "c16dd3bac8c06078e0a7077b438207071dd78ca44eb0d46556979c429d316f53",
-    "2133733989647356242": "db5dc01c139ce3582263bb6e55cd1ab43cf3380d48c99f56df8e910cebea05e8"
+    "2133733989647356242": "db5dc01c139ce3582263bb6e55cd1ab43cf3380d48c99f56df8e910cebea05e8",
+    "2133993424911282209": "586a25d287abb393bf9f505cffc21bc024318b3686f6c94ecfd40d23ab24cf56",
+    "2133960979360985268": "90d2b922b086173520669f210ac66bfbcc4e79352c4c7608783c430ac2fb585e",
+    "2133960985832759588": "d52131538d5c392a84362b0c603d4405b83c3aa10a260e1a60647b3043501bca",
+    "2133960987606991335": "bdd5efe2d8a7e8ef15a81b612dc148d5fcd8958286ac0c5ce6e8ce6b4928de73",
+    "2133981701261189459": "38ddd04f05b195ccfd3cc5cd53560df33f0192df203dc46e363a0a1b0b363f8a",
+    "2133984622380032035": "86491818a3aecda7c9607eea84f1ed8226dbfeedab2a257a766ab6097891ea7c",
+    "2134000597322084441": "512a281873e617f62b68df40414e6c0e50b1ff7536d3736cfe0f7839eb6ae053"
   },
   "eventParserVersion": 5
 }

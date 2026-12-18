@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T14:20:12.086Z",
+  "updatedAt": "2026-12-18T19:07:43.817Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-18T14:20:12.084Z",
-    "lastSuccessAt": "2026-12-18T14:20:12.084Z",
-    "lastRunStatus": "checked-5-accounts"
+    "lastCheckedAt": "2026-12-18T19:07:43.815Z",
+    "lastSuccessAt": "2026-12-18T19:07:43.815Z",
+    "lastRunStatus": "degraded-4-of-5-accounts"
   },
   "latestObservedPost": {
-    "id": "2133735828254077216",
-    "text": "So many tokens, such little time",
-    "url": "https://x.com/thsottiaux/status/2133735828254077216",
-    "postCreatedAt": "2026-12-18T01:27:19.000Z"
+    "id": "2134000597322084441",
+    "text": "@dhh @cgarciae88 🥹",
+    "url": "https://x.com/_mohansolo/status/2134000597322084441",
+    "postCreatedAt": "2026-12-18T18:59:24.000Z"
   },
   "latest": {
     "reset": null,
