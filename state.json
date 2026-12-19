@@ -16,7 +16,7 @@
       "sinceId": "2134015428137558171",
       "lastCheckedAt": "2026-12-18T22:45:56.560Z",
       "lastSuccessAt": "2026-12-18T22:45:56.560Z",
-      "lastRunStatus": "checked-6-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 34,
       "latestObservedPost": {
         "id": "2134015428137558171",
@@ -31,8 +31,8 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2133734715400016060",
-      "lastCheckedAt": "2026-12-18T22:45:57.780Z",
-      "lastSuccessAt": "2026-12-18T22:45:57.780Z",
+      "lastCheckedAt": "2026-12-19T01:44:59.516Z",
+      "lastSuccessAt": "2026-12-19T01:44:59.516Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 16,
       "latestObservedPost": {
@@ -47,34 +47,34 @@
     "gdb": {
       "username": "gdb",
       "userId": "162124540",
-      "sinceId": "2133993424911282209",
-      "lastCheckedAt": "2026-12-18T19:07:37.199Z",
-      "lastSuccessAt": "2026-12-18T19:07:37.199Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 20,
+      "sinceId": "2134028025931223136",
+      "lastCheckedAt": "2026-12-19T01:45:02.754Z",
+      "lastSuccessAt": "2026-12-19T01:45:02.754Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 21,
       "latestObservedPost": {
-        "id": "2133993424911282209",
-        "canonicalId": "2133993424911282209",
-        "text": "it's really magical being able to talk with your AI over realtime video, try it in chatgpt:",
-        "createdAt": "2026-12-18T18:30:54.000Z",
-        "url": "https://x.com/gdb/status/2133993424911282209",
+        "id": "2134028025931223136",
+        "canonicalId": "2134028025931223136",
+        "text": "yes!",
+        "createdAt": "2026-12-18T20:48:24.000Z",
+        "url": "https://x.com/gdb/status/2134028025931223136",
         "media": []
       }
     },
     "openai": {
       "username": "OpenAI",
       "userId": "4398626122",
-      "sinceId": "2133960987606991335",
-      "lastCheckedAt": "2026-12-18T19:07:39.753Z",
-      "lastSuccessAt": "2026-12-18T19:07:39.753Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 19,
+      "sinceId": "2134053666172940345",
+      "lastCheckedAt": "2026-12-19T01:45:06.063Z",
+      "lastSuccessAt": "2026-12-19T01:45:06.063Z",
+      "lastRunStatus": "checked-2-posts",
+      "postsScanned": 21,
       "latestObservedPost": {
-        "id": "2133960987606991335",
-        "canonicalId": "2133960987606991335",
-        "text": "For Plus, Pro, Business, and Enterprise users, GPT-Live-1.2 is now the default model for voice conversations in ChatGPT and Codex, and powers voice calls with your dot. Free and Go users get GPT-Live-1.2 Quip in ChatGPT.\n\nLive video and screen sharing are available to Plus, Pro, Business, and Enterprise users in the ChatGPT app for iOS and Android.\n\nDevelopers can build with GPT-Live-1.2, including full-duplex video, in the OpenAI API.\n\nhttps://t.co/yxeFEKZcGW",
-        "createdAt": "2026-12-18T16:22:01.000Z",
-        "url": "https://x.com/OpenAI/status/2133960987606991335",
+        "id": "2134053666172940345",
+        "canonicalId": "2134053666172940345",
+        "text": "Working with @Etched, our models built a Kimi-K3 MLA kernel from scratch and optimized it to 97% of its estimated performance ceiling in 28 hours, on their custom chip architecture, which was outside our training data.\n\nThese early results demonstrate how AI can accelerate development for new hardware and help improve the performance of the infrastructure used to run AI itself.\n\nhttps://t.co/ExPKZ017wQ",
+        "createdAt": "2026-12-18T22:30:17.000Z",
+        "url": "https://x.com/OpenAI/status/2134053666172940345",
         "media": []
       }
     },
@@ -82,8 +82,8 @@
       "username": "_mohansolo",
       "userId": "1086145626633494528",
       "sinceId": "2134000597322084441",
-      "lastCheckedAt": "2026-12-18T22:46:05.966Z",
-      "lastSuccessAt": "2026-12-18T22:46:05.966Z",
+      "lastCheckedAt": "2026-12-19T01:45:07.642Z",
+      "lastSuccessAt": "2026-12-19T01:45:07.642Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 26,
       "latestObservedPost": {
@@ -96,7 +96,7 @@
       }
     }
   },
-  "lastRunStatus": "degraded-3-of-5-accounts",
+  "lastRunStatus": "degraded-4-of-5-accounts",
   "matches": [],
   "outbox": [],
   "seen": {
@@ -214,7 +214,10 @@
     "2134009320413020164": "3ba30f17bbf10dc5bf01cdd0d97888f36d35a4f9e258e5140792d9d0802c958f",
     "2134010976093561292": "44987700a299571d888fa806913b4ce44fc1d787d9be36fd158f884d4c3b6b54",
     "2134014569794417020": "f3ae366474d66b800c36cdb63315fd68b4c80a5b24c3d819993f89351c7320ff",
-    "2134015428137558171": "d1ce382edca1419319cff6bbd524247c0da23f4c79e85cb4701bab25bacbb488"
+    "2134015428137558171": "d1ce382edca1419319cff6bbd524247c0da23f4c79e85cb4701bab25bacbb488",
+    "2134028025931223136": "e028745f820d2048d8763791b4a175a8372115ffadfdd21229647b9ad6c019d4",
+    "2134016302587035725": "5d5256758a98e051adbdcc0bb52d6a165f475d1dc4cde73d06c47c1f58b4105a",
+    "2134053666172940345": "035e4ab007583675de423b5555f704797432b66148f7e3638180b4f9544c1c28"
   },
   "eventParserVersion": 5
 }

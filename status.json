@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T22:46:05.969Z",
+  "updatedAt": "2026-12-19T01:45:07.645Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-18T22:46:05.966Z",
-    "lastSuccessAt": "2026-12-18T22:46:05.966Z",
-    "lastRunStatus": "degraded-3-of-5-accounts"
+    "lastCheckedAt": "2026-12-19T01:45:07.642Z",
+    "lastSuccessAt": "2026-12-19T01:45:07.642Z",
+    "lastRunStatus": "degraded-4-of-5-accounts"
   },
   "latestObservedPost": {
-    "id": "2134015428137558171",
-    "text": "@AdamHoltererer Persistent is persistent. Mild shock.",
-    "url": "https://x.com/thsottiaux/status/2134015428137558171",
-    "postCreatedAt": "2026-12-18T19:58:20.000Z"
+    "id": "2134053666172940345",
+    "text": "Working with @Etched, our models built a Kimi-K3 MLA kernel from scratch and optimized it to 97% of its estimated performance ceiling in 28 hours, on their custom chip architecture, which was outside our training data.\n\nThese early results demonstrate how AI can accelerate development for new hardware and help improve the performance of the infrastructure used to run AI itself.\n\nhttps://t.co/ExPKZ017wQ",
+    "url": "https://x.com/OpenAI/status/2134053666172940345",
+    "postCreatedAt": "2026-12-18T22:30:17.000Z"
   },
   "latest": {
     "reset": null,
