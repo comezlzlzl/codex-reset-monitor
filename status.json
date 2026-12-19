@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T17:38:52.500Z",
+  "updatedAt": "2026-12-19T20:32:59.381Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-19T17:38:52.498Z",
-    "lastSuccessAt": "2026-12-19T17:38:52.498Z",
+    "lastCheckedAt": "2026-12-19T20:32:59.378Z",
+    "lastSuccessAt": "2026-12-19T20:32:59.378Z",
     "lastRunStatus": "checked-5-accounts"
   },
   "latestObservedPost": {
-    "id": "2134202384939368791",
-    "text": "very much looking forward to the future of dynamic AI-powered presentations and meetings",
-    "url": "https://x.com/gdb/status/2134202384939368791",
-    "postCreatedAt": "2026-12-19T08:21:14.000Z"
+    "id": "2134354170841055365",
+    "text": "@AdamHoltererer Didn't expect it to be #1",
+    "url": "https://x.com/thsottiaux/status/2134354170841055365",
+    "postCreatedAt": "2026-12-19T18:24:23.000Z"
   },
   "latest": {
     "reset": {
