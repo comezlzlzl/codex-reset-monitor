@@ -1,22 +1,45 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T01:45:07.645Z",
+  "updatedAt": "2026-12-19T07:03:23.842Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-19T01:45:07.642Z",
-    "lastSuccessAt": "2026-12-19T01:45:07.642Z",
-    "lastRunStatus": "degraded-4-of-5-accounts"
+    "lastCheckedAt": "2026-12-19T07:03:23.833Z",
+    "lastSuccessAt": "2026-12-19T07:03:23.833Z",
+    "lastRunStatus": "checked-5-accounts"
   },
   "latestObservedPost": {
-    "id": "2134053666172940345",
-    "text": "Working with @Etched, our models built a Kimi-K3 MLA kernel from scratch and optimized it to 97% of its estimated performance ceiling in 28 hours, on their custom chip architecture, which was outside our training data.\n\nThese early results demonstrate how AI can accelerate development for new hardware and help improve the performance of the infrastructure used to run AI itself.\n\nhttps://t.co/ExPKZ017wQ",
-    "url": "https://x.com/OpenAI/status/2134053666172940345",
-    "postCreatedAt": "2026-12-18T22:30:17.000Z"
+    "id": "2134179540150935869",
+    "text": "skydive for windows:",
+    "url": "https://x.com/gdb/status/2134179540150935869",
+    "postCreatedAt": "2026-12-19T06:50:28.000Z"
   },
   "latest": {
-    "reset": null,
+    "reset": {
+      "version": "74273e428b0163f6210a0c0769b7c29b3dcdef3f519d43a60615ed5d8990c6df",
+      "id": "2134162240869916889",
+      "text": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.",
+      "url": "https://x.com/thsottiaux/status/2134162240869916889",
+      "postCreatedAt": "2026-12-19T05:41:43.000Z",
+      "detectedAt": "2026-12-19T07:03:18.979Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "announced",
+          "evidence": "Reset landing tomorrow by 4pm PST",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "Reset landing tomorrow by 4pm PST",
+            "note": "同一事件包含多个时间，需要核对原文"
+          }
+        }
+      ],
+      "deliveryChannels": [],
+      "origin": "live"
+    },
     "bankCredit": {
       "version": "history:2096035437299237298",
       "id": "2096035437299237298",
@@ -44,6 +67,30 @@
     "bankExpiry": null
   },
   "recent": [
+    {
+      "version": "74273e428b0163f6210a0c0769b7c29b3dcdef3f519d43a60615ed5d8990c6df",
+      "id": "2134162240869916889",
+      "text": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.",
+      "url": "https://x.com/thsottiaux/status/2134162240869916889",
+      "postCreatedAt": "2026-12-19T05:41:43.000Z",
+      "detectedAt": "2026-12-19T07:03:18.979Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "announced",
+          "evidence": "Reset landing tomorrow by 4pm PST",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "Reset landing tomorrow by 4pm PST",
+            "note": "同一事件包含多个时间，需要核对原文"
+          }
+        }
+      ],
+      "deliveryChannels": [],
+      "origin": "live"
+    },
     {
       "version": "history:2096035437299237298",
       "id": "2096035437299237298",

@@ -13,17 +13,17 @@
     "thsottiaux": {
       "username": "thsottiaux",
       "userId": "1953337039510003712",
-      "sinceId": "2134015428137558171",
-      "lastCheckedAt": "2026-12-18T22:45:56.560Z",
-      "lastSuccessAt": "2026-12-18T22:45:56.560Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 34,
+      "sinceId": "2134177924639232227",
+      "lastCheckedAt": "2026-12-19T07:03:18.980Z",
+      "lastSuccessAt": "2026-12-19T07:03:18.980Z",
+      "lastRunStatus": "checked-5-posts",
+      "postsScanned": 39,
       "latestObservedPost": {
-        "id": "2134015428137558171",
-        "canonicalId": "2134015428137558171",
-        "text": "@AdamHoltererer Persistent is persistent. Mild shock.",
-        "createdAt": "2026-12-18T19:58:20.000Z",
-        "url": "https://x.com/thsottiaux/status/2134015428137558171",
+        "id": "2134177924639232227",
+        "canonicalId": "2134177924639232227",
+        "text": "@_samirism Fav update",
+        "createdAt": "2026-12-19T06:44:02.000Z",
+        "url": "https://x.com/thsottiaux/status/2134177924639232227",
         "media": []
       }
     },
@@ -31,8 +31,8 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2133734715400016060",
-      "lastCheckedAt": "2026-12-19T01:44:59.516Z",
-      "lastSuccessAt": "2026-12-19T01:44:59.516Z",
+      "lastCheckedAt": "2026-12-19T07:03:19.941Z",
+      "lastSuccessAt": "2026-12-19T07:03:19.941Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 16,
       "latestObservedPost": {
@@ -47,17 +47,17 @@
     "gdb": {
       "username": "gdb",
       "userId": "162124540",
-      "sinceId": "2134028025931223136",
-      "lastCheckedAt": "2026-12-19T01:45:02.754Z",
-      "lastSuccessAt": "2026-12-19T01:45:02.754Z",
-      "lastRunStatus": "checked-1-posts",
-      "postsScanned": 21,
+      "sinceId": "2134179540150935869",
+      "lastCheckedAt": "2026-12-19T07:03:22.339Z",
+      "lastSuccessAt": "2026-12-19T07:03:22.339Z",
+      "lastRunStatus": "checked-2-posts",
+      "postsScanned": 23,
       "latestObservedPost": {
-        "id": "2134028025931223136",
-        "canonicalId": "2134028025931223136",
-        "text": "yes!",
-        "createdAt": "2026-12-18T20:48:24.000Z",
-        "url": "https://x.com/gdb/status/2134028025931223136",
+        "id": "2134179540150935869",
+        "canonicalId": "2134179540150935869",
+        "text": "skydive for windows:",
+        "createdAt": "2026-12-19T06:50:28.000Z",
+        "url": "https://x.com/gdb/status/2134179540150935869",
         "media": []
       }
     },
@@ -65,9 +65,9 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2134053666172940345",
-      "lastCheckedAt": "2026-12-19T01:45:06.063Z",
-      "lastSuccessAt": "2026-12-19T01:45:06.063Z",
-      "lastRunStatus": "checked-2-posts",
+      "lastCheckedAt": "2026-12-19T07:03:22.923Z",
+      "lastSuccessAt": "2026-12-19T07:03:22.923Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 21,
       "latestObservedPost": {
         "id": "2134053666172940345",
@@ -82,8 +82,8 @@
       "username": "_mohansolo",
       "userId": "1086145626633494528",
       "sinceId": "2134000597322084441",
-      "lastCheckedAt": "2026-12-19T01:45:07.642Z",
-      "lastSuccessAt": "2026-12-19T01:45:07.642Z",
+      "lastCheckedAt": "2026-12-19T07:03:23.833Z",
+      "lastSuccessAt": "2026-12-19T07:03:23.833Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 26,
       "latestObservedPost": {
@@ -96,8 +96,37 @@
       }
     }
   },
-  "lastRunStatus": "degraded-4-of-5-accounts",
-  "matches": [],
+  "lastRunStatus": "checked-5-accounts",
+  "matches": [
+    {
+      "version": "74273e428b0163f6210a0c0769b7c29b3dcdef3f519d43a60615ed5d8990c6df",
+      "id": "2134162240869916889",
+      "canonicalId": "2134162240869916889",
+      "text": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.",
+      "createdAt": "2026-12-19T05:41:43.000Z",
+      "url": "https://x.com/thsottiaux/status/2134162240869916889",
+      "media": [],
+      "detectedAt": "2026-12-19T07:03:18.979Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "announced",
+          "evidence": "Reset landing tomorrow by 4pm PST",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "Reset landing tomorrow by 4pm PST",
+            "note": "同一事件包含多个时间，需要核对原文"
+          }
+        }
+      ],
+      "channels": [
+        "github-actions"
+      ],
+      "notifiedAt": "2026-12-19T07:03:23.836Z"
+    }
+  ],
   "outbox": [],
   "seen": {
     "2132540349994438860": "68afec191aab45f34e846494e429fcdbe9585d399c33ef7222d50ccf5d88d9d8",
@@ -217,7 +246,14 @@
     "2134015428137558171": "d1ce382edca1419319cff6bbd524247c0da23f4c79e85cb4701bab25bacbb488",
     "2134028025931223136": "e028745f820d2048d8763791b4a175a8372115ffadfdd21229647b9ad6c019d4",
     "2134016302587035725": "5d5256758a98e051adbdcc0bb52d6a165f475d1dc4cde73d06c47c1f58b4105a",
-    "2134053666172940345": "035e4ab007583675de423b5555f704797432b66148f7e3638180b4f9544c1c28"
+    "2134053666172940345": "035e4ab007583675de423b5555f704797432b66148f7e3638180b4f9544c1c28",
+    "2134161957360218387": "a873c85b7841d20191c57473b0e8ce26bd8a82831ccceaac165d9292650c0aa6",
+    "2134162240869916889": "74273e428b0163f6210a0c0769b7c29b3dcdef3f519d43a60615ed5d8990c6df",
+    "2134177160902721911": "fba938a54d8738ff31b9a8456582a91595e46f9d50844de161b4256d2e324b85",
+    "2134177788513161531": "3c0ca42c586fc5f2c02b7559e377674f2600545617d4c82b24d688b5190511c4",
+    "2134177924639232227": "fcf5fbc20388766649cc719652d045cf9a0bf41e1c7d727664dad921d23146f4",
+    "2134104062589333829": "1214bccec5fe760da9c6656a342081174e9053cd0aae53b51150026f15a3770b",
+    "2134179540150935869": "cb124e78be3bffa92eea030108b148884507209b18c4c0147078943d6482a6d4"
   },
   "eventParserVersion": 5
 }
