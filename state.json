@@ -14,8 +14,8 @@
       "username": "thsottiaux",
       "userId": "1953337039510003712",
       "sinceId": "2134458442261926340",
-      "lastCheckedAt": "2026-12-20T18:55:49.415Z",
-      "lastSuccessAt": "2026-12-20T18:55:49.415Z",
+      "lastCheckedAt": "2026-12-20T22:13:11.079Z",
+      "lastSuccessAt": "2026-12-20T22:13:11.079Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 47,
       "latestObservedPost": {
@@ -31,9 +31,9 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2134669383285055912",
-      "lastCheckedAt": "2026-12-20T18:55:51.271Z",
-      "lastSuccessAt": "2026-12-20T18:55:51.271Z",
-      "lastRunStatus": "checked-1-posts",
+      "lastCheckedAt": "2026-12-20T22:13:11.987Z",
+      "lastSuccessAt": "2026-12-20T22:13:11.987Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 20,
       "latestObservedPost": {
         "id": "2134669383285055912",
@@ -48,9 +48,9 @@
       "username": "gdb",
       "userId": "162124540",
       "sinceId": "2134700180142424413",
-      "lastCheckedAt": "2026-12-20T18:55:52.748Z",
-      "lastSuccessAt": "2026-12-20T18:55:52.748Z",
-      "lastRunStatus": "checked-1-posts",
+      "lastCheckedAt": "2026-12-20T22:13:12.626Z",
+      "lastSuccessAt": "2026-12-20T22:13:12.626Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 28,
       "latestObservedPost": {
         "id": "2134700180142424413",
@@ -65,8 +65,8 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2134053666172940345",
-      "lastCheckedAt": "2026-12-20T18:55:53.402Z",
-      "lastSuccessAt": "2026-12-20T18:55:53.402Z",
+      "lastCheckedAt": "2026-12-20T22:13:13.316Z",
+      "lastSuccessAt": "2026-12-20T22:13:13.316Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 21,
       "latestObservedPost": {
@@ -81,17 +81,17 @@
     "_mohansolo": {
       "username": "_mohansolo",
       "userId": "1086145626633494528",
-      "sinceId": "2134695270940323961",
-      "lastCheckedAt": "2026-12-20T18:55:55.036Z",
-      "lastSuccessAt": "2026-12-20T18:55:55.036Z",
-      "lastRunStatus": "checked-3-posts",
-      "postsScanned": 32,
+      "sinceId": "2134750179567833376",
+      "lastCheckedAt": "2026-12-20T22:13:14.351Z",
+      "lastSuccessAt": "2026-12-20T22:13:14.351Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 33,
       "latestObservedPost": {
-        "id": "2134695270940323961",
-        "canonicalId": "2134695270940323961",
-        "text": "@morganlinton Coming very soon (tm)",
-        "createdAt": "2026-12-20T16:59:47.000Z",
-        "url": "https://x.com/_mohansolo/status/2134695270940323961",
+        "id": "2134750179567833376",
+        "canonicalId": "2134750179567833376",
+        "text": "@demishassabis @MagnusCarlsen @GMHikaru @AAMortazavi Who won the night 😀",
+        "createdAt": "2026-12-20T20:37:59.000Z",
+        "url": "https://x.com/_mohansolo/status/2134750179567833376",
         "media": []
       }
     }
@@ -275,7 +275,8 @@
     "2134700180142424413": "e9b4ef31a8336b082bc575d68765d254e2acac7abb58bbd8ac04b0ca4d2336ac",
     "2134685882342904046": "d6984fa422e2df69b8a666e49bf03e22ba90d3f8893314620a31bf7a82fe8b96",
     "2134686491343569189": "5175e75b9ca9cedd1b3baf7e92674290b99202451643a9aebea9de57d517dd20",
-    "2134695270940323961": "86dddb3ebee84ee785d72abd81f63b4008950832e3984378b8c9c345ee25ddbe"
+    "2134695270940323961": "86dddb3ebee84ee785d72abd81f63b4008950832e3984378b8c9c345ee25ddbe",
+    "2134750179567833376": "2aa703169619ae04626c5c71dc3b5730e61645408e364c5a8e59c3d4e9ae8ba8"
   },
   "eventParserVersion": 5
 }

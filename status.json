@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T18:55:55.039Z",
+  "updatedAt": "2026-12-20T22:13:14.355Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-20T18:55:55.036Z",
-    "lastSuccessAt": "2026-12-20T18:55:55.036Z",
+    "lastCheckedAt": "2026-12-20T22:13:14.351Z",
+    "lastSuccessAt": "2026-12-20T22:13:14.351Z",
     "lastRunStatus": "checked-5-accounts"
   },
   "latestObservedPost": {
-    "id": "2134700180142424413",
-    "text": "♥️",
-    "url": "https://x.com/gdb/status/2134700180142424413",
-    "postCreatedAt": "2026-12-20T17:19:18.000Z"
+    "id": "2134750179567833376",
+    "text": "@demishassabis @MagnusCarlsen @GMHikaru @AAMortazavi Who won the night 😀",
+    "url": "https://x.com/_mohansolo/status/2134750179567833376",
+    "postCreatedAt": "2026-12-20T20:37:59.000Z"
   },
   "latest": {
     "reset": {
