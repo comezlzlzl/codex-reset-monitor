@@ -14,8 +14,8 @@
       "username": "thsottiaux",
       "userId": "1953337039510003712",
       "sinceId": "2134458442261926340",
-      "lastCheckedAt": "2026-12-20T08:27:36.022Z",
-      "lastSuccessAt": "2026-12-20T08:27:36.022Z",
+      "lastCheckedAt": "2026-12-20T14:46:26.478Z",
+      "lastSuccessAt": "2026-12-20T14:46:26.478Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 47,
       "latestObservedPost": {
@@ -31,8 +31,8 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2134461318984094151",
-      "lastCheckedAt": "2026-12-20T08:27:37.231Z",
-      "lastSuccessAt": "2026-12-20T08:27:37.231Z",
+      "lastCheckedAt": "2026-12-20T14:46:28.187Z",
+      "lastSuccessAt": "2026-12-20T14:46:28.187Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 19,
       "latestObservedPost": {
@@ -47,17 +47,17 @@
     "gdb": {
       "username": "gdb",
       "userId": "162124540",
-      "sinceId": "2134439210824421458",
-      "lastCheckedAt": "2026-12-20T08:27:37.965Z",
-      "lastSuccessAt": "2026-12-20T08:27:37.965Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 26,
+      "sinceId": "2134599510777364765",
+      "lastCheckedAt": "2026-12-20T14:46:31.597Z",
+      "lastSuccessAt": "2026-12-20T14:46:31.597Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 27,
       "latestObservedPost": {
-        "id": "2134439210824421458",
-        "canonicalId": "2134439210824421458",
-        "text": "Astra for determining the optimal coffee cup for your walk to your desk:",
-        "createdAt": "2026-12-20T00:02:18.000Z",
-        "url": "https://x.com/gdb/status/2134439210824421458",
+        "id": "2134599510777364765",
+        "canonicalId": "2134599510777364765",
+        "text": "♥️",
+        "createdAt": "2026-12-20T10:39:16.000Z",
+        "url": "https://x.com/gdb/status/2134599510777364765",
         "media": []
       }
     },
@@ -65,8 +65,8 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2134053666172940345",
-      "lastCheckedAt": "2026-12-20T08:27:38.615Z",
-      "lastSuccessAt": "2026-12-20T08:27:38.615Z",
+      "lastCheckedAt": "2026-12-20T14:46:32.687Z",
+      "lastSuccessAt": "2026-12-20T14:46:32.687Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 21,
       "latestObservedPost": {
@@ -82,8 +82,8 @@
       "username": "_mohansolo",
       "userId": "1086145626633494528",
       "sinceId": "2134415924572618754",
-      "lastCheckedAt": "2026-12-20T08:27:39.241Z",
-      "lastSuccessAt": "2026-12-20T08:27:39.241Z",
+      "lastCheckedAt": "2026-12-20T14:46:34.273Z",
+      "lastSuccessAt": "2026-12-20T14:46:34.273Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 29,
       "latestObservedPost": {
@@ -269,7 +269,8 @@
     "2134458442261926340": "a9dad3e08f55ff1445f27d87a1e463432a12e9264e33aadb21cdfae300c3f821",
     "2134459705598894566": "fe764b097165c935c117cae32cec46fff9b1238b18ede93f17cc1047977f24a5",
     "2134461318984094151": "b4525b3c33dd7d8e4a57d9d855be98c9317b165ebefc4be2f50026e81394ff51",
-    "2134439210824421458": "9bdaf0df1662d5ed42e61dab1bd9094a3c41943a3301e0ae3a11800bab54ea9a"
+    "2134439210824421458": "9bdaf0df1662d5ed42e61dab1bd9094a3c41943a3301e0ae3a11800bab54ea9a",
+    "2134599510777364765": "1d7ca50b18f286d7c5aa0391b02034867d268911f4f8c56ef4b47d143f0b3ea3"
   },
   "eventParserVersion": 5
 }

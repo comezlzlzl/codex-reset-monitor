@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T08:27:39.244Z",
+  "updatedAt": "2026-12-20T14:46:34.275Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-20T08:27:39.241Z",
-    "lastSuccessAt": "2026-12-20T08:27:39.241Z",
+    "lastCheckedAt": "2026-12-20T14:46:34.273Z",
+    "lastSuccessAt": "2026-12-20T14:46:34.273Z",
     "lastRunStatus": "checked-5-accounts"
   },
   "latestObservedPost": {
-    "id": "2134461318984094151",
-    "text": "@danintheory Millennials FTW\n\nMassive generation, classy and complex",
-    "url": "https://x.com/sama/status/2134461318984094151",
-    "postCreatedAt": "2026-12-20T01:30:09.000Z"
+    "id": "2134599510777364765",
+    "text": "♥️",
+    "url": "https://x.com/gdb/status/2134599510777364765",
+    "postCreatedAt": "2026-12-20T10:39:16.000Z"
   },
   "latest": {
     "reset": {
