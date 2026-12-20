@@ -14,8 +14,8 @@
       "username": "thsottiaux",
       "userId": "1953337039510003712",
       "sinceId": "2134458442261926340",
-      "lastCheckedAt": "2026-12-20T14:46:26.478Z",
-      "lastSuccessAt": "2026-12-20T14:46:26.478Z",
+      "lastCheckedAt": "2026-12-20T18:55:49.415Z",
+      "lastSuccessAt": "2026-12-20T18:55:49.415Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 47,
       "latestObservedPost": {
@@ -30,34 +30,34 @@
     "sama": {
       "username": "sama",
       "userId": "1605",
-      "sinceId": "2134461318984094151",
-      "lastCheckedAt": "2026-12-20T14:46:28.187Z",
-      "lastSuccessAt": "2026-12-20T14:46:28.187Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 19,
+      "sinceId": "2134669383285055912",
+      "lastCheckedAt": "2026-12-20T18:55:51.271Z",
+      "lastSuccessAt": "2026-12-20T18:55:51.271Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 20,
       "latestObservedPost": {
-        "id": "2134461318984094151",
-        "canonicalId": "2134461318984094151",
-        "text": "@danintheory Millennials FTW\n\nMassive generation, classy and complex",
-        "createdAt": "2026-12-20T01:30:09.000Z",
-        "url": "https://x.com/sama/status/2134461318984094151",
+        "id": "2134669383285055912",
+        "canonicalId": "2134669383285055912",
+        "text": "@Deniz_Genlik i don't think i could do a very good job of that",
+        "createdAt": "2026-12-20T15:16:55.000Z",
+        "url": "https://x.com/sama/status/2134669383285055912",
         "media": []
       }
     },
     "gdb": {
       "username": "gdb",
       "userId": "162124540",
-      "sinceId": "2134599510777364765",
-      "lastCheckedAt": "2026-12-20T14:46:31.597Z",
-      "lastSuccessAt": "2026-12-20T14:46:31.597Z",
+      "sinceId": "2134700180142424413",
+      "lastCheckedAt": "2026-12-20T18:55:52.748Z",
+      "lastSuccessAt": "2026-12-20T18:55:52.748Z",
       "lastRunStatus": "checked-1-posts",
-      "postsScanned": 27,
+      "postsScanned": 28,
       "latestObservedPost": {
-        "id": "2134599510777364765",
-        "canonicalId": "2134599510777364765",
+        "id": "2134700180142424413",
+        "canonicalId": "2134700180142424413",
         "text": "♥️",
-        "createdAt": "2026-12-20T10:39:16.000Z",
-        "url": "https://x.com/gdb/status/2134599510777364765",
+        "createdAt": "2026-12-20T17:19:18.000Z",
+        "url": "https://x.com/gdb/status/2134700180142424413",
         "media": []
       }
     },
@@ -65,8 +65,8 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2134053666172940345",
-      "lastCheckedAt": "2026-12-20T14:46:32.687Z",
-      "lastSuccessAt": "2026-12-20T14:46:32.687Z",
+      "lastCheckedAt": "2026-12-20T18:55:53.402Z",
+      "lastSuccessAt": "2026-12-20T18:55:53.402Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 21,
       "latestObservedPost": {
@@ -81,17 +81,17 @@
     "_mohansolo": {
       "username": "_mohansolo",
       "userId": "1086145626633494528",
-      "sinceId": "2134415924572618754",
-      "lastCheckedAt": "2026-12-20T14:46:34.273Z",
-      "lastSuccessAt": "2026-12-20T14:46:34.273Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 29,
+      "sinceId": "2134695270940323961",
+      "lastCheckedAt": "2026-12-20T18:55:55.036Z",
+      "lastSuccessAt": "2026-12-20T18:55:55.036Z",
+      "lastRunStatus": "checked-3-posts",
+      "postsScanned": 32,
       "latestObservedPost": {
-        "id": "2134415924572618754",
-        "canonicalId": "2134415924572618754",
-        "text": "@ammaar ❤️",
-        "createdAt": "2026-12-19T22:29:46.000Z",
-        "url": "https://x.com/_mohansolo/status/2134415924572618754",
+        "id": "2134695270940323961",
+        "canonicalId": "2134695270940323961",
+        "text": "@morganlinton Coming very soon (tm)",
+        "createdAt": "2026-12-20T16:59:47.000Z",
+        "url": "https://x.com/_mohansolo/status/2134695270940323961",
         "media": []
       }
     }
@@ -270,7 +270,12 @@
     "2134459705598894566": "fe764b097165c935c117cae32cec46fff9b1238b18ede93f17cc1047977f24a5",
     "2134461318984094151": "b4525b3c33dd7d8e4a57d9d855be98c9317b165ebefc4be2f50026e81394ff51",
     "2134439210824421458": "9bdaf0df1662d5ed42e61dab1bd9094a3c41943a3301e0ae3a11800bab54ea9a",
-    "2134599510777364765": "1d7ca50b18f286d7c5aa0391b02034867d268911f4f8c56ef4b47d143f0b3ea3"
+    "2134599510777364765": "1d7ca50b18f286d7c5aa0391b02034867d268911f4f8c56ef4b47d143f0b3ea3",
+    "2134669383285055912": "fe30213b3ed1e71ab7eb1806b9f2fe89964f2ddea11a3b5e9d49044abfee86f6",
+    "2134700180142424413": "e9b4ef31a8336b082bc575d68765d254e2acac7abb58bbd8ac04b0ca4d2336ac",
+    "2134685882342904046": "d6984fa422e2df69b8a666e49bf03e22ba90d3f8893314620a31bf7a82fe8b96",
+    "2134686491343569189": "5175e75b9ca9cedd1b3baf7e92674290b99202451643a9aebea9de57d517dd20",
+    "2134695270940323961": "86dddb3ebee84ee785d72abd81f63b4008950832e3984378b8c9c345ee25ddbe"
   },
   "eventParserVersion": 5
 }
