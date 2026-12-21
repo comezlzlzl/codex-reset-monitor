@@ -13,17 +13,17 @@
     "thsottiaux": {
       "username": "thsottiaux",
       "userId": "1953337039510003712",
-      "sinceId": "2134922280706945312",
-      "lastCheckedAt": "2026-12-21T17:10:40.418Z",
-      "lastSuccessAt": "2026-12-21T17:10:40.418Z",
-      "lastRunStatus": "checked-2-posts",
-      "postsScanned": 49,
+      "sinceId": "2135116346262430156",
+      "lastCheckedAt": "2026-12-21T23:36:24.101Z",
+      "lastSuccessAt": "2026-12-21T23:36:24.101Z",
+      "lastRunStatus": "checked-3-posts",
+      "postsScanned": 52,
       "latestObservedPost": {
-        "id": "2134922280706945312",
-        "canonicalId": "2134922280706945312",
-        "text": "@Justrandomsfuff No. But we did become really really good at infrastructure and optimization our compute fleet. Model reasoning efforts or capabilities are not changed post-launch.",
-        "createdAt": "2026-12-21T08:01:51.000Z",
-        "url": "https://x.com/thsottiaux/status/2134922280706945312",
+        "id": "2135116346262430156",
+        "canonicalId": "2135116346262430156",
+        "text": "Big day for cyber defenders. We're bringing new frontier capabilities to Daybreak Blue &amp; Red.",
+        "createdAt": "2026-12-21T20:53:00.000Z",
+        "url": "https://x.com/thsottiaux/status/2135116346262430156",
         "media": []
       }
     },
@@ -31,9 +31,9 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2135018874408239401",
-      "lastCheckedAt": "2026-12-21T17:10:43.269Z",
-      "lastSuccessAt": "2026-12-21T17:10:43.269Z",
-      "lastRunStatus": "checked-1-posts",
+      "lastCheckedAt": "2026-12-21T23:36:25.693Z",
+      "lastSuccessAt": "2026-12-21T23:36:25.693Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 22,
       "latestObservedPost": {
         "id": "2135018874408239401",
@@ -47,51 +47,67 @@
     "gdb": {
       "username": "gdb",
       "userId": "162124540",
-      "sinceId": "2135039666764259504",
-      "lastCheckedAt": "2026-12-21T17:10:46.288Z",
-      "lastSuccessAt": "2026-12-21T17:10:46.288Z",
-      "lastRunStatus": "checked-2-posts",
-      "postsScanned": 33,
+      "sinceId": "2135121554786975876",
+      "lastCheckedAt": "2026-12-21T23:36:28.883Z",
+      "lastSuccessAt": "2026-12-21T23:36:28.883Z",
+      "lastRunStatus": "checked-3-posts",
+      "postsScanned": 36,
       "latestObservedPost": {
-        "id": "2135039666764259504",
-        "canonicalId": "2135039666764259504",
-        "text": "GPT-Ada and other internal models represent a leap in AI capability.\n\nAI is unlocking scientific discovery and new kinds of invention. We want to work with companies and researchers across diverse industries to explore the possibilities and solve their most important problems.\n\nWe will use what we learn from this program to advance the models we make available to everyone as quickly and safely as we can.",
-        "createdAt": "2026-12-21T15:48:18.000Z",
-        "url": "https://x.com/gdb/status/2135039666764259504",
-        "media": []
+        "id": "2135121554786975876",
+        "canonicalId": "2135121554786975876",
+        "text": "we're working to create the best cyber models for not just finding bugs but for fixing them too.\n\ngpt-6.2 cyber (available in daybreak red) sets a new state-of-the-art for bug finding, including being a step function better at binary analysis (critical for analyzing and securing physical world devices).\n\nwe're also bringing new models to daybreak blue, including gpt-6 astra.",
+        "createdAt": "2026-12-21T21:13:41.000Z",
+        "url": "https://x.com/gdb/status/2135121554786975876",
+        "media": [
+          {
+            "mediaKey": "2135120558069288960",
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2135120558069288960/vid/avc1/3840x2160/-OX7DNlexu0i7CUD.mp4?tag=29",
+            "previewImageUrl": "https://pbs.twimg.com/amplify_video_thumb/2135120558069288960/img/kWWbSGMXTtz9EVHW.jpg",
+            "altText": null
+          }
+        ]
       }
     },
     "openai": {
       "username": "OpenAI",
       "userId": "4398626122",
-      "sinceId": "2135014464370151864",
-      "lastCheckedAt": "2026-12-21T17:10:49.355Z",
-      "lastSuccessAt": "2026-12-21T17:10:49.355Z",
+      "sinceId": "2135114767421653372",
+      "lastCheckedAt": "2026-12-21T23:36:32.020Z",
+      "lastSuccessAt": "2026-12-21T23:36:32.020Z",
       "lastRunStatus": "checked-3-posts",
-      "postsScanned": 24,
+      "postsScanned": 27,
       "latestObservedPost": {
-        "id": "2135014464370151864",
-        "canonicalId": "2135014464370151864",
-        "text": "Access to OpenAI Voyager will depend on the problems organizations are looking to solve and the capabilities they need. We plan to expand access and bring some of these capabilities to our broadly available models over time.\n\nIf your organization has a longstanding challenge or an idea that’s been out of reach, get in touch.\nhttps://t.co/mH87J52TXp",
-        "createdAt": "2026-12-21T14:08:09.000Z",
-        "url": "https://x.com/OpenAI/status/2135014464370151864",
-        "media": []
+        "id": "2135114767421653372",
+        "canonicalId": "2135114767421653372",
+        "text": "Scan → Patch → Test → Ship\n\nAttackers can analyze a firmware update the moment it goes live. Security teams can use GPT-6.2 Cyber through Daybreak Red and other models through Daybreak Blue to stay ahead of potential vulnerabilities before they’re released. https://t.co/FuM3QFwJVw",
+        "createdAt": "2026-12-21T20:46:43.000Z",
+        "url": "https://x.com/OpenAI/status/2135114767421653372",
+        "media": [
+          {
+            "mediaKey": "2135114646021644288",
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2135114646021644288/vid/avc1/3840x2160/LmGfUVJOpDPefy59.mp4?tag=29",
+            "previewImageUrl": "https://pbs.twimg.com/amplify_video_thumb/2135114646021644288/img/YVTzw-sAhbBBCp-E.jpg",
+            "altText": null
+          }
+        ]
       }
     },
     "_mohansolo": {
       "username": "_mohansolo",
       "userId": "1086145626633494528",
-      "sinceId": "2134799411309912151",
-      "lastCheckedAt": "2026-12-21T17:10:51.447Z",
-      "lastSuccessAt": "2026-12-21T17:10:51.447Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 34,
+      "sinceId": "2135102560851611763",
+      "lastCheckedAt": "2026-12-21T23:36:32.177Z",
+      "lastSuccessAt": "2026-12-21T23:36:32.177Z",
+      "lastRunStatus": "checked-12-posts",
+      "postsScanned": 46,
       "latestObservedPost": {
-        "id": "2134799411309912151",
-        "canonicalId": "2134799411309912151",
-        "text": "@clmt Gemini Decision 2 has so many cool uses, nicely done!",
-        "createdAt": "2026-12-20T23:53:36.000Z",
-        "url": "https://x.com/_mohansolo/status/2134799411309912151",
+        "id": "2135102560851611763",
+        "canonicalId": "2135102560851611763",
+        "text": "@ssamat 🤝",
+        "createdAt": "2026-12-21T19:58:13.000Z",
+        "url": "https://x.com/_mohansolo/status/2135102560851611763",
         "media": []
       }
     }
@@ -289,7 +305,28 @@
     "2135039666764259504": "faab81c6fbb892575fc35f3155a2e1ce042116bfb20debb6bf1f9f16165663df",
     "2135014448427565210": "386f36fd40fc0c940dba1d28c74d043705ee3a3b9f24156418c76dd15bd8f5df",
     "2135014462595944703": "bf9c43debe3c8889035403b88811d18f7facbb300763ee42301481e60ce5e174",
-    "2135014464370151864": "d86635ca2ba4b1594cd3208d978c9048085024d2b0b9e8034e0a12dbceacec7d"
+    "2135014464370151864": "d86635ca2ba4b1594cd3208d978c9048085024d2b0b9e8034e0a12dbceacec7d",
+    "2135089029066699053": "ff2c3c45cfc16268eeb96fde87069b9ddf061f015ed58563fa6d00543f520378",
+    "2135089206490013913": "2d40a358b59dbddd0b84c5c001a0598bb08ff767ef4c1b3494d30a37dc5c86db",
+    "2135116346262430156": "453f576a2d71ea6637b667023031e60da3d8c75ed35d234e4116d491467b35b0",
+    "2135078885977133080": "929f0c0fa884eb825d76230ed0da5a98221c72310b55897efdc8734f6104b4f3",
+    "2135084753930068110": "a838e3dc54c806eb20e0a8c10689a1cf50821caaed7d7eb75af32cd67c94746d",
+    "2135121554786975876": "58706392ab6b506ae529e32d4412687c38506fe85c4a8a81d615c843804b6cc4",
+    "2135114759423078503": "02899a09ec81dbe4cde789c35755312e6fa30fbf5d2dec6c23a3d7be163a2945",
+    "2135114765362180551": "e41d4d3c1929d7d35219bb80dfeb362185d238b2683733bc211ed90fbb55e1e0",
+    "2135114767421653372": "6ea5f7e34407784251821465c22712905192f7a80f47966ac6ab5c923a3f9800",
+    "2135062655173902685": "895a852fff4fd8f999f2fc06e65c8fedf59439ae34097ff960b574a750634ec4",
+    "2135072489416048738": "6e3f7ffbbc29472c753d796192d8d8d47c0a992cfaf242c1b0d90e101ac12dc8",
+    "2135072491613610149": "e5d2bb79cbe6269961e0545dd27ef4d9b2a1fcea0ece18a3145705086aa9c2d8",
+    "2135073561186349225": "1a2be73df3022886c7965451fe913862bb462c2aa39f1c88a9de263f022a811b",
+    "2135073692346356027": "9a68b2a3ae751081bf073cd703da1e6af8dfdfd4c9491a2a4d2eb7dd00a4e880",
+    "2135076174254793018": "d79f5f250fe02130f72bf184d692d2039f6bcbcc9a509215c4c9a15bceca3b76",
+    "2135080756661653598": "24120f54f9a25f17291a9ddf3e15e568e1a809c54d582dca185b29a697d43048",
+    "2135080877390541235": "149511b92e4216b2a00cfb9e9b71c989fcffbc3aef5a15debdbd4bf6caac374d",
+    "2135081858430087198": "cc131cf95f024e2c029563a83adcbae5cf00513f2fa04aa7e6849d326d3cc676",
+    "2135082699782053989": "f4c8a0d5e5f628d25e190a89a1e07df016da9876ef982702e53783a069a0a991",
+    "2135084928614236440": "e6667c651a3796867c513be46f07d4fe35b2ebc213a9be556b95b259c3524a25",
+    "2135102560851611763": "5819b533fc35d2ab21e687a01f0eeb7c9c61119fe24aec06e2236961ebb02a51"
   },
   "eventParserVersion": 5
 }
