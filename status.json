@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T07:31:12.493Z",
+  "updatedAt": "2026-12-21T17:10:51.450Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-21T07:31:12.490Z",
-    "lastSuccessAt": "2026-12-21T07:31:12.490Z",
+    "lastCheckedAt": "2026-12-21T17:10:51.447Z",
+    "lastSuccessAt": "2026-12-21T17:10:51.447Z",
     "lastRunStatus": "checked-5-accounts"
   },
   "latestObservedPost": {
-    "id": "2134914460645228552",
-    "text": "skydive for cleaning up your desktop:",
-    "url": "https://x.com/gdb/status/2134914460645228552",
-    "postCreatedAt": "2026-12-21T07:30:46.000Z"
+    "id": "2135039666764259504",
+    "text": "GPT-Ada and other internal models represent a leap in AI capability.\n\nAI is unlocking scientific discovery and new kinds of invention. We want to work with companies and researchers across diverse industries to explore the possibilities and solve their most important problems.\n\nWe will use what we learn from this program to advance the models we make available to everyone as quickly and safely as we can.",
+    "url": "https://x.com/gdb/status/2135039666764259504",
+    "postCreatedAt": "2026-12-21T15:48:18.000Z"
   },
   "latest": {
     "reset": {
