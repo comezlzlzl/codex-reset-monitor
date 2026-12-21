@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T22:13:14.355Z",
+  "updatedAt": "2026-12-21T01:20:26.589Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-20T22:13:14.351Z",
-    "lastSuccessAt": "2026-12-20T22:13:14.351Z",
+    "lastCheckedAt": "2026-12-21T01:20:26.455Z",
+    "lastSuccessAt": "2026-12-21T01:20:26.455Z",
     "lastRunStatus": "checked-5-accounts"
   },
   "latestObservedPost": {
-    "id": "2134750179567833376",
-    "text": "@demishassabis @MagnusCarlsen @GMHikaru @AAMortazavi Who won the night 😀",
-    "url": "https://x.com/_mohansolo/status/2134750179567833376",
-    "postCreatedAt": "2026-12-20T20:37:59.000Z"
+    "id": "2134799411309912151",
+    "text": "@clmt Gemini Decision 2 has so many cool uses, nicely done!",
+    "url": "https://x.com/_mohansolo/status/2134799411309912151",
+    "postCreatedAt": "2026-12-20T23:53:36.000Z"
   },
   "latest": {
     "reset": {

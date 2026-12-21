@@ -14,8 +14,8 @@
       "username": "thsottiaux",
       "userId": "1953337039510003712",
       "sinceId": "2134458442261926340",
-      "lastCheckedAt": "2026-12-20T22:13:11.079Z",
-      "lastSuccessAt": "2026-12-20T22:13:11.079Z",
+      "lastCheckedAt": "2026-12-21T01:20:20.291Z",
+      "lastSuccessAt": "2026-12-21T01:20:20.291Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 47,
       "latestObservedPost": {
@@ -31,8 +31,8 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2134669383285055912",
-      "lastCheckedAt": "2026-12-20T22:13:11.987Z",
-      "lastSuccessAt": "2026-12-20T22:13:11.987Z",
+      "lastCheckedAt": "2026-12-21T01:20:21.434Z",
+      "lastSuccessAt": "2026-12-21T01:20:21.434Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 20,
       "latestObservedPost": {
@@ -48,8 +48,8 @@
       "username": "gdb",
       "userId": "162124540",
       "sinceId": "2134700180142424413",
-      "lastCheckedAt": "2026-12-20T22:13:12.626Z",
-      "lastSuccessAt": "2026-12-20T22:13:12.626Z",
+      "lastCheckedAt": "2026-12-21T01:20:22.809Z",
+      "lastSuccessAt": "2026-12-21T01:20:22.809Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 28,
       "latestObservedPost": {
@@ -65,8 +65,8 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2134053666172940345",
-      "lastCheckedAt": "2026-12-20T22:13:13.316Z",
-      "lastSuccessAt": "2026-12-20T22:13:13.316Z",
+      "lastCheckedAt": "2026-12-21T01:20:23.748Z",
+      "lastSuccessAt": "2026-12-21T01:20:23.748Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 21,
       "latestObservedPost": {
@@ -81,17 +81,17 @@
     "_mohansolo": {
       "username": "_mohansolo",
       "userId": "1086145626633494528",
-      "sinceId": "2134750179567833376",
-      "lastCheckedAt": "2026-12-20T22:13:14.351Z",
-      "lastSuccessAt": "2026-12-20T22:13:14.351Z",
+      "sinceId": "2134799411309912151",
+      "lastCheckedAt": "2026-12-21T01:20:26.455Z",
+      "lastSuccessAt": "2026-12-21T01:20:26.455Z",
       "lastRunStatus": "checked-1-posts",
-      "postsScanned": 33,
+      "postsScanned": 34,
       "latestObservedPost": {
-        "id": "2134750179567833376",
-        "canonicalId": "2134750179567833376",
-        "text": "@demishassabis @MagnusCarlsen @GMHikaru @AAMortazavi Who won the night 😀",
-        "createdAt": "2026-12-20T20:37:59.000Z",
-        "url": "https://x.com/_mohansolo/status/2134750179567833376",
+        "id": "2134799411309912151",
+        "canonicalId": "2134799411309912151",
+        "text": "@clmt Gemini Decision 2 has so many cool uses, nicely done!",
+        "createdAt": "2026-12-20T23:53:36.000Z",
+        "url": "https://x.com/_mohansolo/status/2134799411309912151",
         "media": []
       }
     }
@@ -276,7 +276,8 @@
     "2134685882342904046": "d6984fa422e2df69b8a666e49bf03e22ba90d3f8893314620a31bf7a82fe8b96",
     "2134686491343569189": "5175e75b9ca9cedd1b3baf7e92674290b99202451643a9aebea9de57d517dd20",
     "2134695270940323961": "86dddb3ebee84ee785d72abd81f63b4008950832e3984378b8c9c345ee25ddbe",
-    "2134750179567833376": "2aa703169619ae04626c5c71dc3b5730e61645408e364c5a8e59c3d4e9ae8ba8"
+    "2134750179567833376": "2aa703169619ae04626c5c71dc3b5730e61645408e364c5a8e59c3d4e9ae8ba8",
+    "2134799411309912151": "c83371af2390a8211ae1da2f6c9d1b55f24ac6f1243db38168b3c194548dcabd"
   },
   "eventParserVersion": 5
 }
