@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T04:13:27.758Z",
+  "updatedAt": "2026-12-22T11:45:29.383Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-22T04:13:25.005Z",
-    "lastSuccessAt": "2026-12-22T04:13:25.005Z",
-    "lastRunStatus": "degraded-1-of-5-accounts"
+    "lastCheckedAt": "2026-12-22T11:45:29.381Z",
+    "lastSuccessAt": "2026-12-22T11:45:29.381Z",
+    "lastRunStatus": "checked-5-accounts"
   },
   "latestObservedPost": {
-    "id": "2135164718453260372",
-    "text": "ai empowers you",
-    "url": "https://x.com/gdb/status/2135164718453260372",
-    "postCreatedAt": "2026-12-22T00:05:12.000Z"
+    "id": "2135277548028547262",
+    "text": "the tokens must flow",
+    "url": "https://x.com/gdb/status/2135277548028547262",
+    "postCreatedAt": "2026-12-22T07:33:33.000Z"
   },
   "latest": {
     "reset": {
