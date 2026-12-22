@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T18:20:53.662Z",
+  "updatedAt": "2026-12-22T23:24:53.758Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-22T18:20:53.657Z",
-    "lastSuccessAt": "2026-12-22T18:20:53.657Z",
+    "lastCheckedAt": "2026-12-22T23:24:53.734Z",
+    "lastSuccessAt": "2026-12-22T23:24:53.734Z",
     "lastRunStatus": "checked-5-accounts"
   },
   "latestObservedPost": {
-    "id": "2135277548028547262",
-    "text": "the tokens must flow",
-    "url": "https://x.com/gdb/status/2135277548028547262",
-    "postCreatedAt": "2026-12-22T07:33:33.000Z"
+    "id": "2135514667338334524",
+    "text": "@adhidesign @vibe__coder This is all great, been a pleasure to work together!",
+    "url": "https://x.com/_mohansolo/status/2135514667338334524",
+    "postCreatedAt": "2026-12-22T23:15:47.000Z"
   },
   "latest": {
     "reset": {

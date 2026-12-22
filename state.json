@@ -13,17 +13,17 @@
     "thsottiaux": {
       "username": "thsottiaux",
       "userId": "1953337039510003712",
-      "sinceId": "2135269557887451298",
-      "lastCheckedAt": "2026-12-22T18:20:48.320Z",
-      "lastSuccessAt": "2026-12-22T18:20:48.320Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 66,
+      "sinceId": "2135459661264621631",
+      "lastCheckedAt": "2026-12-22T23:24:47.491Z",
+      "lastSuccessAt": "2026-12-22T23:24:47.491Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 67,
       "latestObservedPost": {
-        "id": "2135269557887451298",
-        "canonicalId": "2135269557887451298",
-        "text": "@niodev_ Just you, you're special",
-        "createdAt": "2026-12-22T07:01:48.000Z",
-        "url": "https://x.com/thsottiaux/status/2135269557887451298",
+        "id": "2135459661264621631",
+        "canonicalId": "2135459661264621631",
+        "text": "@TimJayas You're special too",
+        "createdAt": "2026-12-22T19:37:12.000Z",
+        "url": "https://x.com/thsottiaux/status/2135459661264621631",
         "media": []
       }
     },
@@ -31,8 +31,8 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2135179055028662577",
-      "lastCheckedAt": "2026-12-22T18:20:49.486Z",
-      "lastSuccessAt": "2026-12-22T18:20:49.486Z",
+      "lastCheckedAt": "2026-12-22T23:24:48.426Z",
+      "lastSuccessAt": "2026-12-22T23:24:48.426Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 23,
       "latestObservedPost": {
@@ -47,40 +47,40 @@
     "gdb": {
       "username": "gdb",
       "userId": "162124540",
-      "sinceId": "2135277548028547262",
-      "lastCheckedAt": "2026-12-22T18:20:51.158Z",
-      "lastSuccessAt": "2026-12-22T18:20:51.158Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 38,
+      "sinceId": "2135442804109418978",
+      "lastCheckedAt": "2026-12-22T23:24:50.400Z",
+      "lastSuccessAt": "2026-12-22T23:24:50.400Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 39,
       "latestObservedPost": {
-        "id": "2135277548028547262",
-        "canonicalId": "2135277548028547262",
-        "text": "the tokens must flow",
-        "createdAt": "2026-12-22T07:33:33.000Z",
-        "url": "https://x.com/gdb/status/2135277548028547262",
+        "id": "2135442804109418978",
+        "canonicalId": "2135442804109418978",
+        "text": "gpt-6.2 cyber is very strong:",
+        "createdAt": "2026-12-22T18:30:13.000Z",
+        "url": "https://x.com/gdb/status/2135442804109418978",
         "media": []
       }
     },
     "openai": {
       "username": "OpenAI",
       "userId": "4398626122",
-      "sinceId": "2135114767421653372",
-      "lastCheckedAt": "2026-12-22T18:20:52.773Z",
-      "lastSuccessAt": "2026-12-22T18:20:52.773Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 27,
+      "sinceId": "2135496525019255147",
+      "lastCheckedAt": "2026-12-22T23:24:51.983Z",
+      "lastSuccessAt": "2026-12-22T23:24:51.983Z",
+      "lastRunStatus": "checked-7-posts",
+      "postsScanned": 34,
       "latestObservedPost": {
-        "id": "2135114767421653372",
-        "canonicalId": "2135114767421653372",
-        "text": "Scan → Patch → Test → Ship\n\nAttackers can analyze a firmware update the moment it goes live. Security teams can use GPT-6.2 Cyber through Daybreak Red and other models through Daybreak Blue to stay ahead of potential vulnerabilities before they’re released. https://t.co/FuM3QFwJVw",
-        "createdAt": "2026-12-21T20:46:43.000Z",
-        "url": "https://x.com/OpenAI/status/2135114767421653372",
+        "id": "2135496525019255147",
+        "canonicalId": "2135496525019255147",
+        "text": "How would a ferret jump in a spacesuit? How would bubbles swim?\n\nWe used GPT-Ada to turn concept art into 3D characters and fine-tune how they move.\n\nWe’re opening the first round of OpenAI Voyager, our early access program, to studios to register their interest: https://t.co/WocPMlEQZe",
+        "createdAt": "2026-12-22T22:03:41.000Z",
+        "url": "https://x.com/OpenAI/status/2135496525019255147",
         "media": [
           {
-            "mediaKey": "2135114646021644288",
+            "mediaKey": "2135496494019190784",
             "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2135114646021644288/vid/avc1/3840x2160/LmGfUVJOpDPefy59.mp4?tag=29",
-            "previewImageUrl": "https://pbs.twimg.com/amplify_video_thumb/2135114646021644288/img/YVTzw-sAhbBBCp-E.jpg",
+            "url": "https://video.twimg.com/amplify_video/2135496494019190784/vid/avc1/1600x900/LMw6rcodDJniEko8.mp4?tag=29",
+            "previewImageUrl": "https://pbs.twimg.com/amplify_video_thumb/2135496494019190784/img/mXVawsxUMNO5fWzB.jpg",
             "altText": null
           }
         ]
@@ -89,17 +89,17 @@
     "_mohansolo": {
       "username": "_mohansolo",
       "userId": "1086145626633494528",
-      "sinceId": "2135232993027616982",
-      "lastCheckedAt": "2026-12-22T18:20:53.657Z",
-      "lastSuccessAt": "2026-12-22T18:20:53.657Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 48,
+      "sinceId": "2135514667338334524",
+      "lastCheckedAt": "2026-12-22T23:24:53.734Z",
+      "lastSuccessAt": "2026-12-22T23:24:53.734Z",
+      "lastRunStatus": "checked-2-posts",
+      "postsScanned": 50,
       "latestObservedPost": {
-        "id": "2135232993027616982",
-        "canonicalId": "2135232993027616982",
-        "text": "@MateGelei @antigravity There is a real regulatory review we are going through with these groups. This isn’t the case for other countries but we’re trying to move quickly, very sorry.",
-        "createdAt": "2026-12-22T04:36:30.000Z",
-        "url": "https://x.com/_mohansolo/status/2135232993027616982",
+        "id": "2135514667338334524",
+        "canonicalId": "2135514667338334524",
+        "text": "@adhidesign @vibe__coder This is all great, been a pleasure to work together!",
+        "createdAt": "2026-12-22T23:15:47.000Z",
+        "url": "https://x.com/_mohansolo/status/2135514667338334524",
         "media": []
       }
     }
@@ -337,7 +337,18 @@
     "2135179055028662577": "d0af6505fb3da4d189d870d7d144de813acc93d8f44be4f8b69eda50229546e7",
     "2135277548028547262": "d91c178a39c7f70f48ef5810be3d704c06b88d8956a1df32b96b96019b063f80",
     "2135208096079511763": "013bd0bb672e16069b51cf7458440cec1ce0d1a0bb5dce3d538b53127611c64f",
-    "2135232993027616982": "72f0934e54f830cc467ca74ad001986ae28418f7853c004c0004419f88005842"
+    "2135232993027616982": "72f0934e54f830cc467ca74ad001986ae28418f7853c004c0004419f88005842",
+    "2135459661264621631": "bd269e0c738d527e5ca7e910cdfa805318375078b4918b153cd6c47aa20d8333",
+    "2135442804109418978": "d9832a83134f858cfb0a4d10dbdc2c9d4ec9c426309be09ff2b68f9ff7841286",
+    "2135455971493441626": "84ace39deda60da8b4376c3273e10a7b8c4d0162ed75dec850b3136153d42578",
+    "2135466129850249397": "7e74f9303b6d17a0c3a014f7162949681622365165a1cb82053580807bb8b941",
+    "2135466171248025862": "916a3e67c4a728051f03374731da6cf2e4d320ff8667776fef9a12a13695baa0",
+    "2135466216458469736": "7f64757bdc6eff7081303f16e190daf9c839f2e43f30bf0ad7175c4abc32fd76",
+    "2135495906405532006": "a0f1f0e5588608ec8a813819a320af7721d65bf1f7bf0aafc91676d25d07b9fe",
+    "2135496491523535063": "d180b2452a0b1c859e67af5284608ddc7a6b7fe98769d2df33f8e9f978e88540",
+    "2135496525019255147": "798f829b1ef856cf0ba39a5cf7fc5972a6126959a82bdfdf52a38da96e2532b9",
+    "2135482225705570479": "a2fa69f8f3d0ee52ac76450e3080623b90a9813daa49ff6000d0fc27fbf7760b",
+    "2135514667338334524": "22745a12c5a8349b3a9fe8190ad325db5e19ddd6e300eb8e3ac564ddee37e8d5"
   },
   "eventParserVersion": 5
 }
