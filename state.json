@@ -16,7 +16,7 @@
       "sinceId": "2135116346262430156",
       "lastCheckedAt": "2026-12-21T23:36:24.101Z",
       "lastSuccessAt": "2026-12-21T23:36:24.101Z",
-      "lastRunStatus": "checked-3-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 52,
       "latestObservedPost": {
         "id": "2135116346262430156",
@@ -33,7 +33,7 @@
       "sinceId": "2135018874408239401",
       "lastCheckedAt": "2026-12-21T23:36:25.693Z",
       "lastSuccessAt": "2026-12-21T23:36:25.693Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 22,
       "latestObservedPost": {
         "id": "2135018874408239401",
@@ -47,26 +47,18 @@
     "gdb": {
       "username": "gdb",
       "userId": "162124540",
-      "sinceId": "2135121554786975876",
-      "lastCheckedAt": "2026-12-21T23:36:28.883Z",
-      "lastSuccessAt": "2026-12-21T23:36:28.883Z",
-      "lastRunStatus": "checked-3-posts",
-      "postsScanned": 36,
+      "sinceId": "2135164718453260372",
+      "lastCheckedAt": "2026-12-22T04:13:25.005Z",
+      "lastSuccessAt": "2026-12-22T04:13:25.005Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 37,
       "latestObservedPost": {
-        "id": "2135121554786975876",
-        "canonicalId": "2135121554786975876",
-        "text": "we're working to create the best cyber models for not just finding bugs but for fixing them too.\n\ngpt-6.2 cyber (available in daybreak red) sets a new state-of-the-art for bug finding, including being a step function better at binary analysis (critical for analyzing and securing physical world devices).\n\nwe're also bringing new models to daybreak blue, including gpt-6 astra.",
-        "createdAt": "2026-12-21T21:13:41.000Z",
-        "url": "https://x.com/gdb/status/2135121554786975876",
-        "media": [
-          {
-            "mediaKey": "2135120558069288960",
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2135120558069288960/vid/avc1/3840x2160/-OX7DNlexu0i7CUD.mp4?tag=29",
-            "previewImageUrl": "https://pbs.twimg.com/amplify_video_thumb/2135120558069288960/img/kWWbSGMXTtz9EVHW.jpg",
-            "altText": null
-          }
-        ]
+        "id": "2135164718453260372",
+        "canonicalId": "2135164718453260372",
+        "text": "ai empowers you",
+        "createdAt": "2026-12-22T00:05:12.000Z",
+        "url": "https://x.com/gdb/status/2135164718453260372",
+        "media": []
       }
     },
     "openai": {
@@ -75,7 +67,7 @@
       "sinceId": "2135114767421653372",
       "lastCheckedAt": "2026-12-21T23:36:32.020Z",
       "lastSuccessAt": "2026-12-21T23:36:32.020Z",
-      "lastRunStatus": "checked-3-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 27,
       "latestObservedPost": {
         "id": "2135114767421653372",
@@ -100,7 +92,7 @@
       "sinceId": "2135102560851611763",
       "lastCheckedAt": "2026-12-21T23:36:32.177Z",
       "lastSuccessAt": "2026-12-21T23:36:32.177Z",
-      "lastRunStatus": "checked-12-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 46,
       "latestObservedPost": {
         "id": "2135102560851611763",
@@ -112,7 +104,7 @@
       }
     }
   },
-  "lastRunStatus": "checked-5-accounts",
+  "lastRunStatus": "degraded-1-of-5-accounts",
   "matches": [
     {
       "version": "74273e428b0163f6210a0c0769b7c29b3dcdef3f519d43a60615ed5d8990c6df",
@@ -326,7 +318,8 @@
     "2135081858430087198": "cc131cf95f024e2c029563a83adcbae5cf00513f2fa04aa7e6849d326d3cc676",
     "2135082699782053989": "f4c8a0d5e5f628d25e190a89a1e07df016da9876ef982702e53783a069a0a991",
     "2135084928614236440": "e6667c651a3796867c513be46f07d4fe35b2ebc213a9be556b95b259c3524a25",
-    "2135102560851611763": "5819b533fc35d2ab21e687a01f0eeb7c9c61119fe24aec06e2236961ebb02a51"
+    "2135102560851611763": "5819b533fc35d2ab21e687a01f0eeb7c9c61119fe24aec06e2236961ebb02a51",
+    "2135164718453260372": "28635c9ca4b85fae63634c30fcc578905018b3dfda75af107f453ed1dca8ee99"
   },
   "eventParserVersion": 5
 }
