@@ -16,7 +16,7 @@
       "sinceId": "2135615064686363040",
       "lastCheckedAt": "2026-12-23T10:50:49.153Z",
       "lastSuccessAt": "2026-12-23T10:50:49.153Z",
-      "lastRunStatus": "checked-4-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 71,
       "latestObservedPost": {
         "id": "2135615064686363040",
@@ -41,7 +41,7 @@
       "sinceId": "2135179055028662577",
       "lastCheckedAt": "2026-12-23T10:50:50.725Z",
       "lastSuccessAt": "2026-12-23T10:50:50.725Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 23,
       "latestObservedPost": {
         "id": "2135179055028662577",
@@ -56,9 +56,9 @@
       "username": "gdb",
       "userId": "162124540",
       "sinceId": "2135636807824126178",
-      "lastCheckedAt": "2026-12-23T10:50:52.640Z",
-      "lastSuccessAt": "2026-12-23T10:50:52.640Z",
-      "lastRunStatus": "checked-2-posts",
+      "lastCheckedAt": "2026-12-23T17:41:07.412Z",
+      "lastSuccessAt": "2026-12-23T17:41:07.412Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 42,
       "latestObservedPost": {
         "id": "2135636807824126178",
@@ -75,7 +75,7 @@
       "sinceId": "2135496525019255147",
       "lastCheckedAt": "2026-12-23T10:50:53.326Z",
       "lastSuccessAt": "2026-12-23T10:50:53.326Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 34,
       "latestObservedPost": {
         "id": "2135496525019255147",
@@ -100,7 +100,7 @@
       "sinceId": "2135514667338334524",
       "lastCheckedAt": "2026-12-23T10:50:53.978Z",
       "lastSuccessAt": "2026-12-23T10:50:53.978Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 50,
       "latestObservedPost": {
         "id": "2135514667338334524",
@@ -112,7 +112,7 @@
       }
     }
   },
-  "lastRunStatus": "checked-5-accounts",
+  "lastRunStatus": "degraded-1-of-5-accounts",
   "matches": [
     {
       "version": "74273e428b0163f6210a0c0769b7c29b3dcdef3f519d43a60615ed5d8990c6df",
