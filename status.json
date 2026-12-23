@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T03:32:24.706Z",
+  "updatedAt": "2026-12-23T10:50:53.980Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-23T03:32:24.703Z",
-    "lastSuccessAt": "2026-12-23T03:32:24.703Z",
+    "lastCheckedAt": "2026-12-23T10:50:53.978Z",
+    "lastSuccessAt": "2026-12-23T10:50:53.978Z",
     "lastRunStatus": "checked-5-accounts"
   },
   "latestObservedPost": {
-    "id": "2135517108444488034",
-    "text": "we've been investing in making GPT-6.3 Astra great for financial services applications, including financial reasoning, research, and judgment:",
-    "url": "https://x.com/gdb/status/2135517108444488034",
-    "postCreatedAt": "2026-12-22T23:25:29.000Z"
+    "id": "2135636807824126178",
+    "text": "how we've been building out our safety case process for every workload in our research environment:",
+    "url": "https://x.com/gdb/status/2135636807824126178",
+    "postCreatedAt": "2026-12-23T07:21:07.000Z"
   },
   "latest": {
     "reset": {

@@ -13,26 +13,34 @@
     "thsottiaux": {
       "username": "thsottiaux",
       "userId": "1953337039510003712",
-      "sinceId": "2135459661264621631",
-      "lastCheckedAt": "2026-12-23T03:32:20.405Z",
-      "lastSuccessAt": "2026-12-23T03:32:20.405Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 67,
+      "sinceId": "2135615064686363040",
+      "lastCheckedAt": "2026-12-23T10:50:49.153Z",
+      "lastSuccessAt": "2026-12-23T10:50:49.153Z",
+      "lastRunStatus": "checked-4-posts",
+      "postsScanned": 71,
       "latestObservedPost": {
-        "id": "2135459661264621631",
-        "canonicalId": "2135459661264621631",
-        "text": "@TimJayas You're special too",
-        "createdAt": "2026-12-22T19:37:12.000Z",
-        "url": "https://x.com/thsottiaux/status/2135459661264621631",
-        "media": []
+        "id": "2135615064686363040",
+        "canonicalId": "2135615064686363040",
+        "text": "@lucas_builds https://t.co/0EnggJ1HZH",
+        "createdAt": "2026-12-23T05:54:43.000Z",
+        "url": "https://x.com/thsottiaux/status/2135615064686363040",
+        "media": [
+          {
+            "mediaKey": "2135615019538903040",
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HaM6i5ia8AAwxxN.png?name=orig",
+            "previewImageUrl": null,
+            "altText": null
+          }
+        ]
       }
     },
     "sama": {
       "username": "sama",
       "userId": "1605",
       "sinceId": "2135179055028662577",
-      "lastCheckedAt": "2026-12-23T03:32:21.167Z",
-      "lastSuccessAt": "2026-12-23T03:32:21.167Z",
+      "lastCheckedAt": "2026-12-23T10:50:50.725Z",
+      "lastSuccessAt": "2026-12-23T10:50:50.725Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 23,
       "latestObservedPost": {
@@ -47,17 +55,17 @@
     "gdb": {
       "username": "gdb",
       "userId": "162124540",
-      "sinceId": "2135517108444488034",
-      "lastCheckedAt": "2026-12-23T03:32:23.627Z",
-      "lastSuccessAt": "2026-12-23T03:32:23.627Z",
-      "lastRunStatus": "checked-1-posts",
-      "postsScanned": 40,
+      "sinceId": "2135636807824126178",
+      "lastCheckedAt": "2026-12-23T10:50:52.640Z",
+      "lastSuccessAt": "2026-12-23T10:50:52.640Z",
+      "lastRunStatus": "checked-2-posts",
+      "postsScanned": 42,
       "latestObservedPost": {
-        "id": "2135517108444488034",
-        "canonicalId": "2135517108444488034",
-        "text": "we've been investing in making GPT-6.3 Astra great for financial services applications, including financial reasoning, research, and judgment:",
-        "createdAt": "2026-12-22T23:25:29.000Z",
-        "url": "https://x.com/gdb/status/2135517108444488034",
+        "id": "2135636807824126178",
+        "canonicalId": "2135636807824126178",
+        "text": "how we've been building out our safety case process for every workload in our research environment:",
+        "createdAt": "2026-12-23T07:21:07.000Z",
+        "url": "https://x.com/gdb/status/2135636807824126178",
         "media": []
       }
     },
@@ -65,8 +73,8 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2135496525019255147",
-      "lastCheckedAt": "2026-12-23T03:32:24.210Z",
-      "lastSuccessAt": "2026-12-23T03:32:24.210Z",
+      "lastCheckedAt": "2026-12-23T10:50:53.326Z",
+      "lastSuccessAt": "2026-12-23T10:50:53.326Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 34,
       "latestObservedPost": {
@@ -90,8 +98,8 @@
       "username": "_mohansolo",
       "userId": "1086145626633494528",
       "sinceId": "2135514667338334524",
-      "lastCheckedAt": "2026-12-23T03:32:24.703Z",
-      "lastSuccessAt": "2026-12-23T03:32:24.703Z",
+      "lastCheckedAt": "2026-12-23T10:50:53.978Z",
+      "lastSuccessAt": "2026-12-23T10:50:53.978Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 50,
       "latestObservedPost": {
@@ -349,7 +357,13 @@
     "2135496525019255147": "798f829b1ef856cf0ba39a5cf7fc5972a6126959a82bdfdf52a38da96e2532b9",
     "2135482225705570479": "a2fa69f8f3d0ee52ac76450e3080623b90a9813daa49ff6000d0fc27fbf7760b",
     "2135514667338334524": "22745a12c5a8349b3a9fe8190ad325db5e19ddd6e300eb8e3ac564ddee37e8d5",
-    "2135517108444488034": "c790186e8ea56003472732e2e8fa312ed831dd65fd0700b794d8624a040dc0be"
+    "2135517108444488034": "c790186e8ea56003472732e2e8fa312ed831dd65fd0700b794d8624a040dc0be",
+    "2135597714704670741": "891138e17d6ca311a0f948309ba41e237b1b00ada81442d5142f8a1dab4ae203",
+    "2135597804961857644": "ef69fd3c804e836dcc5f2a7350d2fa187df8baa9481d00ea4463bdf12c5bbf7a",
+    "2135613618087690659": "dcac7efe7b91fa901114fbdaa93f0a28d896b6a1165435826465d929f0b663cb",
+    "2135615064686363040": "ce22140d54689442bc071c5b7cf93d14c150e354821edf8804349c427260391f",
+    "2135635288143909067": "4261dbfe1854c3c4436856299c7f3829e9606f4fe71fad287a1eabc26d067744",
+    "2135636807824126178": "d60653dc79307a170ba00dd51e982bb29173511a3c77a20540abb201415ac414"
   },
   "eventParserVersion": 5
 }
