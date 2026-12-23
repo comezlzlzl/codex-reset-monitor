@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T23:24:53.758Z",
+  "updatedAt": "2026-12-23T03:32:24.706Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-22T23:24:53.734Z",
-    "lastSuccessAt": "2026-12-22T23:24:53.734Z",
+    "lastCheckedAt": "2026-12-23T03:32:24.703Z",
+    "lastSuccessAt": "2026-12-23T03:32:24.703Z",
     "lastRunStatus": "checked-5-accounts"
   },
   "latestObservedPost": {
-    "id": "2135514667338334524",
-    "text": "@adhidesign @vibe__coder This is all great, been a pleasure to work together!",
-    "url": "https://x.com/_mohansolo/status/2135514667338334524",
-    "postCreatedAt": "2026-12-22T23:15:47.000Z"
+    "id": "2135517108444488034",
+    "text": "we've been investing in making GPT-6.3 Astra great for financial services applications, including financial reasoning, research, and judgment:",
+    "url": "https://x.com/gdb/status/2135517108444488034",
+    "postCreatedAt": "2026-12-22T23:25:29.000Z"
   },
   "latest": {
     "reset": {

@@ -14,9 +14,9 @@
       "username": "thsottiaux",
       "userId": "1953337039510003712",
       "sinceId": "2135459661264621631",
-      "lastCheckedAt": "2026-12-22T23:24:47.491Z",
-      "lastSuccessAt": "2026-12-22T23:24:47.491Z",
-      "lastRunStatus": "checked-1-posts",
+      "lastCheckedAt": "2026-12-23T03:32:20.405Z",
+      "lastSuccessAt": "2026-12-23T03:32:20.405Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 67,
       "latestObservedPost": {
         "id": "2135459661264621631",
@@ -31,8 +31,8 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2135179055028662577",
-      "lastCheckedAt": "2026-12-22T23:24:48.426Z",
-      "lastSuccessAt": "2026-12-22T23:24:48.426Z",
+      "lastCheckedAt": "2026-12-23T03:32:21.167Z",
+      "lastSuccessAt": "2026-12-23T03:32:21.167Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 23,
       "latestObservedPost": {
@@ -47,17 +47,17 @@
     "gdb": {
       "username": "gdb",
       "userId": "162124540",
-      "sinceId": "2135442804109418978",
-      "lastCheckedAt": "2026-12-22T23:24:50.400Z",
-      "lastSuccessAt": "2026-12-22T23:24:50.400Z",
+      "sinceId": "2135517108444488034",
+      "lastCheckedAt": "2026-12-23T03:32:23.627Z",
+      "lastSuccessAt": "2026-12-23T03:32:23.627Z",
       "lastRunStatus": "checked-1-posts",
-      "postsScanned": 39,
+      "postsScanned": 40,
       "latestObservedPost": {
-        "id": "2135442804109418978",
-        "canonicalId": "2135442804109418978",
-        "text": "gpt-6.2 cyber is very strong:",
-        "createdAt": "2026-12-22T18:30:13.000Z",
-        "url": "https://x.com/gdb/status/2135442804109418978",
+        "id": "2135517108444488034",
+        "canonicalId": "2135517108444488034",
+        "text": "we've been investing in making GPT-6.3 Astra great for financial services applications, including financial reasoning, research, and judgment:",
+        "createdAt": "2026-12-22T23:25:29.000Z",
+        "url": "https://x.com/gdb/status/2135517108444488034",
         "media": []
       }
     },
@@ -65,9 +65,9 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2135496525019255147",
-      "lastCheckedAt": "2026-12-22T23:24:51.983Z",
-      "lastSuccessAt": "2026-12-22T23:24:51.983Z",
-      "lastRunStatus": "checked-7-posts",
+      "lastCheckedAt": "2026-12-23T03:32:24.210Z",
+      "lastSuccessAt": "2026-12-23T03:32:24.210Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 34,
       "latestObservedPost": {
         "id": "2135496525019255147",
@@ -90,9 +90,9 @@
       "username": "_mohansolo",
       "userId": "1086145626633494528",
       "sinceId": "2135514667338334524",
-      "lastCheckedAt": "2026-12-22T23:24:53.734Z",
-      "lastSuccessAt": "2026-12-22T23:24:53.734Z",
-      "lastRunStatus": "checked-2-posts",
+      "lastCheckedAt": "2026-12-23T03:32:24.703Z",
+      "lastSuccessAt": "2026-12-23T03:32:24.703Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 50,
       "latestObservedPost": {
         "id": "2135514667338334524",
@@ -348,7 +348,8 @@
     "2135496491523535063": "d180b2452a0b1c859e67af5284608ddc7a6b7fe98769d2df33f8e9f978e88540",
     "2135496525019255147": "798f829b1ef856cf0ba39a5cf7fc5972a6126959a82bdfdf52a38da96e2532b9",
     "2135482225705570479": "a2fa69f8f3d0ee52ac76450e3080623b90a9813daa49ff6000d0fc27fbf7760b",
-    "2135514667338334524": "22745a12c5a8349b3a9fe8190ad325db5e19ddd6e300eb8e3ac564ddee37e8d5"
+    "2135514667338334524": "22745a12c5a8349b3a9fe8190ad325db5e19ddd6e300eb8e3ac564ddee37e8d5",
+    "2135517108444488034": "c790186e8ea56003472732e2e8fa312ed831dd65fd0700b794d8624a040dc0be"
   },
   "eventParserVersion": 5
 }
