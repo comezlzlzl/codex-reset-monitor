@@ -58,7 +58,7 @@
       "sinceId": "2135636807824126178",
       "lastCheckedAt": "2026-12-23T17:41:07.412Z",
       "lastSuccessAt": "2026-12-23T17:41:07.412Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 42,
       "latestObservedPost": {
         "id": "2135636807824126178",
@@ -112,7 +112,7 @@
       }
     }
   },
-  "lastRunStatus": "degraded-1-of-5-accounts",
+  "lastRunStatus": "degraded-0-of-5-accounts",
   "matches": [
     {
       "version": "74273e428b0163f6210a0c0769b7c29b3dcdef3f519d43a60615ed5d8990c6df",
