@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T16:50:10.707Z",
+  "updatedAt": "2026-12-24T21:44:11.888Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-24T16:50:10.704Z",
-    "lastSuccessAt": "2026-12-24T16:50:10.704Z",
-    "lastRunStatus": "checked-5-accounts"
+    "lastCheckedAt": "2026-12-24T21:44:10.887Z",
+    "lastSuccessAt": "2026-12-24T21:44:10.887Z",
+    "lastRunStatus": "degraded-3-of-5-accounts"
   },
   "latestObservedPost": {
-    "id": "2135984626216890509",
-    "text": "even more true every day",
-    "url": "https://x.com/gdb/status/2135984626216890509",
-    "postCreatedAt": "2026-12-24T06:23:14.000Z"
+    "id": "2136163636779642958",
+    "text": "Whoa",
+    "url": "https://x.com/sama/status/2136163636779642958",
+    "postCreatedAt": "2026-12-24T18:14:33.000Z"
   },
   "latest": {
     "reset": {
