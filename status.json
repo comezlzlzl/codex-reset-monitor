@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T02:46:05.762Z",
+  "updatedAt": "2026-12-24T09:31:53.063Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-23T17:41:07.412Z",
-    "lastSuccessAt": "2026-12-23T17:41:07.412Z",
-    "lastRunStatus": "degraded-0-of-5-accounts"
+    "lastCheckedAt": "2026-12-24T09:31:51.762Z",
+    "lastSuccessAt": "2026-12-24T09:31:51.762Z",
+    "lastRunStatus": "degraded-4-of-5-accounts"
   },
   "latestObservedPost": {
-    "id": "2135636807824126178",
-    "text": "how we've been building out our safety case process for every workload in our research environment:",
-    "url": "https://x.com/gdb/status/2135636807824126178",
-    "postCreatedAt": "2026-12-23T07:21:07.000Z"
+    "id": "2135984626216890509",
+    "text": "even more true every day",
+    "url": "https://x.com/gdb/status/2135984626216890509",
+    "postCreatedAt": "2026-12-24T06:23:14.000Z"
   },
   "latest": {
     "reset": {
@@ -67,6 +67,30 @@
     "bankExpiry": null
   },
   "recent": [
+    {
+      "version": "bd62f31748f8e2b35f1453538b3bc33d4364ed9d06251606d7f2c8754d0ec2f5",
+      "id": "2135894450614550969",
+      "text": "Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdly silent before.",
+      "url": "https://x.com/thsottiaux/status/2135894450614550969",
+      "postCreatedAt": "2026-12-24T00:24:54.000Z",
+      "detectedAt": "2026-12-24T09:31:46.200Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "or just for fun (generating one for my reset button right now)",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "or just for fun (generating one for my reset button right now)",
+            "note": "未形成明确的重置承诺或完成确认"
+          }
+        }
+      ],
+      "deliveryChannels": [],
+      "origin": "live"
+    },
     {
       "version": "74273e428b0163f6210a0c0769b7c29b3dcdef3f519d43a60615ed5d8990c6df",
       "id": "2134162240869916889",
