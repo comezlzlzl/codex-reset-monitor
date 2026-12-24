@@ -14,9 +14,9 @@
       "username": "thsottiaux",
       "userId": "1953337039510003712",
       "sinceId": "2135894450614550969",
-      "lastCheckedAt": "2026-12-24T09:31:46.200Z",
-      "lastSuccessAt": "2026-12-24T09:31:46.200Z",
-      "lastRunStatus": "checked-7-posts",
+      "lastCheckedAt": "2026-12-24T16:50:07.025Z",
+      "lastSuccessAt": "2026-12-24T16:50:07.025Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 78,
       "latestObservedPost": {
         "id": "2135894450614550969",
@@ -31,9 +31,9 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2135843920395616380",
-      "lastCheckedAt": "2026-12-24T09:31:47.360Z",
-      "lastSuccessAt": "2026-12-24T09:31:47.360Z",
-      "lastRunStatus": "checked-2-posts",
+      "lastCheckedAt": "2026-12-24T16:50:08.308Z",
+      "lastSuccessAt": "2026-12-24T16:50:08.308Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 25,
       "latestObservedPost": {
         "id": "2135843920395616380",
@@ -48,9 +48,9 @@
       "username": "gdb",
       "userId": "162124540",
       "sinceId": "2135984626216890509",
-      "lastCheckedAt": "2026-12-24T09:31:49.370Z",
-      "lastSuccessAt": "2026-12-24T09:31:49.370Z",
-      "lastRunStatus": "checked-4-posts",
+      "lastCheckedAt": "2026-12-24T16:50:09.022Z",
+      "lastSuccessAt": "2026-12-24T16:50:09.022Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 46,
       "latestObservedPost": {
         "id": "2135984626216890509",
@@ -65,9 +65,9 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2135793251282260248",
-      "lastCheckedAt": "2026-12-24T09:31:51.762Z",
-      "lastSuccessAt": "2026-12-24T09:31:51.762Z",
-      "lastRunStatus": "checked-4-posts",
+      "lastCheckedAt": "2026-12-24T16:50:09.547Z",
+      "lastSuccessAt": "2026-12-24T16:50:09.547Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 38,
       "latestObservedPost": {
         "id": "2135793251282260248",
@@ -89,27 +89,26 @@
     "_mohansolo": {
       "username": "_mohansolo",
       "userId": "1086145626633494528",
-      "sinceId": "2135514667338334524",
-      "lastCheckedAt": "2026-12-23T10:50:53.978Z",
-      "lastSuccessAt": "2026-12-23T10:50:53.978Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 50,
+      "sinceId": "2135909612658606501",
+      "lastCheckedAt": "2026-12-24T16:50:10.704Z",
+      "lastSuccessAt": "2026-12-24T16:50:10.704Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 51,
       "latestObservedPost": {
-        "id": "2135514667338334524",
-        "canonicalId": "2135514667338334524",
-        "text": "@adhidesign @vibe__coder This is all great, been a pleasure to work together!",
-        "createdAt": "2026-12-22T23:15:47.000Z",
-        "url": "https://x.com/_mohansolo/status/2135514667338334524",
+        "id": "2135909612658606501",
+        "canonicalId": "2135909612658606501",
+        "text": "@neetcode1 @antigravity Taking a look but servers are running hot rn",
+        "createdAt": "2026-12-24T01:25:09.000Z",
+        "url": "https://x.com/_mohansolo/status/2135909612658606501",
         "media": []
       }
     }
   },
-  "lastRunStatus": "degraded-4-of-5-accounts",
+  "lastRunStatus": "checked-5-accounts",
   "matches": [
     {
       "version": "bd62f31748f8e2b35f1453538b3bc33d4364ed9d06251606d7f2c8754d0ec2f5",
       "id": "2135894450614550969",
-      "canonicalId": "2135894450614550969",
       "text": "Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdly silent before.",
       "createdAt": "2026-12-24T00:24:54.000Z",
       "url": "https://x.com/thsottiaux/status/2135894450614550969",
@@ -129,10 +128,10 @@
           }
         }
       ],
+      "notifiedAt": "2026-12-24T09:31:53.060Z",
       "channels": [
         "github-actions"
-      ],
-      "notifiedAt": "2026-12-24T09:31:53.060Z"
+      ]
     },
     {
       "version": "74273e428b0163f6210a0c0769b7c29b3dcdef3f519d43a60615ed5d8990c6df",
@@ -400,7 +399,8 @@
     "2135793003688288338": "26383fd784217232035ec1d5ebbf9e77bf5818469747a02a81cea9729dae7983",
     "2135793171737215448": "e3ae4a0122962b5646a1c26db90e38c1b67f486d3f9534f11bbf9007aaa89be9",
     "2135793213541896601": "b2e92183af8e4ec86da27a458c358c4eaac41dd582f0988475a68abed9ae1ae0",
-    "2135793251282260248": "019203c69d0440d96d9283d0f2f07384d88ab5ceb0d27bb5651783fc964c9e4b"
+    "2135793251282260248": "019203c69d0440d96d9283d0f2f07384d88ab5ceb0d27bb5651783fc964c9e4b",
+    "2135909612658606501": "01ba527d20d135b9ade9a8f3fc3b70193d574456d2725b02bc519dfc905a7be2"
   },
   "eventParserVersion": 5
 }
