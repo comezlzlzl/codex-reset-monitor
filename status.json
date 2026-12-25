@@ -1,39 +1,38 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T21:44:11.888Z",
+  "updatedAt": "2026-12-25T01:56:01.950Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-24T21:44:10.887Z",
-    "lastSuccessAt": "2026-12-24T21:44:10.887Z",
-    "lastRunStatus": "degraded-3-of-5-accounts"
+    "lastCheckedAt": "2026-12-25T01:56:01.944Z",
+    "lastSuccessAt": "2026-12-25T01:56:01.944Z",
+    "lastRunStatus": "checked-5-accounts"
   },
   "latestObservedPost": {
-    "id": "2136163636779642958",
-    "text": "Whoa",
-    "url": "https://x.com/sama/status/2136163636779642958",
-    "postCreatedAt": "2026-12-24T18:14:33.000Z"
+    "id": "2136233307503525904",
+    "text": "Santa is in town with gifts, resetting Gemini quota on Antigravity🎅\n\nWe’ve changed the reset system so your weekly refresh time is unchanged. So if your quota was supposed to reset in a couple days, it still will. \n\nResets should only be positive 🙂\n\nHappy holidays everyone ❤️",
+    "url": "https://x.com/_mohansolo/status/2136233307503525904",
+    "postCreatedAt": "2026-12-24T22:51:24.000Z"
   },
   "latest": {
     "reset": {
-      "version": "74273e428b0163f6210a0c0769b7c29b3dcdef3f519d43a60615ed5d8990c6df",
-      "id": "2134162240869916889",
-      "text": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.",
-      "url": "https://x.com/thsottiaux/status/2134162240869916889",
-      "postCreatedAt": "2026-12-19T05:41:43.000Z",
-      "detectedAt": "2026-12-19T07:03:18.979Z",
+      "version": "1cb35d61bbf918a5c565f144f4494f62c13e1f371a6ca6dbcd4b881c451ac19a",
+      "id": "2136233307503525904",
+      "text": "Santa is in town with gifts, resetting Gemini quota on Antigravity🎅\n\nWe’ve changed the reset system so your weekly refresh time is unchanged. So if your quota was supposed to reset in a couple days, it still will. \n\nResets should only be positive 🙂\n\nHappy holidays everyone ❤️",
+      "url": "https://x.com/_mohansolo/status/2136233307503525904",
+      "postCreatedAt": "2026-12-24T22:51:24.000Z",
+      "detectedAt": "2026-12-25T01:56:01.943Z",
       "events": [
         {
           "type": "reset",
           "status": "announced",
-          "evidence": "Reset landing tomorrow by 4pm PST",
+          "evidence": "Santa is in town with gifts, resetting Gemini quota on Antigravity🎅\n\nWe’ve changed the reset system so your weekly refresh time is unchanged. So if your quota was supposed to reset in a couple days, it still will. \n\nResets should only be positive 🙂\n\nHappy holidays everyone ❤️",
           "time": {
             "kind": "unknown",
             "start": null,
             "end": null,
-            "evidence": "Reset landing tomorrow by 4pm PST",
-            "note": "同一事件包含多个时间，需要核对原文"
+            "evidence": "Santa is in town with gifts, resetting Gemini quota on Antigravity🎅\n\nWe’ve changed the reset system so your weekly refresh time is unchanged. So if your quota was supposed to reset in a couple days, it still will. \n\nResets should only be positive 🙂\n\nHappy holidays everyone ❤️"
           }
         }
       ],
@@ -67,6 +66,29 @@
     "bankExpiry": null
   },
   "recent": [
+    {
+      "version": "1cb35d61bbf918a5c565f144f4494f62c13e1f371a6ca6dbcd4b881c451ac19a",
+      "id": "2136233307503525904",
+      "text": "Santa is in town with gifts, resetting Gemini quota on Antigravity🎅\n\nWe’ve changed the reset system so your weekly refresh time is unchanged. So if your quota was supposed to reset in a couple days, it still will. \n\nResets should only be positive 🙂\n\nHappy holidays everyone ❤️",
+      "url": "https://x.com/_mohansolo/status/2136233307503525904",
+      "postCreatedAt": "2026-12-24T22:51:24.000Z",
+      "detectedAt": "2026-12-25T01:56:01.943Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "announced",
+          "evidence": "Santa is in town with gifts, resetting Gemini quota on Antigravity🎅\n\nWe’ve changed the reset system so your weekly refresh time is unchanged. So if your quota was supposed to reset in a couple days, it still will. \n\nResets should only be positive 🙂\n\nHappy holidays everyone ❤️",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "Santa is in town with gifts, resetting Gemini quota on Antigravity🎅\n\nWe’ve changed the reset system so your weekly refresh time is unchanged. So if your quota was supposed to reset in a couple days, it still will. \n\nResets should only be positive 🙂\n\nHappy holidays everyone ❤️"
+          }
+        }
+      ],
+      "deliveryChannels": [],
+      "origin": "live"
+    },
     {
       "version": "bd62f31748f8e2b35f1453538b3bc33d4364ed9d06251606d7f2c8754d0ec2f5",
       "id": "2135894450614550969",

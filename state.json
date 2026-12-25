@@ -13,17 +13,17 @@
     "thsottiaux": {
       "username": "thsottiaux",
       "userId": "1953337039510003712",
-      "sinceId": "2135894450614550969",
-      "lastCheckedAt": "2026-12-24T21:44:06.419Z",
-      "lastSuccessAt": "2026-12-24T21:44:06.419Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 78,
+      "sinceId": "2136217819234935272",
+      "lastCheckedAt": "2026-12-25T01:55:58.502Z",
+      "lastSuccessAt": "2026-12-25T01:55:58.502Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 79,
       "latestObservedPost": {
-        "id": "2135894450614550969",
-        "canonicalId": "2135894450614550969",
-        "text": "Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdly silent before.",
-        "createdAt": "2026-12-24T00:24:54.000Z",
-        "url": "https://x.com/thsottiaux/status/2135894450614550969",
+        "id": "2136217819234935272",
+        "canonicalId": "2136217819234935272",
+        "text": "@Lumixlvow @niodev_ Yes",
+        "createdAt": "2026-12-24T21:49:51.000Z",
+        "url": "https://x.com/thsottiaux/status/2136217819234935272",
         "media": []
       }
     },
@@ -31,9 +31,9 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2136163636779642958",
-      "lastCheckedAt": "2026-12-24T21:44:08.560Z",
-      "lastSuccessAt": "2026-12-24T21:44:08.560Z",
-      "lastRunStatus": "checked-1-posts",
+      "lastCheckedAt": "2026-12-25T01:55:59.546Z",
+      "lastSuccessAt": "2026-12-25T01:55:59.546Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 26,
       "latestObservedPost": {
         "id": "2136163636779642958",
@@ -47,17 +47,17 @@
     "gdb": {
       "username": "gdb",
       "userId": "162124540",
-      "sinceId": "2135984626216890509",
-      "lastCheckedAt": "2026-12-24T16:50:09.022Z",
-      "lastSuccessAt": "2026-12-24T16:50:09.022Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 46,
+      "sinceId": "2136233260065882174",
+      "lastCheckedAt": "2026-12-25T01:56:00.848Z",
+      "lastSuccessAt": "2026-12-25T01:56:00.848Z",
+      "lastRunStatus": "checked-4-posts",
+      "postsScanned": 50,
       "latestObservedPost": {
-        "id": "2135984626216890509",
-        "canonicalId": "2135984626216890509",
-        "text": "even more true every day",
-        "createdAt": "2026-12-24T06:23:14.000Z",
-        "url": "https://x.com/gdb/status/2135984626216890509",
+        "id": "2136233260065882174",
+        "canonicalId": "2136233260065882174",
+        "text": "what used to take months can now take minutes",
+        "createdAt": "2026-12-24T22:51:13.000Z",
+        "url": "https://x.com/gdb/status/2136233260065882174",
         "media": []
       }
     },
@@ -65,8 +65,8 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2135793251282260248",
-      "lastCheckedAt": "2026-12-24T21:44:10.887Z",
-      "lastSuccessAt": "2026-12-24T21:44:10.887Z",
+      "lastCheckedAt": "2026-12-25T01:56:00.869Z",
+      "lastSuccessAt": "2026-12-25T01:56:00.869Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 38,
       "latestObservedPost": {
@@ -89,23 +89,50 @@
     "_mohansolo": {
       "username": "_mohansolo",
       "userId": "1086145626633494528",
-      "sinceId": "2135909612658606501",
-      "lastCheckedAt": "2026-12-24T16:50:10.704Z",
-      "lastSuccessAt": "2026-12-24T16:50:10.704Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 51,
+      "sinceId": "2136233307503525904",
+      "lastCheckedAt": "2026-12-25T01:56:01.944Z",
+      "lastSuccessAt": "2026-12-25T01:56:01.944Z",
+      "lastRunStatus": "checked-3-posts",
+      "postsScanned": 54,
       "latestObservedPost": {
-        "id": "2135909612658606501",
-        "canonicalId": "2135909612658606501",
-        "text": "@neetcode1 @antigravity Taking a look but servers are running hot rn",
-        "createdAt": "2026-12-24T01:25:09.000Z",
-        "url": "https://x.com/_mohansolo/status/2135909612658606501",
+        "id": "2136233307503525904",
+        "canonicalId": "2136233307503525904",
+        "text": "Santa is in town with gifts, resetting Gemini quota on Antigravity🎅\n\nWe’ve changed the reset system so your weekly refresh time is unchanged. So if your quota was supposed to reset in a couple days, it still will. \n\nResets should only be positive 🙂\n\nHappy holidays everyone ❤️",
+        "createdAt": "2026-12-24T22:51:24.000Z",
+        "url": "https://x.com/_mohansolo/status/2136233307503525904",
         "media": []
       }
     }
   },
-  "lastRunStatus": "degraded-3-of-5-accounts",
+  "lastRunStatus": "checked-5-accounts",
   "matches": [
+    {
+      "version": "1cb35d61bbf918a5c565f144f4494f62c13e1f371a6ca6dbcd4b881c451ac19a",
+      "id": "2136233307503525904",
+      "canonicalId": "2136233307503525904",
+      "text": "Santa is in town with gifts, resetting Gemini quota on Antigravity🎅\n\nWe’ve changed the reset system so your weekly refresh time is unchanged. So if your quota was supposed to reset in a couple days, it still will. \n\nResets should only be positive 🙂\n\nHappy holidays everyone ❤️",
+      "createdAt": "2026-12-24T22:51:24.000Z",
+      "url": "https://x.com/_mohansolo/status/2136233307503525904",
+      "media": [],
+      "detectedAt": "2026-12-25T01:56:01.943Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "announced",
+          "evidence": "Santa is in town with gifts, resetting Gemini quota on Antigravity🎅\n\nWe’ve changed the reset system so your weekly refresh time is unchanged. So if your quota was supposed to reset in a couple days, it still will. \n\nResets should only be positive 🙂\n\nHappy holidays everyone ❤️",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "Santa is in town with gifts, resetting Gemini quota on Antigravity🎅\n\nWe’ve changed the reset system so your weekly refresh time is unchanged. So if your quota was supposed to reset in a couple days, it still will. \n\nResets should only be positive 🙂\n\nHappy holidays everyone ❤️"
+          }
+        }
+      ],
+      "channels": [
+        "github-actions"
+      ],
+      "notifiedAt": "2026-12-25T01:56:01.946Z"
+    },
     {
       "version": "bd62f31748f8e2b35f1453538b3bc33d4364ed9d06251606d7f2c8754d0ec2f5",
       "id": "2135894450614550969",
@@ -401,7 +428,15 @@
     "2135793213541896601": "b2e92183af8e4ec86da27a458c358c4eaac41dd582f0988475a68abed9ae1ae0",
     "2135793251282260248": "019203c69d0440d96d9283d0f2f07384d88ab5ceb0d27bb5651783fc964c9e4b",
     "2135909612658606501": "01ba527d20d135b9ade9a8f3fc3b70193d574456d2725b02bc519dfc905a7be2",
-    "2136163636779642958": "ab284157d192631265e91c0a9b2630ec5f1bad0b69d20d07bfdcf64646f4d5a1"
+    "2136163636779642958": "ab284157d192631265e91c0a9b2630ec5f1bad0b69d20d07bfdcf64646f4d5a1",
+    "2136217819234935272": "429914554c40d5eacc5196143c0c9831e8d81ab56723a9e462f0bff5d7b46222",
+    "2136006809534206275": "dcd1cf9fd6c99bbab5a7b0317fc36078e30ed5471333949fbd505b5eea9de465",
+    "2136165877812953337": "8df4fc1c5ae64b7d000b876f9db3a861feed724356c7b05b04f416f9bfc921de",
+    "2136187959221305353": "39bee960aba5f62bbe136b97936ccf3cb0a11470cc6d93669e97d0db266d972a",
+    "2136233260065882174": "58d708b730282d02260e7e48e569088d67f99fcc30f43dd4be5bee23b67d5650",
+    "2136200996888199343": "2f976f528eed72913530ce75818fdc00ab5b56f4770fd4f4ac023ee49984ac4b",
+    "2136201502851207356": "e85683dbfbb7c7de71eb8a636749c5e50b36bed85b807e83ed79b5547e903fe6",
+    "2136233307503525904": "1cb35d61bbf918a5c565f144f4494f62c13e1f371a6ca6dbcd4b881c451ac19a"
   },
   "eventParserVersion": 5
 }
