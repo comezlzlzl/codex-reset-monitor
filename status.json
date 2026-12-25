@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T08:48:59.820Z",
+  "updatedAt": "2026-12-25T16:02:21.513Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-25T08:48:58.579Z",
-    "lastSuccessAt": "2026-12-25T08:48:58.579Z",
-    "lastRunStatus": "degraded-4-of-5-accounts"
+    "lastCheckedAt": "2026-12-25T16:02:21.510Z",
+    "lastSuccessAt": "2026-12-25T16:02:21.510Z",
+    "lastRunStatus": "checked-5-accounts"
   },
   "latestObservedPost": {
-    "id": "2136366195767226543",
-    "text": "building at the speed of thought",
-    "url": "https://x.com/gdb/status/2136366195767226543",
-    "postCreatedAt": "2026-12-25T07:39:27.000Z"
+    "id": "2136369079883854295",
+    "text": "@ammaar ❤️",
+    "url": "https://x.com/_mohansolo/status/2136369079883854295",
+    "postCreatedAt": "2026-12-25T07:50:55.000Z"
   },
   "latest": {
     "reset": {
