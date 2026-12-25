@@ -14,9 +14,9 @@
       "username": "thsottiaux",
       "userId": "1953337039510003712",
       "sinceId": "2136217819234935272",
-      "lastCheckedAt": "2026-12-25T01:55:58.502Z",
-      "lastSuccessAt": "2026-12-25T01:55:58.502Z",
-      "lastRunStatus": "checked-1-posts",
+      "lastCheckedAt": "2026-12-25T08:48:55.604Z",
+      "lastSuccessAt": "2026-12-25T08:48:55.604Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 79,
       "latestObservedPost": {
         "id": "2136217819234935272",
@@ -31,8 +31,8 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2136163636779642958",
-      "lastCheckedAt": "2026-12-25T01:55:59.546Z",
-      "lastSuccessAt": "2026-12-25T01:55:59.546Z",
+      "lastCheckedAt": "2026-12-25T08:48:56.380Z",
+      "lastSuccessAt": "2026-12-25T08:48:56.380Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 26,
       "latestObservedPost": {
@@ -47,17 +47,17 @@
     "gdb": {
       "username": "gdb",
       "userId": "162124540",
-      "sinceId": "2136233260065882174",
-      "lastCheckedAt": "2026-12-25T01:56:00.848Z",
-      "lastSuccessAt": "2026-12-25T01:56:00.848Z",
-      "lastRunStatus": "checked-4-posts",
-      "postsScanned": 50,
+      "sinceId": "2136366195767226543",
+      "lastCheckedAt": "2026-12-25T08:48:57.934Z",
+      "lastSuccessAt": "2026-12-25T08:48:57.934Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 51,
       "latestObservedPost": {
-        "id": "2136233260065882174",
-        "canonicalId": "2136233260065882174",
-        "text": "what used to take months can now take minutes",
-        "createdAt": "2026-12-24T22:51:13.000Z",
-        "url": "https://x.com/gdb/status/2136233260065882174",
+        "id": "2136366195767226543",
+        "canonicalId": "2136366195767226543",
+        "text": "building at the speed of thought",
+        "createdAt": "2026-12-25T07:39:27.000Z",
+        "url": "https://x.com/gdb/status/2136366195767226543",
         "media": []
       }
     },
@@ -65,8 +65,8 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2135793251282260248",
-      "lastCheckedAt": "2026-12-25T01:56:00.869Z",
-      "lastSuccessAt": "2026-12-25T01:56:00.869Z",
+      "lastCheckedAt": "2026-12-25T08:48:58.579Z",
+      "lastSuccessAt": "2026-12-25T08:48:58.579Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 38,
       "latestObservedPost": {
@@ -92,7 +92,7 @@
       "sinceId": "2136233307503525904",
       "lastCheckedAt": "2026-12-25T01:56:01.944Z",
       "lastSuccessAt": "2026-12-25T01:56:01.944Z",
-      "lastRunStatus": "checked-3-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 54,
       "latestObservedPost": {
         "id": "2136233307503525904",
@@ -104,12 +104,11 @@
       }
     }
   },
-  "lastRunStatus": "checked-5-accounts",
+  "lastRunStatus": "degraded-4-of-5-accounts",
   "matches": [
     {
       "version": "1cb35d61bbf918a5c565f144f4494f62c13e1f371a6ca6dbcd4b881c451ac19a",
       "id": "2136233307503525904",
-      "canonicalId": "2136233307503525904",
       "text": "Santa is in town with gifts, resetting Gemini quota on Antigravity🎅\n\nWe’ve changed the reset system so your weekly refresh time is unchanged. So if your quota was supposed to reset in a couple days, it still will. \n\nResets should only be positive 🙂\n\nHappy holidays everyone ❤️",
       "createdAt": "2026-12-24T22:51:24.000Z",
       "url": "https://x.com/_mohansolo/status/2136233307503525904",
@@ -128,10 +127,10 @@
           }
         }
       ],
+      "notifiedAt": "2026-12-25T01:56:01.946Z",
       "channels": [
         "github-actions"
-      ],
-      "notifiedAt": "2026-12-25T01:56:01.946Z"
+      ]
     },
     {
       "version": "bd62f31748f8e2b35f1453538b3bc33d4364ed9d06251606d7f2c8754d0ec2f5",
@@ -436,7 +435,8 @@
     "2136233260065882174": "58d708b730282d02260e7e48e569088d67f99fcc30f43dd4be5bee23b67d5650",
     "2136200996888199343": "2f976f528eed72913530ce75818fdc00ab5b56f4770fd4f4ac023ee49984ac4b",
     "2136201502851207356": "e85683dbfbb7c7de71eb8a636749c5e50b36bed85b807e83ed79b5547e903fe6",
-    "2136233307503525904": "1cb35d61bbf918a5c565f144f4494f62c13e1f371a6ca6dbcd4b881c451ac19a"
+    "2136233307503525904": "1cb35d61bbf918a5c565f144f4494f62c13e1f371a6ca6dbcd4b881c451ac19a",
+    "2136366195767226543": "58f4532539a32d691d0356c777fcbf88eb2bab2ca3ed9dd395ffd79f9354799e"
   },
   "eventParserVersion": 5
 }

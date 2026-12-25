@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T01:56:01.950Z",
+  "updatedAt": "2026-12-25T08:48:59.820Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-25T01:56:01.944Z",
-    "lastSuccessAt": "2026-12-25T01:56:01.944Z",
-    "lastRunStatus": "checked-5-accounts"
+    "lastCheckedAt": "2026-12-25T08:48:58.579Z",
+    "lastSuccessAt": "2026-12-25T08:48:58.579Z",
+    "lastRunStatus": "degraded-4-of-5-accounts"
   },
   "latestObservedPost": {
-    "id": "2136233307503525904",
-    "text": "Santa is in town with gifts, resetting Gemini quota on Antigravity🎅\n\nWe’ve changed the reset system so your weekly refresh time is unchanged. So if your quota was supposed to reset in a couple days, it still will. \n\nResets should only be positive 🙂\n\nHappy holidays everyone ❤️",
-    "url": "https://x.com/_mohansolo/status/2136233307503525904",
-    "postCreatedAt": "2026-12-24T22:51:24.000Z"
+    "id": "2136366195767226543",
+    "text": "building at the speed of thought",
+    "url": "https://x.com/gdb/status/2136366195767226543",
+    "postCreatedAt": "2026-12-25T07:39:27.000Z"
   },
   "latest": {
     "reset": {
