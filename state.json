@@ -16,7 +16,7 @@
       "sinceId": "2136714611739308541",
       "lastCheckedAt": "2026-12-26T07:38:31.846Z",
       "lastSuccessAt": "2026-12-26T07:38:31.846Z",
-      "lastRunStatus": "checked-3-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 88,
       "latestObservedPost": {
         "id": "2136714611739308541",
@@ -31,8 +31,8 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2136163636779642958",
-      "lastCheckedAt": "2026-12-26T07:38:33.026Z",
-      "lastSuccessAt": "2026-12-26T07:38:33.026Z",
+      "lastCheckedAt": "2026-12-26T14:28:05.828Z",
+      "lastSuccessAt": "2026-12-26T14:28:05.828Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 26,
       "latestObservedPost": {
@@ -65,8 +65,8 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2135793251282260248",
-      "lastCheckedAt": "2026-12-26T07:38:36.150Z",
-      "lastSuccessAt": "2026-12-26T07:38:36.150Z",
+      "lastCheckedAt": "2026-12-26T14:28:07.433Z",
+      "lastSuccessAt": "2026-12-26T14:28:07.433Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 38,
       "latestObservedPost": {
@@ -90,9 +90,9 @@
       "username": "_mohansolo",
       "userId": "1086145626633494528",
       "sinceId": "2136664221366755507",
-      "lastCheckedAt": "2026-12-26T07:38:38.027Z",
-      "lastSuccessAt": "2026-12-26T07:38:38.027Z",
-      "lastRunStatus": "checked-1-posts",
+      "lastCheckedAt": "2026-12-26T14:28:08.475Z",
+      "lastSuccessAt": "2026-12-26T14:28:08.475Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 57,
       "latestObservedPost": {
         "id": "2136664221366755507",
@@ -104,7 +104,7 @@
       }
     }
   },
-  "lastRunStatus": "degraded-4-of-5-accounts",
+  "lastRunStatus": "degraded-3-of-5-accounts",
   "matches": [
     {
       "version": "9d5e022becb774aa053901671804042f4eff14b222fdc76c2e2fc735c690a3a6",
