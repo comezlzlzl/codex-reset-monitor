@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T19:03:20.431Z",
+  "updatedAt": "2026-12-26T22:45:16.895Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-26T19:03:20.429Z",
-    "lastSuccessAt": "2026-12-26T19:03:20.429Z",
+    "lastCheckedAt": "2026-12-26T22:45:16.892Z",
+    "lastSuccessAt": "2026-12-26T22:45:16.892Z",
     "lastRunStatus": "checked-5-accounts"
   },
   "latestObservedPost": {
-    "id": "2136899505484443773",
-    "text": "even more behind the scenes: https://t.co/PkTmltLyr4",
-    "url": "https://x.com/gdb/status/2136899505484443773",
-    "postCreatedAt": "2026-12-26T18:58:38.000Z"
+    "id": "2136951193494839677",
+    "text": "@javpixel_art You have 10 mins",
+    "url": "https://x.com/thsottiaux/status/2136951193494839677",
+    "postCreatedAt": "2026-12-26T22:24:01.000Z"
   },
   "latest": {
     "reset": {

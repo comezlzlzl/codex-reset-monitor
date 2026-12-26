@@ -13,17 +13,17 @@
     "thsottiaux": {
       "username": "thsottiaux",
       "userId": "1953337039510003712",
-      "sinceId": "2136896907243102428",
-      "lastCheckedAt": "2026-12-26T19:03:12.200Z",
-      "lastSuccessAt": "2026-12-26T19:03:12.200Z",
-      "lastRunStatus": "checked-1-posts",
-      "postsScanned": 89,
+      "sinceId": "2136951193494839677",
+      "lastCheckedAt": "2026-12-26T22:45:12.277Z",
+      "lastSuccessAt": "2026-12-26T22:45:12.277Z",
+      "lastRunStatus": "checked-3-posts",
+      "postsScanned": 92,
       "latestObservedPost": {
-        "id": "2136896907243102428",
-        "canonicalId": "2136896907243102428",
-        "text": "@Aly12138 My job is to find the needles in the haystack",
-        "createdAt": "2026-12-26T18:48:18.000Z",
-        "url": "https://x.com/thsottiaux/status/2136896907243102428",
+        "id": "2136951193494839677",
+        "canonicalId": "2136951193494839677",
+        "text": "@javpixel_art You have 10 mins",
+        "createdAt": "2026-12-26T22:24:01.000Z",
+        "url": "https://x.com/thsottiaux/status/2136951193494839677",
         "media": []
       }
     },
@@ -31,8 +31,8 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2136163636779642958",
-      "lastCheckedAt": "2026-12-26T19:03:14.035Z",
-      "lastSuccessAt": "2026-12-26T19:03:14.035Z",
+      "lastCheckedAt": "2026-12-26T22:45:13.625Z",
+      "lastSuccessAt": "2026-12-26T22:45:13.625Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 26,
       "latestObservedPost": {
@@ -48,9 +48,9 @@
       "username": "gdb",
       "userId": "162124540",
       "sinceId": "2136899505484443773",
-      "lastCheckedAt": "2026-12-26T19:03:17.177Z",
-      "lastSuccessAt": "2026-12-26T19:03:17.177Z",
-      "lastRunStatus": "checked-2-posts",
+      "lastCheckedAt": "2026-12-26T22:45:14.902Z",
+      "lastSuccessAt": "2026-12-26T22:45:14.902Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 55,
       "latestObservedPost": {
         "id": "2136899505484443773",
@@ -80,8 +80,8 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2135793251282260248",
-      "lastCheckedAt": "2026-12-26T19:03:17.622Z",
-      "lastSuccessAt": "2026-12-26T19:03:17.622Z",
+      "lastCheckedAt": "2026-12-26T22:45:14.931Z",
+      "lastSuccessAt": "2026-12-26T22:45:14.931Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 38,
       "latestObservedPost": {
@@ -104,17 +104,17 @@
     "_mohansolo": {
       "username": "_mohansolo",
       "userId": "1086145626633494528",
-      "sinceId": "2136898716070227969",
-      "lastCheckedAt": "2026-12-26T19:03:20.429Z",
-      "lastSuccessAt": "2026-12-26T19:03:20.429Z",
-      "lastRunStatus": "checked-1-posts",
-      "postsScanned": 58,
+      "sinceId": "2136920587234836515",
+      "lastCheckedAt": "2026-12-26T22:45:16.892Z",
+      "lastSuccessAt": "2026-12-26T22:45:16.892Z",
+      "lastRunStatus": "checked-2-posts",
+      "postsScanned": 60,
       "latestObservedPost": {
-        "id": "2136898716070227969",
-        "canonicalId": "2136898716070227969",
-        "text": "All Antigravity users can now deploy their apps straight from their remote agents hosted on Google Cloud!\n\nGive the gift of an app to your friends and family for the holidays ❤️\n\nWill also give some presents to folks who build and share the coolest apps here 🙂",
-        "createdAt": "2026-12-26T18:55:30.000Z",
-        "url": "https://x.com/_mohansolo/status/2136898716070227969",
+        "id": "2136920587234836515",
+        "canonicalId": "2136920587234836515",
+        "text": "@ammaar @gracepursuits Where's the app bro",
+        "createdAt": "2026-12-26T20:22:24.000Z",
+        "url": "https://x.com/_mohansolo/status/2136920587234836515",
         "media": []
       }
     }
@@ -522,7 +522,12 @@
     "2136896907243102428": "55067b63c474eb413402ce36e7d89a39015a99546e464b262dae3476adf03d64",
     "2136662259292418531": "1078c308c71c9c22d627d89ff60ef44c0a37fd317d9dbb0c1f3e455ea6d1435d",
     "2136899505484443773": "93479e727f3444159d2d5f26d5a0826804f8cdd4baf32d7a4d7ef8214eff0a5d",
-    "2136898716070227969": "86264c2c3f57e38eef004d412ccc7f4ea99625ee4771f80e6aa16b7d2dbb604f"
+    "2136898716070227969": "86264c2c3f57e38eef004d412ccc7f4ea99625ee4771f80e6aa16b7d2dbb604f",
+    "2136950463580999714": "3e18bce54326850d56339a793d2d9cb6e100c754dab06115fbff5e50aad28cff",
+    "2136950577896870018": "efd994ccb6ed59ed7cd26c8a4f741bd82e068dbefbaf88701667eb3a43a6f439",
+    "2136951193494839677": "880fe1c9f2a2a8bcc9590baf140d3c18f6e783d902fc15fd25779ba2f55c38e6",
+    "2136903571807584688": "92a2320e3a05bb4c063771bda4e090713b6c4908560610701a1ac7764f60052c",
+    "2136920587234836515": "c71a79d903ae7ac1597e776f3c9c2cced7096bfecdf6e2e1be76cff027fff118"
   },
   "eventParserVersion": 5
 }
