@@ -13,17 +13,17 @@
     "thsottiaux": {
       "username": "thsottiaux",
       "userId": "1953337039510003712",
-      "sinceId": "2136714611739308541",
-      "lastCheckedAt": "2026-12-26T07:38:31.846Z",
-      "lastSuccessAt": "2026-12-26T07:38:31.846Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 88,
+      "sinceId": "2136896907243102428",
+      "lastCheckedAt": "2026-12-26T19:03:12.200Z",
+      "lastSuccessAt": "2026-12-26T19:03:12.200Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 89,
       "latestObservedPost": {
-        "id": "2136714611739308541",
-        "canonicalId": "2136714611739308541",
-        "text": "@zhoushuijie @kimmonismus Watch me",
-        "createdAt": "2026-12-26T06:43:56.000Z",
-        "url": "https://x.com/thsottiaux/status/2136714611739308541",
+        "id": "2136896907243102428",
+        "canonicalId": "2136896907243102428",
+        "text": "@Aly12138 My job is to find the needles in the haystack",
+        "createdAt": "2026-12-26T18:48:18.000Z",
+        "url": "https://x.com/thsottiaux/status/2136896907243102428",
         "media": []
       }
     },
@@ -31,8 +31,8 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2136163636779642958",
-      "lastCheckedAt": "2026-12-26T14:28:05.828Z",
-      "lastSuccessAt": "2026-12-26T14:28:05.828Z",
+      "lastCheckedAt": "2026-12-26T19:03:14.035Z",
+      "lastSuccessAt": "2026-12-26T19:03:14.035Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 26,
       "latestObservedPost": {
@@ -47,26 +47,41 @@
     "gdb": {
       "username": "gdb",
       "userId": "162124540",
-      "sinceId": "2136547262516117781",
-      "lastCheckedAt": "2026-12-26T01:23:56.672Z",
-      "lastSuccessAt": "2026-12-26T01:23:56.672Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 53,
+      "sinceId": "2136899505484443773",
+      "lastCheckedAt": "2026-12-26T19:03:17.177Z",
+      "lastSuccessAt": "2026-12-26T19:03:17.177Z",
+      "lastRunStatus": "checked-2-posts",
+      "postsScanned": 55,
       "latestObservedPost": {
-        "id": "2136547262516117781",
-        "canonicalId": "2136547262516117781",
-        "text": "12 days of Astra:",
-        "createdAt": "2026-12-25T19:38:57.000Z",
-        "url": "https://x.com/gdb/status/2136547262516117781",
-        "media": []
+        "id": "2136899505484443773",
+        "canonicalId": "2136899505484443773",
+        "text": "even more behind the scenes: https://t.co/PkTmltLyr4",
+        "createdAt": "2026-12-26T18:58:38.000Z",
+        "url": "https://x.com/gdb/status/2136899505484443773",
+        "media": [
+          {
+            "mediaKey": "2136778702331719680",
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2136778702331719680/vid/avc1/1920x1080/jVMuLOgdNAI3Olat.mp4?tag=29",
+            "previewImageUrl": "https://pbs.twimg.com/amplify_video_thumb/2136778702331719680/img/mVCPKtZMz7Drx3kC.jpg",
+            "altText": null
+          },
+          {
+            "mediaKey": "2136899200793329664",
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2136899200793329664/vid/avc1/3840x2160/tBLGzJuyIE3rDj5Y.mp4?tag=29",
+            "previewImageUrl": "https://pbs.twimg.com/amplify_video_thumb/2136899200793329664/img/H1MseDhr5ri4v8hH.jpg",
+            "altText": null
+          }
+        ]
       }
     },
     "openai": {
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2135793251282260248",
-      "lastCheckedAt": "2026-12-26T14:28:07.433Z",
-      "lastSuccessAt": "2026-12-26T14:28:07.433Z",
+      "lastCheckedAt": "2026-12-26T19:03:17.622Z",
+      "lastSuccessAt": "2026-12-26T19:03:17.622Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 38,
       "latestObservedPost": {
@@ -89,22 +104,22 @@
     "_mohansolo": {
       "username": "_mohansolo",
       "userId": "1086145626633494528",
-      "sinceId": "2136664221366755507",
-      "lastCheckedAt": "2026-12-26T14:28:08.475Z",
-      "lastSuccessAt": "2026-12-26T14:28:08.475Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 57,
+      "sinceId": "2136898716070227969",
+      "lastCheckedAt": "2026-12-26T19:03:20.429Z",
+      "lastSuccessAt": "2026-12-26T19:03:20.429Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 58,
       "latestObservedPost": {
-        "id": "2136664221366755507",
-        "canonicalId": "2136664221366755507",
-        "text": "@cocohearts Mostly saving typing or surfacing questions you wouldn’t have asked?",
-        "createdAt": "2026-12-26T03:23:42.000Z",
-        "url": "https://x.com/_mohansolo/status/2136664221366755507",
+        "id": "2136898716070227969",
+        "canonicalId": "2136898716070227969",
+        "text": "All Antigravity users can now deploy their apps straight from their remote agents hosted on Google Cloud!\n\nGive the gift of an app to your friends and family for the holidays ❤️\n\nWill also give some presents to folks who build and share the coolest apps here 🙂",
+        "createdAt": "2026-12-26T18:55:30.000Z",
+        "url": "https://x.com/_mohansolo/status/2136898716070227969",
         "media": []
       }
     }
   },
-  "lastRunStatus": "degraded-3-of-5-accounts",
+  "lastRunStatus": "checked-5-accounts",
   "matches": [
     {
       "version": "9d5e022becb774aa053901671804042f4eff14b222fdc76c2e2fc735c690a3a6",
@@ -503,7 +518,11 @@
     "2136700390423064813": "de9457751394cf10985a7b7cdeb0cd09fcb4bd08846afb04c080ce2f6a81a212",
     "2136700672422650068": "363e080507ee2abfd4c3f64a1c1321d4d8bcfa5b0abf0ada4120df05fc694cdb",
     "2136714611739308541": "f8e38f9b50e9fd23e1832ab7f2981070b96f18d630dad9232629ee5c4029dfee",
-    "2136664221366755507": "13d46ab58c7adab6d335b708c3c4a07482de31d30839606bce039054e8b44c69"
+    "2136664221366755507": "13d46ab58c7adab6d335b708c3c4a07482de31d30839606bce039054e8b44c69",
+    "2136896907243102428": "55067b63c474eb413402ce36e7d89a39015a99546e464b262dae3476adf03d64",
+    "2136662259292418531": "1078c308c71c9c22d627d89ff60ef44c0a37fd317d9dbb0c1f3e455ea6d1435d",
+    "2136899505484443773": "93479e727f3444159d2d5f26d5a0826804f8cdd4baf32d7a4d7ef8214eff0a5d",
+    "2136898716070227969": "86264c2c3f57e38eef004d412ccc7f4ea99625ee4771f80e6aa16b7d2dbb604f"
   },
   "eventParserVersion": 5
 }
