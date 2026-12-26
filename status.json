@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T01:23:57.921Z",
+  "updatedAt": "2026-12-26T07:38:38.030Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-26T01:23:57.915Z",
-    "lastSuccessAt": "2026-12-26T01:23:57.915Z",
-    "lastRunStatus": "checked-5-accounts"
+    "lastCheckedAt": "2026-12-26T07:38:38.027Z",
+    "lastSuccessAt": "2026-12-26T07:38:38.027Z",
+    "lastRunStatus": "degraded-4-of-5-accounts"
   },
   "latestObservedPost": {
-    "id": "2136607024532292070",
-    "text": "@KinderDev I think someone must be paying him",
-    "url": "https://x.com/thsottiaux/status/2136607024532292070",
-    "postCreatedAt": "2026-12-25T23:36:25.000Z"
+    "id": "2136714611739308541",
+    "text": "@zhoushuijie @kimmonismus Watch me",
+    "url": "https://x.com/thsottiaux/status/2136714611739308541",
+    "postCreatedAt": "2026-12-26T06:43:56.000Z"
   },
   "latest": {
     "reset": {
