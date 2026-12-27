@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T01:59:51.773Z",
+  "updatedAt": "2026-12-27T08:40:50.417Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-27T01:59:51.763Z",
-    "lastSuccessAt": "2026-12-27T01:59:51.763Z",
+    "lastCheckedAt": "2026-12-27T08:40:48.348Z",
+    "lastSuccessAt": "2026-12-27T08:40:48.348Z",
     "lastRunStatus": "degraded-4-of-5-accounts"
   },
   "latestObservedPost": {
-    "id": "2136996318010884315",
-    "text": "@AIDispatchLab Better be on top of your token game with a name like that",
-    "url": "https://x.com/thsottiaux/status/2136996318010884315",
-    "postCreatedAt": "2026-12-27T01:23:20.000Z"
+    "id": "2137032230476333092",
+    "text": "The holidays is putting our GPU fleet to the test. Didn't expect you all to have so much to do",
+    "url": "https://x.com/thsottiaux/status/2137032230476333092",
+    "postCreatedAt": "2026-12-27T03:46:02.000Z"
   },
   "latest": {
     "reset": {

@@ -13,17 +13,17 @@
     "thsottiaux": {
       "username": "thsottiaux",
       "userId": "1953337039510003712",
-      "sinceId": "2136996318010884315",
-      "lastCheckedAt": "2026-12-27T01:59:48.519Z",
-      "lastSuccessAt": "2026-12-27T01:59:48.519Z",
-      "lastRunStatus": "checked-6-posts",
-      "postsScanned": 98,
+      "sinceId": "2137032230476333092",
+      "lastCheckedAt": "2026-12-27T08:40:45.502Z",
+      "lastSuccessAt": "2026-12-27T08:40:45.502Z",
+      "lastRunStatus": "checked-2-posts",
+      "postsScanned": 100,
       "latestObservedPost": {
-        "id": "2136996318010884315",
-        "canonicalId": "2136996318010884315",
-        "text": "@AIDispatchLab Better be on top of your token game with a name like that",
-        "createdAt": "2026-12-27T01:23:20.000Z",
-        "url": "https://x.com/thsottiaux/status/2136996318010884315",
+        "id": "2137032230476333092",
+        "canonicalId": "2137032230476333092",
+        "text": "The holidays is putting our GPU fleet to the test. Didn't expect you all to have so much to do",
+        "createdAt": "2026-12-27T03:46:02.000Z",
+        "url": "https://x.com/thsottiaux/status/2137032230476333092",
         "media": []
       }
     },
@@ -31,9 +31,9 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2136163636779642958",
-      "lastCheckedAt": "2026-12-26T22:45:13.625Z",
-      "lastSuccessAt": "2026-12-26T22:45:13.625Z",
-      "lastRunStatus": "collection-failed",
+      "lastCheckedAt": "2026-12-27T08:40:46.221Z",
+      "lastSuccessAt": "2026-12-27T08:40:46.221Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 26,
       "latestObservedPost": {
         "id": "2136163636779642958",
@@ -47,41 +47,26 @@
     "gdb": {
       "username": "gdb",
       "userId": "162124540",
-      "sinceId": "2136899505484443773",
-      "lastCheckedAt": "2026-12-27T01:59:51.064Z",
-      "lastSuccessAt": "2026-12-27T01:59:51.064Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 55,
+      "sinceId": "2137015359102402842",
+      "lastCheckedAt": "2026-12-27T08:40:47.689Z",
+      "lastSuccessAt": "2026-12-27T08:40:47.689Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 56,
       "latestObservedPost": {
-        "id": "2136899505484443773",
-        "canonicalId": "2136899505484443773",
-        "text": "even more behind the scenes: https://t.co/PkTmltLyr4",
-        "createdAt": "2026-12-26T18:58:38.000Z",
-        "url": "https://x.com/gdb/status/2136899505484443773",
-        "media": [
-          {
-            "mediaKey": "2136778702331719680",
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2136778702331719680/vid/avc1/1920x1080/jVMuLOgdNAI3Olat.mp4?tag=29",
-            "previewImageUrl": "https://pbs.twimg.com/amplify_video_thumb/2136778702331719680/img/mVCPKtZMz7Drx3kC.jpg",
-            "altText": null
-          },
-          {
-            "mediaKey": "2136899200793329664",
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2136899200793329664/vid/avc1/3840x2160/tBLGzJuyIE3rDj5Y.mp4?tag=29",
-            "previewImageUrl": "https://pbs.twimg.com/amplify_video_thumb/2136899200793329664/img/H1MseDhr5ri4v8hH.jpg",
-            "altText": null
-          }
-        ]
+        "id": "2137015359102402842",
+        "canonicalId": "2137015359102402842",
+        "text": "code is surprisingly often all you need",
+        "createdAt": "2026-12-27T02:39:00.000Z",
+        "url": "https://x.com/gdb/status/2137015359102402842",
+        "media": []
       }
     },
     "openai": {
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2135793251282260248",
-      "lastCheckedAt": "2026-12-27T01:59:51.091Z",
-      "lastSuccessAt": "2026-12-27T01:59:51.091Z",
+      "lastCheckedAt": "2026-12-27T08:40:48.348Z",
+      "lastSuccessAt": "2026-12-27T08:40:48.348Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 38,
       "latestObservedPost": {
@@ -107,7 +92,7 @@
       "sinceId": "2136920587234836515",
       "lastCheckedAt": "2026-12-27T01:59:51.763Z",
       "lastSuccessAt": "2026-12-27T01:59:51.763Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 60,
       "latestObservedPost": {
         "id": "2136920587234836515",
@@ -124,7 +109,6 @@
     {
       "version": "e88ec6ef19742469fe5493e123fcbc5571087219fcff318a20cbf1de26453168",
       "id": "2136995950824673692",
-      "canonicalId": "2136995950824673692",
       "text": "Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST.",
       "createdAt": "2026-12-27T01:21:52.000Z",
       "url": "https://x.com/thsottiaux/status/2136995950824673692",
@@ -143,10 +127,10 @@
           }
         }
       ],
+      "notifiedAt": "2026-12-27T01:59:51.768Z",
       "channels": [
         "github-actions"
-      ],
-      "notifiedAt": "2026-12-27T01:59:51.768Z"
+      ]
     },
     {
       "version": "9d5e022becb774aa053901671804042f4eff14b222fdc76c2e2fc735c690a3a6",
@@ -560,7 +544,10 @@
     "2136995622184190262": "0f0bab53b272a73cbc451c64947c9e052eb476274754b8fa19b0862cbee8e157",
     "2136995636528726368": "57a399a563ad9a8a4534a3017f8b14b50b87cce7f9922c30b3f845f003b535a7",
     "2136995950824673692": "e88ec6ef19742469fe5493e123fcbc5571087219fcff318a20cbf1de26453168",
-    "2136996318010884315": "d10741bd588789808b10315b485018502c815cb6dc88df3359b96b5d438ce388"
+    "2136996318010884315": "d10741bd588789808b10315b485018502c815cb6dc88df3359b96b5d438ce388",
+    "2137031908076986797": "5b290d492b409bd5630a068c0f77f493ee3834da6e3b920462fe8bab48d1ed13",
+    "2137032230476333092": "1ffe5133f44a04b220d37b0cb68a59cc193ba9b6add0dca4294511c523e65e9d",
+    "2137015359102402842": "ed58a42509ee68be0e996c24df8f6fdbf6cfba1f1f4a6a3e6f3e2fda5559162d"
   },
   "eventParserVersion": 5
 }
