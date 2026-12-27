@@ -16,7 +16,7 @@
       "sinceId": "2137032230476333092",
       "lastCheckedAt": "2026-12-27T20:08:14.391Z",
       "lastSuccessAt": "2026-12-27T20:08:14.391Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 100,
       "latestObservedPost": {
         "id": "2137032230476333092",
@@ -31,9 +31,9 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2136163636779642958",
-      "lastCheckedAt": "2026-12-27T08:40:46.221Z",
-      "lastSuccessAt": "2026-12-27T08:40:46.221Z",
-      "lastRunStatus": "collection-failed",
+      "lastCheckedAt": "2026-12-27T23:52:06.699Z",
+      "lastSuccessAt": "2026-12-27T23:52:06.699Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 26,
       "latestObservedPost": {
         "id": "2136163636779642958",
@@ -47,17 +47,17 @@
     "gdb": {
       "username": "gdb",
       "userId": "162124540",
-      "sinceId": "2137015359102402842",
-      "lastCheckedAt": "2026-12-27T08:40:47.689Z",
-      "lastSuccessAt": "2026-12-27T08:40:47.689Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 56,
+      "sinceId": "2137109245749575957",
+      "lastCheckedAt": "2026-12-27T23:52:10.194Z",
+      "lastSuccessAt": "2026-12-27T23:52:10.194Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 57,
       "latestObservedPost": {
-        "id": "2137015359102402842",
-        "canonicalId": "2137015359102402842",
-        "text": "code is surprisingly often all you need",
-        "createdAt": "2026-12-27T02:39:00.000Z",
-        "url": "https://x.com/gdb/status/2137015359102402842",
+        "id": "2137109245749575957",
+        "canonicalId": "2137109245749575957",
+        "text": "proof of the full Birch and Swinnerton-Dyer conjecture, including some related theory development:",
+        "createdAt": "2026-12-27T08:52:04.000Z",
+        "url": "https://x.com/gdb/status/2137109245749575957",
         "media": []
       }
     },
@@ -104,7 +104,7 @@
       }
     }
   },
-  "lastRunStatus": "degraded-1-of-5-accounts",
+  "lastRunStatus": "degraded-2-of-5-accounts",
   "matches": [
     {
       "version": "e88ec6ef19742469fe5493e123fcbc5571087219fcff318a20cbf1de26453168",
@@ -547,7 +547,8 @@
     "2136996318010884315": "d10741bd588789808b10315b485018502c815cb6dc88df3359b96b5d438ce388",
     "2137031908076986797": "5b290d492b409bd5630a068c0f77f493ee3834da6e3b920462fe8bab48d1ed13",
     "2137032230476333092": "1ffe5133f44a04b220d37b0cb68a59cc193ba9b6add0dca4294511c523e65e9d",
-    "2137015359102402842": "ed58a42509ee68be0e996c24df8f6fdbf6cfba1f1f4a6a3e6f3e2fda5559162d"
+    "2137015359102402842": "ed58a42509ee68be0e996c24df8f6fdbf6cfba1f1f4a6a3e6f3e2fda5559162d",
+    "2137109245749575957": "0b5cc0e32aa9e1763072553068b4fe7f7c8a07a5aef1017a0b20716e21dfd4f6"
   },
   "eventParserVersion": 5
 }
