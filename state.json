@@ -13,17 +13,17 @@
     "thsottiaux": {
       "username": "thsottiaux",
       "userId": "1953337039510003712",
-      "sinceId": "2137338978378641753",
-      "lastCheckedAt": "2026-12-28T13:37:13.804Z",
-      "lastSuccessAt": "2026-12-28T13:37:13.804Z",
+      "sinceId": "2137685978311720999",
+      "lastCheckedAt": "2026-12-28T23:31:46.365Z",
+      "lastSuccessAt": "2026-12-28T23:31:46.365Z",
       "lastRunStatus": "checked-1-posts",
-      "postsScanned": 101,
+      "postsScanned": 102,
       "latestObservedPost": {
-        "id": "2137338978378641753",
-        "canonicalId": "2137338978378641753",
-        "text": "At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.",
-        "createdAt": "2026-12-28T00:04:56.000Z",
-        "url": "https://x.com/thsottiaux/status/2137338978378641753",
+        "id": "2137685978311720999",
+        "canonicalId": "2137685978311720999",
+        "text": "We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST. Enjoy.",
+        "createdAt": "2026-12-28T23:03:48.000Z",
+        "url": "https://x.com/thsottiaux/status/2137685978311720999",
         "media": []
       }
     },
@@ -31,8 +31,8 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2136163636779642958",
-      "lastCheckedAt": "2026-12-28T13:37:13.838Z",
-      "lastSuccessAt": "2026-12-28T13:37:13.838Z",
+      "lastCheckedAt": "2026-12-28T23:31:47.547Z",
+      "lastSuccessAt": "2026-12-28T23:31:47.547Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 26,
       "latestObservedPost": {
@@ -47,17 +47,17 @@
     "gdb": {
       "username": "gdb",
       "userId": "162124540",
-      "sinceId": "2137395205393526786",
-      "lastCheckedAt": "2026-12-28T13:37:16.659Z",
-      "lastSuccessAt": "2026-12-28T13:37:16.659Z",
+      "sinceId": "2137437198291255308",
+      "lastCheckedAt": "2026-12-28T23:31:49.565Z",
+      "lastSuccessAt": "2026-12-28T23:31:49.565Z",
       "lastRunStatus": "checked-1-posts",
-      "postsScanned": 58,
+      "postsScanned": 59,
       "latestObservedPost": {
-        "id": "2137395205393526786",
-        "canonicalId": "2137395205393526786",
-        "text": "the power of more compute",
-        "createdAt": "2026-12-28T03:48:22.000Z",
-        "url": "https://x.com/gdb/status/2137395205393526786",
+        "id": "2137437198291255308",
+        "canonicalId": "2137437198291255308",
+        "text": "using skydive is living in the future",
+        "createdAt": "2026-12-28T06:35:14.000Z",
+        "url": "https://x.com/gdb/status/2137437198291255308",
         "media": []
       }
     },
@@ -65,8 +65,8 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2135793251282260248",
-      "lastCheckedAt": "2026-12-28T13:37:17.753Z",
-      "lastSuccessAt": "2026-12-28T13:37:17.753Z",
+      "lastCheckedAt": "2026-12-28T23:31:50.045Z",
+      "lastSuccessAt": "2026-12-28T23:31:50.045Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 38,
       "latestObservedPost": {
@@ -89,23 +89,77 @@
     "_mohansolo": {
       "username": "_mohansolo",
       "userId": "1086145626633494528",
-      "sinceId": "2137381687998984580",
-      "lastCheckedAt": "2026-12-28T13:37:17.812Z",
-      "lastSuccessAt": "2026-12-28T13:37:17.812Z",
-      "lastRunStatus": "checked-8-posts",
-      "postsScanned": 68,
+      "sinceId": "2137660139436118148",
+      "lastCheckedAt": "2026-12-28T23:31:51.239Z",
+      "lastSuccessAt": "2026-12-28T23:31:51.239Z",
+      "lastRunStatus": "checked-2-posts",
+      "postsScanned": 70,
       "latestObservedPost": {
-        "id": "2137381687998984580",
-        "canonicalId": "2137381687998984580",
-        "text": "@antigravity Nicely done @adhidesign",
-        "createdAt": "2026-12-28T02:54:39.000Z",
-        "url": "https://x.com/_mohansolo/status/2137381687998984580",
+        "id": "2137660139436118148",
+        "canonicalId": "2137660139436118148",
+        "text": "@victorawosiji Kick off a swarm on phone but pls don’t text and ski at the same time 😂",
+        "createdAt": "2026-12-28T21:21:07.000Z",
+        "url": "https://x.com/_mohansolo/status/2137660139436118148",
         "media": []
       }
     }
   },
   "lastRunStatus": "checked-5-accounts",
   "matches": [
+    {
+      "version": "d5c3255fc58f2d58a1b64319c2c935dfc1c298f35d7fd0d04916f810c1534414",
+      "id": "2137657618319728735",
+      "canonicalId": "2137657618319728735",
+      "text": "Resetting Gemini quota again for all Antigravity users without changing weekly refresh time!\n\nWant to give you all one final push with Neon and Helium for the end of the year!\n\nOnce again, very thankful to all our users for building with us and trusting us 🙂",
+      "createdAt": "2026-12-28T21:11:06.000Z",
+      "url": "https://x.com/_mohansolo/status/2137657618319728735",
+      "media": [],
+      "detectedAt": "2026-12-28T23:31:51.238Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "announced",
+          "evidence": "Resetting Gemini quota again for all Antigravity users without changing weekly refresh time!\n\nWant to give you all one final push with Neon and Helium for the end of the year!\n\nOnce again, very thankful to all our users for building with us and trusting us 🙂",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "Resetting Gemini quota again for all Antigravity users without changing weekly refresh time!\n\nWant to give you all one final push with Neon and Helium for the end of the year!\n\nOnce again, very thankful to all our users for building with us and trusting us 🙂"
+          }
+        }
+      ],
+      "channels": [
+        "github-actions"
+      ],
+      "notifiedAt": "2026-12-28T23:31:51.245Z"
+    },
+    {
+      "version": "4170c932fe591d962a3d7ef600907df72a7156f8dfa4a87f7871da3fc1e3544a",
+      "id": "2137685978311720999",
+      "canonicalId": "2137685978311720999",
+      "text": "We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST. Enjoy.",
+      "createdAt": "2026-12-28T23:03:48.000Z",
+      "url": "https://x.com/thsottiaux/status/2137685978311720999",
+      "media": [],
+      "detectedAt": "2026-12-28T23:31:46.365Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "scheduled",
+          "evidence": "We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST",
+          "time": {
+            "kind": "exact",
+            "start": "2026-12-29T00:00:00.000Z",
+            "end": null,
+            "evidence": "4pm PST"
+          }
+        }
+      ],
+      "channels": [
+        "github-actions"
+      ],
+      "notifiedAt": "2026-12-28T23:31:51.242Z"
+    },
     {
       "version": "e88ec6ef19742469fe5493e123fcbc5571087219fcff318a20cbf1de26453168",
       "id": "2136995950824673692",
@@ -558,7 +612,11 @@
     "2137303948465930663": "0e1f727f599d1cdecc30f4cf2be5745b297cabc19057e1d03b229716d6a1458a",
     "2137304534850715730": "e4927f99d66c02c466f043d358b7e1048381bb4196a7efc6caf4c69415ed60b4",
     "2137316089910657248": "54f973df1e3c530c11d1f98d4a91c080e58c8dfd863f4d13055c0e8384da66a2",
-    "2137381687998984580": "3c0f05f4e9f244d66463f1169b4bffb4b42bd00facc5af854685f17d2a409cd7"
+    "2137381687998984580": "3c0f05f4e9f244d66463f1169b4bffb4b42bd00facc5af854685f17d2a409cd7",
+    "2137685978311720999": "4170c932fe591d962a3d7ef600907df72a7156f8dfa4a87f7871da3fc1e3544a",
+    "2137437198291255308": "8cda48ff31dde8f3bde652740870a08dbb8cf547b90561a2070c4d2f641279b4",
+    "2137657618319728735": "d5c3255fc58f2d58a1b64319c2c935dfc1c298f35d7fd0d04916f810c1534414",
+    "2137660139436118148": "4b40a0c85db1a16a39bd28f55478e6b0ef943aa50ab57d039a6c207f50b7f92c"
   },
   "eventParserVersion": 5
 }
