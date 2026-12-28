@@ -13,17 +13,17 @@
     "thsottiaux": {
       "username": "thsottiaux",
       "userId": "1953337039510003712",
-      "sinceId": "2137032230476333092",
-      "lastCheckedAt": "2026-12-27T20:08:14.391Z",
-      "lastSuccessAt": "2026-12-27T20:08:14.391Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 100,
+      "sinceId": "2137338978378641753",
+      "lastCheckedAt": "2026-12-28T13:37:13.804Z",
+      "lastSuccessAt": "2026-12-28T13:37:13.804Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 101,
       "latestObservedPost": {
-        "id": "2137032230476333092",
-        "canonicalId": "2137032230476333092",
-        "text": "The holidays is putting our GPU fleet to the test. Didn't expect you all to have so much to do",
-        "createdAt": "2026-12-27T03:46:02.000Z",
-        "url": "https://x.com/thsottiaux/status/2137032230476333092",
+        "id": "2137338978378641753",
+        "canonicalId": "2137338978378641753",
+        "text": "At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.",
+        "createdAt": "2026-12-28T00:04:56.000Z",
+        "url": "https://x.com/thsottiaux/status/2137338978378641753",
         "media": []
       }
     },
@@ -31,9 +31,9 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2136163636779642958",
-      "lastCheckedAt": "2026-12-27T23:52:06.699Z",
-      "lastSuccessAt": "2026-12-27T23:52:06.699Z",
-      "lastRunStatus": "collection-failed",
+      "lastCheckedAt": "2026-12-28T13:37:13.838Z",
+      "lastSuccessAt": "2026-12-28T13:37:13.838Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 26,
       "latestObservedPost": {
         "id": "2136163636779642958",
@@ -47,17 +47,17 @@
     "gdb": {
       "username": "gdb",
       "userId": "162124540",
-      "sinceId": "2137109245749575957",
-      "lastCheckedAt": "2026-12-27T23:52:10.194Z",
-      "lastSuccessAt": "2026-12-27T23:52:10.194Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 57,
+      "sinceId": "2137395205393526786",
+      "lastCheckedAt": "2026-12-28T13:37:16.659Z",
+      "lastSuccessAt": "2026-12-28T13:37:16.659Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 58,
       "latestObservedPost": {
-        "id": "2137109245749575957",
-        "canonicalId": "2137109245749575957",
-        "text": "proof of the full Birch and Swinnerton-Dyer conjecture, including some related theory development:",
-        "createdAt": "2026-12-27T08:52:04.000Z",
-        "url": "https://x.com/gdb/status/2137109245749575957",
+        "id": "2137395205393526786",
+        "canonicalId": "2137395205393526786",
+        "text": "the power of more compute",
+        "createdAt": "2026-12-28T03:48:22.000Z",
+        "url": "https://x.com/gdb/status/2137395205393526786",
         "media": []
       }
     },
@@ -65,9 +65,9 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2135793251282260248",
-      "lastCheckedAt": "2026-12-27T08:40:48.348Z",
-      "lastSuccessAt": "2026-12-27T08:40:48.348Z",
-      "lastRunStatus": "collection-failed",
+      "lastCheckedAt": "2026-12-28T13:37:17.753Z",
+      "lastSuccessAt": "2026-12-28T13:37:17.753Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 38,
       "latestObservedPost": {
         "id": "2135793251282260248",
@@ -89,22 +89,22 @@
     "_mohansolo": {
       "username": "_mohansolo",
       "userId": "1086145626633494528",
-      "sinceId": "2136920587234836515",
-      "lastCheckedAt": "2026-12-27T01:59:51.763Z",
-      "lastSuccessAt": "2026-12-27T01:59:51.763Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 60,
+      "sinceId": "2137381687998984580",
+      "lastCheckedAt": "2026-12-28T13:37:17.812Z",
+      "lastSuccessAt": "2026-12-28T13:37:17.812Z",
+      "lastRunStatus": "checked-8-posts",
+      "postsScanned": 68,
       "latestObservedPost": {
-        "id": "2136920587234836515",
-        "canonicalId": "2136920587234836515",
-        "text": "@ammaar @gracepursuits Where's the app bro",
-        "createdAt": "2026-12-26T20:22:24.000Z",
-        "url": "https://x.com/_mohansolo/status/2136920587234836515",
+        "id": "2137381687998984580",
+        "canonicalId": "2137381687998984580",
+        "text": "@antigravity Nicely done @adhidesign",
+        "createdAt": "2026-12-28T02:54:39.000Z",
+        "url": "https://x.com/_mohansolo/status/2137381687998984580",
         "media": []
       }
     }
   },
-  "lastRunStatus": "degraded-0-of-5-accounts",
+  "lastRunStatus": "checked-5-accounts",
   "matches": [
     {
       "version": "e88ec6ef19742469fe5493e123fcbc5571087219fcff318a20cbf1de26453168",
@@ -548,7 +548,17 @@
     "2137031908076986797": "5b290d492b409bd5630a068c0f77f493ee3834da6e3b920462fe8bab48d1ed13",
     "2137032230476333092": "1ffe5133f44a04b220d37b0cb68a59cc193ba9b6add0dca4294511c523e65e9d",
     "2137015359102402842": "ed58a42509ee68be0e996c24df8f6fdbf6cfba1f1f4a6a3e6f3e2fda5559162d",
-    "2137109245749575957": "0b5cc0e32aa9e1763072553068b4fe7f7c8a07a5aef1017a0b20716e21dfd4f6"
+    "2137109245749575957": "0b5cc0e32aa9e1763072553068b4fe7f7c8a07a5aef1017a0b20716e21dfd4f6",
+    "2137338978378641753": "460995fbb6281df99a96e4dc90b1bc60d457313bcc875e0c7a41ad8633ce26bd",
+    "2137395205393526786": "64fd2f5f8ebc50ada8516f5d70de23e0f8e4d3c0b51e277ecc228a39ec094370",
+    "2137006828517232807": "bf6380261206cffcd6398529edcbe09bca375432514e8803724bcc64916ca78b",
+    "2137301538158874675": "53417751e2d595e360563ade15f0c3bebcf31456b19673e1a03ee662e629c5f2",
+    "2137302903589360091": "a09ba3c727318d03af1aebdb479d9fbcb7300f9001affe42bc28a263ef10088e",
+    "2137303558068568465": "27b7d784c2d2a949d8efa56e6bd7057b1b8703ccab293cf795e8d2d3fc2c90aa",
+    "2137303948465930663": "0e1f727f599d1cdecc30f4cf2be5745b297cabc19057e1d03b229716d6a1458a",
+    "2137304534850715730": "e4927f99d66c02c466f043d358b7e1048381bb4196a7efc6caf4c69415ed60b4",
+    "2137316089910657248": "54f973df1e3c530c11d1f98d4a91c080e58c8dfd863f4d13055c0e8384da66a2",
+    "2137381687998984580": "3c0f05f4e9f244d66463f1169b4bffb4b42bd00facc5af854685f17d2a409cd7"
   },
   "eventParserVersion": 5
 }

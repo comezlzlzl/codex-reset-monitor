@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T04:27:03.524Z",
+  "updatedAt": "2026-12-28T13:37:17.820Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-27T23:52:10.194Z",
-    "lastSuccessAt": "2026-12-27T23:52:10.194Z",
-    "lastRunStatus": "degraded-0-of-5-accounts"
+    "lastCheckedAt": "2026-12-28T13:37:17.812Z",
+    "lastSuccessAt": "2026-12-28T13:37:17.812Z",
+    "lastRunStatus": "checked-5-accounts"
   },
   "latestObservedPost": {
-    "id": "2137109245749575957",
-    "text": "proof of the full Birch and Swinnerton-Dyer conjecture, including some related theory development:",
-    "url": "https://x.com/gdb/status/2137109245749575957",
-    "postCreatedAt": "2026-12-27T08:52:04.000Z"
+    "id": "2137395205393526786",
+    "text": "the power of more compute",
+    "url": "https://x.com/gdb/status/2137395205393526786",
+    "postCreatedAt": "2026-12-28T03:48:22.000Z"
   },
   "latest": {
     "reset": {
