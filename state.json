@@ -13,17 +13,17 @@
     "thsottiaux": {
       "username": "thsottiaux",
       "userId": "1953337039510003712",
-      "sinceId": "2137685978311720999",
-      "lastCheckedAt": "2026-12-28T23:31:46.365Z",
-      "lastSuccessAt": "2026-12-28T23:31:46.365Z",
-      "lastRunStatus": "checked-1-posts",
-      "postsScanned": 102,
+      "sinceId": "2137718503365054966",
+      "lastCheckedAt": "2026-12-29T04:55:12.965Z",
+      "lastSuccessAt": "2026-12-29T04:55:12.965Z",
+      "lastRunStatus": "checked-3-posts",
+      "postsScanned": 105,
       "latestObservedPost": {
-        "id": "2137685978311720999",
-        "canonicalId": "2137685978311720999",
-        "text": "We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST. Enjoy.",
-        "createdAt": "2026-12-28T23:03:48.000Z",
-        "url": "https://x.com/thsottiaux/status/2137685978311720999",
+        "id": "2137718503365054966",
+        "canonicalId": "2137718503365054966",
+        "text": "Still here?\n\nGood.\n\nYou think those are tokens you're counting?\n\nお誕生日おめでとう\n\nHappy birthday.\n\n27 bytes.\n14 tokens in GPT-3.\n9 tokens in GPT-4.\n\nSame message. Same bytes. Almost half the tokens.\n\nThe text hasn't changed. Only the machine reading it has.\n\nYou see, there is no universal token.\n\nAnd yet, entire industries are comparing the price of a million of them.\n\nBut we're barely scratching the surface.\n\nWhat if I told you that even if every model used the exact same tokenizer, you'd still be asking the wrong question?\n\nOne model takes 1,000 tokens to solve a problem. Another takes 10,000. A third takes 500, gets it wrong, and sends you back to the beginning.\n\nNow throw in reasoning, tool calls, retries, and the occasional infinite loop of an autonomous agent.\n\nSuddenly, that cheap million tokens doesn't look so cheap anymore.\n\nYou've been asking how much a token costs. You should be asking how much it costs to successfully complete a task. \n\nNow tell me… what exactly have you been optimizing for?",
+        "createdAt": "2026-12-29T01:13:02.000Z",
+        "url": "https://x.com/thsottiaux/status/2137718503365054966",
         "media": []
       }
     },
@@ -31,8 +31,8 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2136163636779642958",
-      "lastCheckedAt": "2026-12-28T23:31:47.547Z",
-      "lastSuccessAt": "2026-12-28T23:31:47.547Z",
+      "lastCheckedAt": "2026-12-29T04:55:13.598Z",
+      "lastSuccessAt": "2026-12-29T04:55:13.598Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 26,
       "latestObservedPost": {
@@ -48,9 +48,9 @@
       "username": "gdb",
       "userId": "162124540",
       "sinceId": "2137437198291255308",
-      "lastCheckedAt": "2026-12-28T23:31:49.565Z",
-      "lastSuccessAt": "2026-12-28T23:31:49.565Z",
-      "lastRunStatus": "checked-1-posts",
+      "lastCheckedAt": "2026-12-29T04:55:14.210Z",
+      "lastSuccessAt": "2026-12-29T04:55:14.210Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 59,
       "latestObservedPost": {
         "id": "2137437198291255308",
@@ -65,8 +65,8 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2135793251282260248",
-      "lastCheckedAt": "2026-12-28T23:31:50.045Z",
-      "lastSuccessAt": "2026-12-28T23:31:50.045Z",
+      "lastCheckedAt": "2026-12-29T04:55:14.698Z",
+      "lastSuccessAt": "2026-12-29T04:55:14.698Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 38,
       "latestObservedPost": {
@@ -90,9 +90,9 @@
       "username": "_mohansolo",
       "userId": "1086145626633494528",
       "sinceId": "2137660139436118148",
-      "lastCheckedAt": "2026-12-28T23:31:51.239Z",
-      "lastSuccessAt": "2026-12-28T23:31:51.239Z",
-      "lastRunStatus": "checked-2-posts",
+      "lastCheckedAt": "2026-12-29T04:55:15.129Z",
+      "lastSuccessAt": "2026-12-29T04:55:15.129Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 70,
       "latestObservedPost": {
         "id": "2137660139436118148",
@@ -107,9 +107,36 @@
   "lastRunStatus": "checked-5-accounts",
   "matches": [
     {
+      "version": "bce5fc67835037a995615cf811134f7660b7efde4f80ba2b05f2dae8fd944292",
+      "id": "2137714741552595054",
+      "canonicalId": "2137714741552595054",
+      "text": "@mgeorgi We will reset again tomorrow",
+      "createdAt": "2026-12-29T00:58:05.000Z",
+      "url": "https://x.com/thsottiaux/status/2137714741552595054",
+      "media": [],
+      "detectedAt": "2026-12-29T04:55:12.963Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "scheduled",
+          "evidence": "@mgeorgi We will reset again tomorrow",
+          "time": {
+            "kind": "date",
+            "start": "2026-12-29T08:58:05.000Z",
+            "end": "2026-12-30T08:58:05.000Z",
+            "evidence": "tomorrow",
+            "note": "按配置假设原文时区为 America/Los_Angeles"
+          }
+        }
+      ],
+      "channels": [
+        "github-actions"
+      ],
+      "notifiedAt": "2026-12-29T04:55:15.134Z"
+    },
+    {
       "version": "d5c3255fc58f2d58a1b64319c2c935dfc1c298f35d7fd0d04916f810c1534414",
       "id": "2137657618319728735",
-      "canonicalId": "2137657618319728735",
       "text": "Resetting Gemini quota again for all Antigravity users without changing weekly refresh time!\n\nWant to give you all one final push with Neon and Helium for the end of the year!\n\nOnce again, very thankful to all our users for building with us and trusting us 🙂",
       "createdAt": "2026-12-28T21:11:06.000Z",
       "url": "https://x.com/_mohansolo/status/2137657618319728735",
@@ -128,15 +155,14 @@
           }
         }
       ],
+      "notifiedAt": "2026-12-28T23:31:51.245Z",
       "channels": [
         "github-actions"
-      ],
-      "notifiedAt": "2026-12-28T23:31:51.245Z"
+      ]
     },
     {
       "version": "4170c932fe591d962a3d7ef600907df72a7156f8dfa4a87f7871da3fc1e3544a",
       "id": "2137685978311720999",
-      "canonicalId": "2137685978311720999",
       "text": "We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST. Enjoy.",
       "createdAt": "2026-12-28T23:03:48.000Z",
       "url": "https://x.com/thsottiaux/status/2137685978311720999",
@@ -155,10 +181,10 @@
           }
         }
       ],
+      "notifiedAt": "2026-12-28T23:31:51.242Z",
       "channels": [
         "github-actions"
-      ],
-      "notifiedAt": "2026-12-28T23:31:51.242Z"
+      ]
     },
     {
       "version": "e88ec6ef19742469fe5493e123fcbc5571087219fcff318a20cbf1de26453168",
@@ -616,7 +642,10 @@
     "2137685978311720999": "4170c932fe591d962a3d7ef600907df72a7156f8dfa4a87f7871da3fc1e3544a",
     "2137437198291255308": "8cda48ff31dde8f3bde652740870a08dbb8cf547b90561a2070c4d2f641279b4",
     "2137657618319728735": "d5c3255fc58f2d58a1b64319c2c935dfc1c298f35d7fd0d04916f810c1534414",
-    "2137660139436118148": "4b40a0c85db1a16a39bd28f55478e6b0ef943aa50ab57d039a6c207f50b7f92c"
+    "2137660139436118148": "4b40a0c85db1a16a39bd28f55478e6b0ef943aa50ab57d039a6c207f50b7f92c",
+    "2137714741552595054": "bce5fc67835037a995615cf811134f7660b7efde4f80ba2b05f2dae8fd944292",
+    "2137716780995125550": "0a07a1d6d05768bb8d4059c52b45c0849c0f498785510acb949dd483e46eb236",
+    "2137718503365054966": "9bb38f55ba60de88c3bdefbed01886e54ff5c36fb2166f681a22de677c5bf242"
   },
   "eventParserVersion": 5
 }
