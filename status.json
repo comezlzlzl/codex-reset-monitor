@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T01:48:05.135Z",
+  "updatedAt": "2026-12-30T08:44:57.351Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-29T20:55:03.598Z",
-    "lastSuccessAt": "2026-12-29T20:55:03.598Z",
-    "lastRunStatus": "degraded-0-of-5-accounts"
+    "lastCheckedAt": "2026-12-30T08:44:55.973Z",
+    "lastSuccessAt": "2026-12-30T08:44:55.973Z",
+    "lastRunStatus": "degraded-1-of-5-accounts"
   },
   "latestObservedPost": {
-    "id": "2137980066672112019",
-    "text": "Morning. What should we improve first thing next year? Anything that is more complicated or not quite working as it should?",
-    "url": "https://x.com/thsottiaux/status/2137980066672112019",
-    "postCreatedAt": "2026-12-29T18:32:24.000Z"
+    "id": "2138115213119631655",
+    "text": "try skydive",
+    "url": "https://x.com/gdb/status/2138115213119631655",
+    "postCreatedAt": "2026-12-30T03:29:25.000Z"
   },
   "latest": {
     "reset": {
