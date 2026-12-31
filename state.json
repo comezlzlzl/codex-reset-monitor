@@ -89,22 +89,22 @@
     "_mohansolo": {
       "username": "_mohansolo",
       "userId": "1086145626633494528",
-      "sinceId": "2138416453766500399",
-      "lastCheckedAt": "2026-12-31T02:59:54.776Z",
-      "lastSuccessAt": "2026-12-31T02:59:54.776Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 75,
+      "sinceId": "2138546258721792176",
+      "lastCheckedAt": "2026-12-31T18:11:27.009Z",
+      "lastSuccessAt": "2026-12-31T18:11:27.009Z",
+      "lastRunStatus": "checked-2-posts",
+      "postsScanned": 77,
       "latestObservedPost": {
-        "id": "2138416453766500399",
-        "canonicalId": "2138416453766500399",
-        "text": "@iamjrrose Working on it, going through regulatory review!",
-        "createdAt": "2026-12-30T23:26:27.000Z",
-        "url": "https://x.com/_mohansolo/status/2138416453766500399",
+        "id": "2138546258721792176",
+        "canonicalId": "2138546258721792176",
+        "text": "@AravSrinivas Porque no los dos 🥹",
+        "createdAt": "2026-12-31T08:02:15.000Z",
+        "url": "https://x.com/_mohansolo/status/2138546258721792176",
         "media": []
       }
     }
   },
-  "lastRunStatus": "degraded-0-of-5-accounts",
+  "lastRunStatus": "degraded-1-of-5-accounts",
   "matches": [
     {
       "version": "bce5fc67835037a995615cf811134f7660b7efde4f80ba2b05f2dae8fd944292",
@@ -652,7 +652,9 @@
     "2138408635751706986": "743be015c95cb64fadd1f39317729a3d93b1712652c2d9775665acef3fe66905",
     "2138411028493074763": "3ae8a6d21d428d71c0d09fcf2a7b93f21645e89565e7b5be20d956d1ac674f06",
     "2138413070859079938": "c7e1c493fe507fcfddfc67e098d5f0f02c7d1e916042838348b09b063614c73b",
-    "2138416453766500399": "a68dae124fa0fe4c7a7d75dc8af5930eeb0fdd9343515cc18a61c2a696b123b9"
+    "2138416453766500399": "a68dae124fa0fe4c7a7d75dc8af5930eeb0fdd9343515cc18a61c2a696b123b9",
+    "2138544386640413140": "587b274cc18bd2d8ece3670f0d2dead31afb3a91a0722ced726fe43307ebb6a8",
+    "2138546258721792176": "5c6151642acbb328f57395befcbb05ef475863c1069fa4b055a9fadbaa36cb3a"
   },
   "eventParserVersion": 5
 }
