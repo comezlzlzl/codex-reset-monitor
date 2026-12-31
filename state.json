@@ -92,7 +92,7 @@
       "sinceId": "2138416453766500399",
       "lastCheckedAt": "2026-12-31T02:59:54.776Z",
       "lastSuccessAt": "2026-12-31T02:59:54.776Z",
-      "lastRunStatus": "checked-5-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 75,
       "latestObservedPost": {
         "id": "2138416453766500399",
@@ -104,7 +104,7 @@
       }
     }
   },
-  "lastRunStatus": "degraded-1-of-5-accounts",
+  "lastRunStatus": "degraded-0-of-5-accounts",
   "matches": [
     {
       "version": "bce5fc67835037a995615cf811134f7660b7efde4f80ba2b05f2dae8fd944292",
