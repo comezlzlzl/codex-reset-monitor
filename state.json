@@ -65,9 +65,9 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2135793251282260248",
-      "lastCheckedAt": "2026-12-30T16:38:25.890Z",
-      "lastSuccessAt": "2026-12-30T16:38:25.890Z",
-      "lastRunStatus": "collection-failed",
+      "lastCheckedAt": "2026-12-31T23:39:59.795Z",
+      "lastSuccessAt": "2026-12-31T23:39:59.795Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 38,
       "latestObservedPost": {
         "id": "2135793251282260248",
@@ -92,7 +92,7 @@
       "sinceId": "2138546258721792176",
       "lastCheckedAt": "2026-12-31T18:11:27.009Z",
       "lastSuccessAt": "2026-12-31T18:11:27.009Z",
-      "lastRunStatus": "checked-2-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 77,
       "latestObservedPost": {
         "id": "2138546258721792176",
