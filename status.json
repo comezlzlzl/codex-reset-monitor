@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T22:30:10.678Z",
+  "updatedAt": "2026-12-31T02:59:54.781Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-30T22:30:06.689Z",
-    "lastSuccessAt": "2026-12-30T22:30:06.689Z",
+    "lastCheckedAt": "2026-12-31T02:59:54.776Z",
+    "lastSuccessAt": "2026-12-31T02:59:54.776Z",
     "lastRunStatus": "degraded-1-of-5-accounts"
   },
   "latestObservedPost": {
-    "id": "2138115213119631655",
-    "text": "try skydive",
-    "url": "https://x.com/gdb/status/2138115213119631655",
-    "postCreatedAt": "2026-12-30T03:29:25.000Z"
+    "id": "2138416453766500399",
+    "text": "@iamjrrose Working on it, going through regulatory review!",
+    "url": "https://x.com/_mohansolo/status/2138416453766500399",
+    "postCreatedAt": "2026-12-30T23:26:27.000Z"
   },
   "latest": {
     "reset": {

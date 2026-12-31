@@ -33,7 +33,7 @@
       "sinceId": "2136163636779642958",
       "lastCheckedAt": "2026-12-30T22:30:06.689Z",
       "lastSuccessAt": "2026-12-30T22:30:06.689Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 26,
       "latestObservedPost": {
         "id": "2136163636779642958",
@@ -89,17 +89,17 @@
     "_mohansolo": {
       "username": "_mohansolo",
       "userId": "1086145626633494528",
-      "sinceId": "2137660139436118148",
-      "lastCheckedAt": "2026-12-29T04:55:15.129Z",
-      "lastSuccessAt": "2026-12-29T04:55:15.129Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 70,
+      "sinceId": "2138416453766500399",
+      "lastCheckedAt": "2026-12-31T02:59:54.776Z",
+      "lastSuccessAt": "2026-12-31T02:59:54.776Z",
+      "lastRunStatus": "checked-5-posts",
+      "postsScanned": 75,
       "latestObservedPost": {
-        "id": "2137660139436118148",
-        "canonicalId": "2137660139436118148",
-        "text": "@victorawosiji Kick off a swarm on phone but pls don’t text and ski at the same time 😂",
-        "createdAt": "2026-12-28T21:21:07.000Z",
-        "url": "https://x.com/_mohansolo/status/2137660139436118148",
+        "id": "2138416453766500399",
+        "canonicalId": "2138416453766500399",
+        "text": "@iamjrrose Working on it, going through regulatory review!",
+        "createdAt": "2026-12-30T23:26:27.000Z",
+        "url": "https://x.com/_mohansolo/status/2138416453766500399",
         "media": []
       }
     }
@@ -647,7 +647,12 @@
     "2137718503365054966": "9bb38f55ba60de88c3bdefbed01886e54ff5c36fb2166f681a22de677c5bf242",
     "2137980066672112019": "4bc0540da3fc503bc401997d005f60383cd0847f4de8b2b75f63f31e8318510e",
     "2138065276310896829": "76cd96549dc99150297e572eeee02c211c7340493180e772c734a0a5e67e215d",
-    "2138115213119631655": "e0c37aa9196b8e33fb8ebb3824e6eb97aa24128baedfd5b22ff1578e0af8195f"
+    "2138115213119631655": "e0c37aa9196b8e33fb8ebb3824e6eb97aa24128baedfd5b22ff1578e0af8195f",
+    "2137775066985451807": "f41c79216a9bd76253d2d28225563583ac2451da202e5bdf364a23638fe89ff2",
+    "2138408635751706986": "743be015c95cb64fadd1f39317729a3d93b1712652c2d9775665acef3fe66905",
+    "2138411028493074763": "3ae8a6d21d428d71c0d09fcf2a7b93f21645e89565e7b5be20d956d1ac674f06",
+    "2138413070859079938": "c7e1c493fe507fcfddfc67e098d5f0f02c7d1e916042838348b09b063614c73b",
+    "2138416453766500399": "a68dae124fa0fe4c7a7d75dc8af5930eeb0fdd9343515cc18a61c2a696b123b9"
   },
   "eventParserVersion": 5
 }
